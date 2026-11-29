@@ -22,7 +22,7 @@ const bookCover = (record, link) => {
 
 for (const target of targets) {
  const records = target.compact ? data.records.filter(r => ['manifest-ai-deployment','clutch-ai-consultants','clutch-review','spanish-coverage','industry-citation','glama-listing','android-chrome','training-credentials','directory-recognition-current','google-cloud','open-source','books','coverage'].includes(r.id)) : data.records;
- const cards = records.map(r => `<article class="accomplishment" id="accomplishment-${esc(r.id)}"><p class="accomplishment-meta">${esc(r.category)}</p><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p><ul class="accomplishment-links">${r.links.map(l => `<li><a href="${esc(l.url)}">${bookCover(r,l)}${esc(l.label)}</a></li>`).join('')}</ul></article>`).join('\n');
+ const cards = records.map(r => `<article class="accomplishment" id="accomplishment-${esc(r.id)}"><p class="accomplishment-meta">${esc(r.category)}</p><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p><ul class="accomplishment-links">${r.links.map(l => l.image ? `<li class="accomplishment-capture"><figure style="margin:0"><figcaption>${esc(l.label)}</figcaption><img src="${esc(l.image)}" alt="${esc(l.alt)}" width="${l.width}" height="${l.height}" loading="lazy" style="display:block;width:100%;max-width:700px;height:auto;margin-top:.5rem"></figure></li>` : `<li><a href="${esc(l.url)}">${bookCover(r,l)}${esc(l.label)}</a></li>`).join('')}</ul></article>`).join('\n');
  const content = `${start}\n<section id="accomplishments" class="accomplishments ${esc(target.className)}" aria-labelledby="accomplishments-title"><p class="accomplishments-kicker">Jason Colapietro / Suede</p><h2 id="accomplishments-title">${esc(target.compact ? 'A record built in public.' : data.title)}</h2><p class="accomplishments-intro">${esc(data.intro)}</p><div class="accomplishments-visuals"><h3>${target.compact ? 'Partnerships &amp; programs' : 'Directory listings &amp; partnerships'}</h3>${partners}${target.compact ? '' : gallery}</div><div class="accomplishments-list">${cards}</div>${target.compact ? `<p class="accomplishments-more"><a href="${esc(target.fullUrl)}">Explore all accomplishments and source records</a></p>` : `<p class="accomplishments-more"><a href="${esc(data.source)}">Explore the original evidence archive on Suede SEO</a></p>`}</section>\n${end}`;
  const original = read(target.file);
  if (!original.includes(start) || !original.includes(end)) throw new Error(`Missing record markers in ${target.file}`);
@@ -33,7 +33,7 @@ for (const target of targets) {
 
 const feedPath = 'llms-full.txt';
 const feed = read(feedPath);
-const text = '\n## Accomplishments\n\n'+data.records.map(r => r.title+'\n'+r.body+'\n'+r.links.map(l => l.label+': '+l.url).join('\n')).join('\n\n')+'\n';
+const text = '\n## Accomplishments\n\n'+data.records.map(r => r.title+'\n'+r.body+'\n'+r.links.map(l => l.label+(l.image ? ' (original page removed)' : ': '+l.url)).join('\n')).join('\n\n')+'\n';
 if (!feed.includes(start) || !feed.includes(end)) throw new Error(`Missing record markers in ${feedPath}`);
 const updatedFeed = feed.slice(0,feed.indexOf(start)) + start + text + end + feed.slice(feed.indexOf(end)+end.length);
 if (process.argv.includes('--check')) { if (feed !== updatedFeed) throw new Error(`Regenerate ${feedPath}`); }

@@ -1148,7 +1148,8 @@ a.inv-apps__name:hover {
 .inv-press__grid li {
   display: flex;
 }
-.inv-press__grid a {
+.inv-press__grid a,
+.inv-press__card {
   position: relative;
   display: flex;
   flex: 1;
@@ -1195,6 +1196,18 @@ a.inv-apps__name:hover {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent);
+}
+/* retired article: a capture of the page as published, no link and no arrow */
+.inv-press__card--capture .inv-press__date {
+  margin-top: 0;
+}
+.inv-press__capture {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  border: 1px solid var(--hairline);
+  border-radius: 4px;
 }
 
 /* honest boundary */
