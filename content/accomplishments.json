@@ -518,8 +518,11 @@
           "url": "https://suedeai.ai/seo/evidence#credentials"
         },
         {
-          "label": "FAU research announcement",
-          "url": "https://web.archive.org/web/20260121093157/https://business.fau.edu/newsroom/press-releases/2025/tcu-entrepreneurship-rankings-college-business-research.php"
+          "label": "FAU research announcement, December 5, 2025: FAU Entrepreneurship Research Rises in Latest International Rankings",
+          "image": "/accomplishment-assets/fau-tcu-ranking-2025-12-05.webp",
+          "alt": "FAU College of Business article as published: FAU Entrepreneurship Research Rises in Latest International Rankings, December 5, 2025",
+          "width": 1280,
+          "height": 800
         },
         {
           "label": "1909",
@@ -544,7 +547,10 @@
         },
         {
           "label": "MSN: Suede AI opens SEO cohort with optional AI integration and live agent workflows",
-          "url": "https://www.msn.com/en-xl/news/other/suede-ai-opens-seo-cohort-with-optional-ai-integration-and-live-agent-workflows/ar-AA2cBTep"
+          "image": "/accomplishment-assets/msn-2026-09-20.webp",
+          "alt": "MSN article as published: Suede AI opens SEO cohort with optional AI integration and live agent workflows, September 20, 2026",
+          "width": 1400,
+          "height": 1157
         },
         {
           "label": "Business Insider: Award-Winning Developer Jason Colapietro Opens Suede Labs AI’s Long-Awaited SEO Cohort",
