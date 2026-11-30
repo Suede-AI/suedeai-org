@@ -474,12 +474,11 @@ def main() -> int:
     home_path = ROOT / "index.html"
     if home_path.exists():
         home_html = read_text(home_path)
-        # New "Creative rails for the AI era" content strings — root is now the Suede investor thesis page
-        assert_contains("index.html", home_html, "Creative rails for the", failures)
-        assert_contains("index.html", home_html, "AI era.", failures)
+        # The homepage leads with what Suede is and builds (owner direction
+        # 2026-11-30), not the creator-rights thesis.
+        assert_contains("index.html", home_html, "AI agents, custom software and AI search visibility.", failures)
         # The company is "Suede" (owner direction 2026-11-21); "Suede AI" and
         # "Suede Labs" are schema alternateName aliases only.
-        assert_contains("index.html", home_html, "Suede investor thesis", failures)
         assert_contains("index.html", home_html, "Talk to Suede", failures)
         assert_contains("index.html", home_html, "Jason Colapietro", failures)
         assert_contains("index.html", home_html, 'href="https://suedeai.ai/"', failures)
