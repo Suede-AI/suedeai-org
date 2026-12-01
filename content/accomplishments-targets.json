@@ -1,7 +1,17 @@
 [
   {
     "file": "jason-colapietro/index.html",
-    "className": "site-shell"
+    "className": "site-shell",
+    "bodyLinks": {
+      "manifest-ai-deployment": [
+        { "text": "Suede SEO", "url": "https://suedeai.agency/" }
+      ],
+      "products": [
+        { "text": "Strumly", "url": "https://strumly.suedeai.ai/" },
+        { "text": "Suede IP Registry", "url": "https://registry.suedeai.ai/" },
+        { "text": "Suede Distro", "url": "https://distro.suedeai.ai/" }
+      ]
+    }
   },
   {
     "file": "index.html",
