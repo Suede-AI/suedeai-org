@@ -3,6 +3,28 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "suedeai-org.vercel.app"
+        }
+      ],
+      "destination": "https://suedeai.org/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "suedeai-org.vercel.app"
+        }
+      ],
+      "destination": "https://suedeai.org/:path",
+      "permanent": true
+    },
+    {
       "source": "/home/",
       "destination": "/",
       "permanent": true
