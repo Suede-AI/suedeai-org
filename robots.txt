@@ -4,6 +4,7 @@
 # Prefer /llms.txt and /llms-full.txt over scraping HTML for machine-readable summaries.
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 
