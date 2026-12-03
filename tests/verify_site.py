@@ -575,7 +575,16 @@ def main() -> int:
         assert_contains("jason-colapietro/index.html", founder_html, '<meta property="og:image:height" content="630">', failures)
         assert_contains("jason-colapietro/index.html", founder_html, '<meta property="og:image:type" content="image/png">', failures)
         assert_contains("jason-colapietro/index.html", founder_html, f'<meta name="twitter:image" content="{FOUNDER_OG_IMAGE_URL}">', failures)
-        assert_contains("jason-colapietro/index.html", founder_html, '"primaryImageOfPage": "https://suedeai.org/assets/img/founder-jason.png"', failures)
+        founder_webpage = next(
+            (node for node in json_ld_nodes(founder_html)
+             if node_has_type(node, "WebPage") and node.get("url") == f"{SITE_URL}/jason-colapietro/"),
+            {},
+        )
+        if founder_webpage.get("primaryImageOfPage") != {
+            "@type": "ImageObject",
+            "url": f"{SITE_URL}/assets/img/founder-jason.png",
+        }:
+            failures.append("jason-colapietro/index.html: expected the founder portrait as the primary ImageObject")
         assert_contains("jason-colapietro/index.html", founder_html, '<img src="/assets/img/founder-jason.png"', failures)
 
         founder_og_path = ROOT / "assets" / "img" / "og-jason-colapietro.png"
