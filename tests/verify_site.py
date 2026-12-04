@@ -475,8 +475,10 @@ def main() -> int:
     if home_path.exists():
         home_html = read_text(home_path)
         # The homepage leads with what Suede is and builds (owner direction
-        # 2026-11-30), not the creator-rights thesis.
-        assert_contains("index.html", home_html, "AI agents, custom software and AI search visibility.", failures)
+        # 2026-11-30), not the creator-rights thesis. Since 2026-12-04 the H1
+        # names what suedeai.org covers beyond suedeai.ai: agents, agentic
+        # commerce and programmable IP. GEO and AI search belong to suedeai.agency.
+        assert_contains("index.html", home_html, "AI agents, agentic commerce and programmable IP.", failures)
         # The title names what suedeai.org covers beyond suedeai.ai's "AI
         # Engineering, GEO & AI Search Visibility" (owner direction 2026-12-04).
         assert_contains("index.html", home_html, "<title>Suede: AI Agents, Agentic Commerce &amp; Programmable IP</title>", failures)
