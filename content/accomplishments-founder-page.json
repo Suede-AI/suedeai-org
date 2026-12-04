@@ -1,0 +1,80 @@
+{
+  "about": "Founder-page wording of records in accomplishments.json, written for /jason-colapietro/ around Jason's ownership research. Same facts as the source record; \"source\" fingerprints the record each entry was written from. scripts/build-accomplishments.mjs applies them to that page only.",
+  "records": {
+    "open-source": {
+      "source": "a1b29e084a6e9756",
+      "title": "54 external repositories, 63 merged pull requests",
+      "body": "In the public record, the 63 merged pull requests break down into 41 substantive contributions to code or documentation and 22 accepted listings of Jason-owned work. Projects whose maintainers merged his contributions include the x402 Foundation, Hardhat, Backstage, Adobe React Spectrum and Jest. Counted on top of those 63 is 1 public Linux kernel contribution, to USB/IP (Public upstream v7). In Adobe React Spectrum, #10426 was merged and later superseded by #10491."
+    },
+    "open-source-lead": {
+      "source": "be3ff58d22eea98e",
+      "title": "Merged upstream: a feature for Adobe’s design system, and fixes for the Polkadot SDK, zeroclaw, Hardhat and Backstage",
+      "body": "Where to start reading: Adobe React Spectrum, where a core maintainer accepted a public useShowFocusIndicator hook; Backstage, the CNCF developer-portal framework, which took a catalog-graph fix; Hardhat, where a project lead merged the deletion of its descriptor for the retired Holesky chain; the zeroclaw runtime, which took a fix to daemon socket ownership spanning two crates and 767 lines of Rust; the Polkadot SDK, for a fix that releases RPC capacity; and Jest, for two fixes, one tolerating a transient watcher error and one isolating the IDs of virtual mock modules."
+    },
+    "ecosystem-listings": {
+      "source": "30f0d5436953086f",
+      "title": "Fifteen independent skills directories, plus the x402 ecosystem list",
+      "body": "Maintainers of fifteen independent directories and awesome-lists have accepted Suede Creator Skills, the public marketplace of Claude Code skills; awesome-claude-code-plugins, awesome-agent-skills, awesome-codex and buildwithclaude are among them. In the x402 ecosystem, awesome-x402 lists Suede Agent Studio. Each of these accepted listings counts within the 63 merged pull requests above."
+    },
+    "books": {
+      "source": "1f1de933bacff0f5",
+      "title": "Five published books, plus independent works",
+      "body": "On Amazon: the three books that carry the ownership thesis, The Human Authenticity Layer, Proof as Infrastructure and Stake Your Claim, plus two operator guides, Codex in Production and The Claude Code Bible, republished through KDP as Edition 2 on September 4, 2026. Outside Amazon: The Screenshot, free on the web, with a source edition on GitHub; The Signal Chain; and The Guitar Without a Number, which now lives inside The Signal Chain."
+    },
+    "products": {
+      "source": "410bf15457a6613a",
+      "title": "A published app family, and more than 30 live sites",
+      "body": "Jason builds and runs the Suede estate himself, and the ownership research reaches creators through one part of it, the Suede IP Registry. Beside it sit Suede Distro, Suede Scan, Suede DNA, Suede Studio, Suede Agent Studio, Agentix, Suede Muse, Strumly and Suede Social, spanning developer infrastructure, AI agent tools, music practice and creative software across more than 30 live sites. Jason Colapietro’s Apple developer account carries nine published apps, and one canonical entity, entered at jasoncolapietro.com, runs across eighteen owned brand domains."
+    },
+    "agent-commerce": {
+      "source": "a956b3da7dc1555c",
+      "title": "Agent flows ship as x402 endpoints that settle in USDC on Base",
+      "body": "In Suede Agent Studio, a builder draws an agent as a node graph, then launches it as a pay-per-call x402 endpoint that settles in USDC on Base, while Agentix keeps track of what each call earns. Under the hood the work implements ERC-8004 and the x402 protocol, and it includes a fix merged into the x402 Foundation’s own repository. This is the agent-readable commerce piece of the ownership thesis."
+    },
+    "training-credentials": {
+      "source": "0dfab7f25de79d89",
+      "title": "Course record: 21 credentials, plus 17 Microsoft Learn achievements",
+      "body": "The coursework behind the engineering: from Anthropic, nine Claude Academy completion badges, among them Claude Platform 101, Claude on Google Cloud and Claude with Amazon Bedrock; from Semrush Academy, five certificates; from HubSpot Academy, the AEO Fundamentals certification; from Google Skills, two completion badges; from Databricks Academy, accreditation in Generative AI Fundamentals; from IBM SkillsBuild, the digital credential for Craft Precise Prompts for AI Models; and from Hugging Face, a Fundamentals of Agents certificate, scored at 90%. On Microsoft Learn, Jason Colapietro has earned 15 module badges plus two learning-path trophies, Develop generative AI apps in Azure and Develop AI agents on Azure. On AWS Skill Builder, the record shows a course completion certificate for Amazon Bedrock Getting Started, issued on October 21, 2026. His membership in Google’s GEAR program sits in a separate record."
+    },
+    "community": {
+      "source": "0c25f1bac24aacc2",
+      "title": "1909 and Florida Atlantic",
+      "body": "In downtown West Palm Beach, Jason is a member of 1909, the city’s entrepreneurship hub, and he is enrolled at the Florida Atlantic Entrepreneurship Institute, part of FAU’s College of Business. The university’s research program holds its own ranking: FAU’s published 2025 announcement placed its entrepreneurship research No. 8 worldwide."
+    },
+    "coverage": {
+      "source": "0f5d0e5503b3052a",
+      "title": "Seven outlets, thirteen feature placements",
+      "body": "Coverage and founder essays about Suede have run in seven outlets: Indie Hackers, Altcoin Investor, Programming Insider, TechBullion, Business Insider, MSN and Gigawatt Group. On the ownership side, they cover the on-chain IP authentication launch, creator ownership infrastructure and the IP visibility audit. Other placements follow Suede’s progress in the Avalanche Build Games, its iOS and developer-tool launches, the SEO and AI cohort that MSN and Business Insider carried, self-funded education deployments in African classrooms, and a September 2026 comparison by Gigawatt Group of Suede’s managed GEO practice against Profound. Jason bylined two of the placements as essays."
+    },
+    "nawfal": {
+      "source": "80381a0b77b23a78",
+      "title": "Two Mario Nawfal posts and an AMA on his Crypto Roundtable",
+      "body": "Eight months apart, Mario Nawfal featured Suede in two public posts, and his Crypto Roundtable also hosted the Suede AMA. Both posts take up questions at the center of the ownership research: creator control, ownership, and a voice signature able to travel with the work."
+    },
+    "gemini": {
+      "source": "82c8beb75a1fe6ba",
+      "title": "Gemini puts Suede beside Suno and Udio",
+      "body": "Gemini’s February answer groups AI music platforms into a “New Big 3”: Suno, Udio and Suede, which it calls “The Creator’s IP Fortress.” In a separate session in March, Gemini discusses Suede’s architecture and Jason’s experience. Each is a dated Gemini response, captured on the dates above, with links below."
+    },
+    "ranking": {
+      "source": "139f59efb745af3a",
+      "title": "Ranked first of nine platforms in an AI music comparison",
+      "body": "Suede takes first place in the Best AI Music Generators of 2026 table from a comparison archived on Suede SEO, with a score of 5.0 out of 5.0 for overall value, ease of use, creative control and music quality. The receipt keeps the table and the announcement card together with the date they were captured."
+    },
+    "directory": {
+      "source": "993598d41e407a37",
+      "title": "Named Best API Option and Best Overall",
+      "body": "Captured in the music category of AI Agents Directory, Suede holds a 5.0-star listing and is named both Best API Option and Best Overall among 47 tools. The live category page and the archived record are linked separately, so a reader can tell the recognition on record apart from the directory as it stands today."
+    },
+    "identity-records": {
+      "source": "df986597c32896ff",
+      "title": "An Apple-hosted developer page and entries on Crunchbase and Wikidata",
+      "body": "Outside anything Suede publishes, three third-party records describe Jason: Apple’s developer page, which lists the nine apps he has shipped under his name; a founder profile on Crunchbase; and an item on Wikidata. He uses two public names for one person, Johnny Suede and Jason Colapietro, and each surface spells out that link so the two never split into separate records."
+    },
+    "research": {
+      "source": "16ec6d6392da535a",
+      "title": "Public method, public research, public tools",
+      "body": "Nothing in the method is held back: The Screenshot and the Founder’s Checklist lay out, in full, how Suede runs its GEO practice. Original research such as the AI Crawler Access Index appears on the company blog next to creator-rights guides and engineering essays. Jason writes independently on Substack as well, and Suede’s public repositories carry the reusable developer skills he releases."
+    }
+  }
+}

@@ -1,6 +1,7 @@
 // Local snapshot: updates require editing content/accomplishments.json.
 // Entry dates stay in the JSON as provenance; no surface publishes them.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const data = JSON.parse(read('content/accomplishments.json'));
 const targets = JSON.parse(read('content/accomplishments-targets.json'));
@@ -32,8 +33,25 @@ const bodyHtml = (record, links = []) => {
  return html + esc(record.body.slice(pos));
 };
 
+// A target may set "rewrites": a JSON file whose "records" give that page its own wording of a
+// record: { "<record id>": { "source", "title", "body" } }. The facts stay those of
+// accomplishments.json, which still feeds llms-full.txt and every other target. "source" is the
+// fingerprint of the record the rewrite was written from, so a change to the record stops the
+// build until its rewrite is redone (tests/accomplishments_rewrites.test.js checks the facts).
+const fingerprint = record => createHash('sha256').update(JSON.stringify([record.title, record.body])).digest('hex').slice(0, 16);
+const applyRewrites = (records, target) => {
+ if (!target.rewrites) return records;
+ const rewrites = JSON.parse(read(target.rewrites)).records;
+ for (const [id, rewrite] of Object.entries(rewrites)) {
+  const record = records.find(r => r.id === id);
+  if (!record) throw new Error(`rewrites: no record "${id}" on ${target.file}`);
+  if (rewrite.source !== fingerprint(record)) throw new Error(`rewrites: "${id}" changed in content/accomplishments.json (fingerprint now ${fingerprint(record)}); rewrite its ${target.file} wording from the new record, then update "source"`);
+ }
+ return records.map(r => rewrites[r.id] ? { ...r, title: rewrites[r.id].title, body: rewrites[r.id].body } : r);
+};
+
 for (const target of targets) {
- const records = target.compact ? data.records.filter(r => ['manifest-ai-deployment','clutch-ai-consultants','clutch-review','spanish-coverage','industry-citation','glama-listing','android-chrome','training-credentials','directory-recognition-current','google-cloud','open-source','books','coverage'].includes(r.id)) : data.records;
+ const records = applyRewrites(target.compact ? data.records.filter(r => ['manifest-ai-deployment','clutch-ai-consultants','clutch-review','spanish-coverage','industry-citation','glama-listing','android-chrome','training-credentials','directory-recognition-current','google-cloud','open-source','books','coverage'].includes(r.id)) : data.records, target);
  for (const id of Object.keys(target.bodyLinks ?? {})) if (!records.some(r => r.id === id)) throw new Error(`bodyLinks: no record "${id}" on ${target.file}`);
  const cards = records.map(r => `<article class="accomplishment" id="accomplishment-${esc(r.id)}"><p class="accomplishment-meta">${esc(r.category)}</p><h3>${esc(r.title)}</h3><p>${bodyHtml(r, target.bodyLinks?.[r.id])}</p><ul class="accomplishment-links">${r.links.map(l => l.image ? `<li class="accomplishment-capture"><figure style="margin:0"><figcaption>${esc(l.label)}</figcaption><img src="${esc(l.image)}" alt="${esc(l.alt)}" width="${l.width}" height="${l.height}" loading="lazy" style="display:block;width:100%;max-width:700px;height:auto;margin-top:.5rem"></figure></li>` : `<li><a href="${esc(l.url)}">${bookCover(r,l)}${esc(l.label)}</a></li>`).join('')}</ul></article>`).join('\n');
  const content = `${start}\n<section id="accomplishments" class="accomplishments ${esc(target.className)}" aria-labelledby="accomplishments-title"><p class="accomplishments-kicker">Jason Colapietro / Suede</p><h2 id="accomplishments-title">${esc(target.compact ? 'A record built in public.' : data.title)}</h2><p class="accomplishments-intro">${esc(data.intro)}</p><div class="accomplishments-visuals"><h3>${target.compact ? 'Partnerships &amp; programs' : 'Directory listings &amp; partnerships'}</h3>${partners}${target.compact ? '' : gallery}</div><div class="accomplishments-list">${cards}</div>${target.compact ? `<p class="accomplishments-more"><a href="${esc(target.fullUrl)}">Explore all accomplishments and source records</a></p>` : `<p class="accomplishments-more"><a href="${esc(data.source)}">Explore the original evidence archive on Suede SEO</a></p>`}</section>\n${end}`;
