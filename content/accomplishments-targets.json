@@ -2,6 +2,7 @@
   {
     "file": "jason-colapietro/index.html",
     "className": "site-shell",
+    "rewrites": "content/accomplishments-founder-page.json",
     "bodyLinks": {
       "manifest-ai-deployment": [
         { "text": "Suede SEO", "url": "https://suedeai.agency/" }
