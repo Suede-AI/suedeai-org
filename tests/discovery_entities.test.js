@@ -118,6 +118,16 @@ test('footers carry the Suede services row with separated anchors', () => {
     assert.ok(!text.includes('seo.suedeai.ai'), file);
   }
 });
+test('footers link Suede Agent Studio and its four product clusters', () => {
+  const links = ['https://suedeai.app/', ...['find', 'answer', 'sell', 'grow'].map(g => `https://suedeai.app/features#product-sites-${g}`)];
+  for (const file of pages) {
+    const html = fs.readFileSync(file, 'utf8');
+    if (!html.includes('<footer')) continue;
+    const row = html.match(/<nav[^>]*aria-label="Suede Agent Studio products">[\s\S]*?<\/nav>/);
+    assert.ok(row, path.relative(root, file));
+    for (const href of links) assert.ok(row[0].includes(`href="${href}"`), `${path.relative(root, file)} ${href}`);
+  }
+});
 test('every full company node shares one identity, logo and accurate company context', () => {
   const organizations = pages.flatMap(nodes).filter(n => n['@type'] === 'Organization' && n['@id'] === orgId);
   assert.equal(organizations.length, 24);
