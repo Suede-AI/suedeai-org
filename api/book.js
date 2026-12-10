@@ -12,7 +12,7 @@ const {
   sendJson,
   wantsJson,
 } = require("./_shared");
-const { assessSubmission, logDrop } = require("./_spam-gate");
+const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
 
 const SHARP_EXCERPT_URL = "https://suedeai.org/sharp-excerpt/";
 const FULL_PREVIEW_URL = "https://suedeai.org/full-preview/";
@@ -271,6 +271,25 @@ module.exports = async (req, res) => {
       console.error("[book] email delivery failed", {
         status: emailResult.status,
         payload: emailResult.payload,
+      });
+    }
+  }
+
+  // Every book request also reaches the team inbox, the same way contact,
+  // call and investor leads do, so a reader is never only a database row.
+  const notifyTo = getEnv("BOOK_NOTIFY_TO") || getEnv("CONTACT_NOTIFY_TO");
+  if (notifyTo && sender && getEnv("RESEND_API_KEY")) {
+    const notifyResult = await sendEmail({
+      from: sender,
+      to: [notifyTo],
+      subject: `${reviewPrefix(gate)}New book preview request${name ? `: ${name}` : ""}`,
+      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${reviewNote(gate)}`,
+      reply_to: email,
+    });
+    if (!notifyResult || !notifyResult.ok) {
+      console.error("[book] team notification failed", {
+        status: notifyResult && notifyResult.status,
+        payload: notifyResult && notifyResult.payload,
       });
     }
   }

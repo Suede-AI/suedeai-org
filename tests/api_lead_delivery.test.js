@@ -106,6 +106,20 @@ test("book: a failed insert still sends the preview and reaches the thanks page"
   assert.ok(calls.some((c) => c.url.includes("resend")));
 });
 
+test("book: the team inbox gets a copy of every preview request", async () => {
+  setEnv({ CONTACT_NOTIFY_TO: "team@example.com", CONTACT_EMAIL_FROM: "site@example.com" });
+  const calls = stubFetch({ supabase: "ok", resend: "ok" });
+  const handler = require("../api/book.js");
+  const res = makeRes();
+  await handler(makeReq({ email: "pat@example.com", name: "Pat Lee" }), res);
+  assert.strictEqual(res.statusCode, 200);
+  const sends = calls.filter((c) => c.url.includes("resend")).map((c) => JSON.parse(c.body));
+  assert.ok(sends.some((m) => m.to.includes("pat@example.com")), "reader gets the preview");
+  const alert = sends.find((m) => m.to.includes("team@example.com"));
+  assert.ok(alert, "team gets the lead");
+  assert.strictEqual(alert.reply_to, "pat@example.com");
+});
+
 test("site.js keeps the visitor on the form after a server error instead of resubmitting", () => {
   const source = require("node:fs").readFileSync(require("node:path").join(__dirname, "../assets/js/site.js"), "utf8");
   const afterResponse = source.slice(source.indexOf("const result = await response.json()"));
