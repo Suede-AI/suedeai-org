@@ -223,6 +223,12 @@ PAGES = {
     "compare/numbers-protocol-alternatives/index.html": "/compare/numbers-protocol-alternatives/",
     "compare/suede-ai-vs-adobe-content-authenticity/index.html": "/compare/suede-ai-vs-adobe-content-authenticity/",
     "compare/adobe-content-authenticity-alternatives/index.html": "/compare/adobe-content-authenticity-alternatives/",
+    "blog/index.html": "/blog/",
+    "blog/what-is-suede-seo/index.html": "/blog/what-is-suede-seo/",
+    "blog/geo-vs-aeo-vs-seo/index.html": "/blog/geo-vs-aeo-vs-seo/",
+    "blog/how-to-get-cited-by-chatgpt-and-perplexity/index.html": "/blog/how-to-get-cited-by-chatgpt-and-perplexity/",
+    "blog/should-you-block-ai-crawlers/index.html": "/blog/should-you-block-ai-crawlers/",
+    "blog/what-is-llms-txt/index.html": "/blog/what-is-llms-txt/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"

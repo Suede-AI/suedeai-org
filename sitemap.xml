@@ -154,7 +154,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-<url><loc>https://suedeai.org/ai-instructions/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://suedeai.org/ai-instructions/</loc><lastmod>2026-12-10</lastmod></url>
   <url>
     <loc>https://suedeai.org/research/</loc>
     <lastmod>2026-12-10</lastmod>
@@ -250,5 +250,41 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/what-is-suede-seo/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/geo-vs-aeo-vs-seo/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/should-you-block-ai-crawlers/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/what-is-llms-txt/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

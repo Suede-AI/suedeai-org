@@ -101,6 +101,15 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [Suede vs Numbers Protocol](https://suedeai.org/compare/suede-ai-vs-numbers-protocol/), plus [Numbers Protocol alternatives](https://suedeai.org/compare/numbers-protocol-alternatives/)
 - [Suede vs Adobe Content Authenticity](https://suedeai.org/compare/suede-ai-vs-adobe-content-authenticity/), plus [Adobe Content Authenticity alternatives](https://suedeai.org/compare/adobe-content-authenticity-alternatives/)
 
+## Blog
+
+- [Suede blog](https://suedeai.org/blog/) — guides to SEO, GEO, AEO and AI search from the team behind Suede SEO
+- [What is Suede SEO?](https://suedeai.org/blog/what-is-suede-seo/) — Suede's GEO, AEO and SEO practice at suedeai.agency: what it works on, how an engagement starts and who runs it
+- [GEO vs AEO vs SEO](https://suedeai.org/blog/geo-vs-aeo-vs-seo/) — what each discipline optimizes, where they overlap and what to measure
+- [How to get cited by ChatGPT and Perplexity](https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/) — six steps from crawler access to dated measurement
+- [Should you block AI crawlers?](https://suedeai.org/blog/should-you-block-ai-crawlers/) — training crawlers versus answer-time fetchers in robots.txt, with the December 2026 AI Crawler Access Index figures
+- [What is llms.txt?](https://suedeai.org/blog/what-is-llms-txt/) — the file, its adoption among the top 1,000 domains and where it fits in GEO
+
 ## Founder
 
 Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.

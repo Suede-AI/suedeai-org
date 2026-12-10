@@ -291,6 +291,26 @@ Suede IP Registry: a SHA-256 fingerprint of the exact file, a wallet-signed crea
 - Suede vs Numbers Protocol (https://suedeai.org/compare/suede-ai-vs-numbers-protocol/) and Numbers Protocol alternatives (https://suedeai.org/compare/numbers-protocol-alternatives/): Numbers Protocol's ProofSnap iOS app seals photos and videos with capture-time data and a C2PA manifest. Pricing varies (https://apps.apple.com/us/app/proofsnap-photo-proof-cam/id6749255633).
 - Suede vs Adobe Content Authenticity (https://suedeai.org/compare/suede-ai-vs-adobe-content-authenticity/) and Adobe Content Authenticity alternatives (https://suedeai.org/compare/adobe-content-authenticity-alternatives/): Adobe's app, launched as a public beta on April 24, 2025, applies C2PA Content Credentials to files. Pricing varies (https://contentauthenticity.adobe.com/).
 
+## Blog
+
+SUEDE BLOG (https://suedeai.org/blog/)
+Guides to SEO, GEO, AEO and AI search from Jason Colapietro and the team behind Suede SEO. The original research lives on the company blog at https://suedeai.ai/blog.
+
+WHAT IS SUEDE SEO? (https://suedeai.org/blog/what-is-suede-seo/)
+Suede SEO is Suede's GEO, AEO and SEO practice at https://suedeai.agency/. It covers crawler access, entity and schema, citable pages, digital PR, technical SEO, measurement, implementation and lead follow-up, and Suede's engineers ship the fixes. A free assessment returns a dated baseline and a prioritized fix list within three business days.
+
+GEO VS AEO VS SEO (https://suedeai.org/blog/geo-vs-aeo-vs-seo/)
+SEO earns a ranking, AEO earns the direct answer, and GEO earns a mention in an answer an AI system writes. GEO stands on technical SEO.
+
+HOW TO GET CITED BY CHATGPT AND PERPLEXITY (https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/)
+Six steps: let the answer-time crawlers in (OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, Googlebot), make the business one clear entity, publish answer-first pages, earn the third-party sources engines quote, fix technical SEO, and measure fixed buyer questions before and after each change.
+
+SHOULD YOU BLOCK AI CRAWLERS? (https://suedeai.org/blog/should-you-block-ai-crawlers/)
+Training crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended and others) and answer-time fetchers (OAI-SearchBot, ChatGPT-User, PerplexityBot) can be set separately in robots.txt. On December 3, 2026, 135 of 497 evaluable robots.txt files from the top 1,000 domains (27.2 percent) disallowed the root for at least one of five AI-related tokens (AI Crawler Access Index, https://suedeai.ai/blog/ai-crawler-access-index).
+
+WHAT IS LLMS.TXT? (https://suedeai.org/blog/what-is-llms-txt/)
+llms.txt is a Markdown file that summarizes a site for language models. The AI Crawler Access Index found 95 llms.txt candidates among the top 1,000 domains on December 3, 2026, 9.5 percent of the sample.
+
 ## Frequently asked questions
 
 ### What is Suede?

@@ -1209,3 +1209,105 @@ body.editorial #proof .cred-row dt {
   text-decoration-color: #bfb8e7;
   text-underline-offset: 4px;
 }
+
+/* Blog: post list, code samples */
+.post-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.post-card {
+  padding: 24px 26px;
+  border: 1px solid var(--sx-line);
+  border-radius: 12px;
+  background: #fff;
+}
+.post-card h2 {
+  margin: 0.35rem 0 0.5rem;
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+}
+.content-stack .post-card h2 a {
+  color: var(--sx-ink);
+  text-decoration: none;
+}
+.content-stack .post-card h2 a:hover {
+  color: var(--sx-indigo);
+}
+.post-card p {
+  margin: 0;
+  color: #4d4866;
+}
+.post-card__meta {
+  color: var(--sx-kicker) !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.content-stack pre {
+  overflow-x: auto;
+  margin: 1rem 0;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: var(--sx-ink);
+  color: #ecebfa;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.content-stack pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+.faq-block h3 {
+  margin-top: 1.4rem;
+}
+.page-layout > *,
+.content-stack > * {
+  min-width: 0;
+}
+@media (max-width: 650px) {
+  .cmp-scroll:has(.cmp--stack) {
+    overflow: visible;
+    border: 0;
+    background: none;
+  }
+  .cmp--stack {
+    min-width: 0;
+  }
+  .cmp--stack thead {
+    display: none;
+  }
+  .cmp--stack,
+  .cmp--stack tbody,
+  .cmp--stack tr,
+  .cmp--stack th,
+  .cmp--stack td {
+    display: block;
+    width: 100%;
+  }
+  .cmp--stack caption {
+    display: block;
+    padding: 0 0 0.6rem;
+  }
+  .cmp--stack tr {
+    margin-bottom: 12px;
+    border: 1px solid var(--sx-line);
+    border-radius: 12px;
+    background: #fff;
+    overflow: hidden;
+  }
+  .cmp--stack tbody th {
+    border-top: 0;
+    background: var(--sx-lavender, #f1f0f8);
+    white-space: normal;
+  }
+  .cmp--stack td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    color: var(--sx-kicker);
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+}

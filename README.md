@@ -10,6 +10,7 @@ Static website source for `suedeai.org`.
 - `assets/css/theme.css` is the current visual system, "The Evidence Room", shared with Suede SEO (suedeai.agency): Inter, ink `#17142f`, indigo `#4f46e5`, cool paper and lavender chapters. It loads last on every page and remaps the tokens of the sheets below, so change the look here first
 - `styles.css` is the homepage layout stylesheet, `assets/css/site.css` the shared sub-page layout, `assets/css/investors.css` the investor funnel; their colour and type tokens are overridden by `theme.css`
 - every page shares one masthead (announcement bar, `<details>` dropdown menus that work without JavaScript, mobile menu); `assets/js/masthead.js` adds one-menu-at-a-time, outside-click, Escape and hover behaviour
+- `blog/` holds the Suede blog: an index, one folder per post and an RSS feed at `blog/feed.xml`; each post carries BlogPosting and BreadcrumbList JSON-LD (plus FAQPage or HowTo where the page renders them) and is listed in `sitemap.xml`, `llms.txt`, `llms-full.txt` and the `PAGES` map in `tests/verify_site.py`
 - `assets/js/site.js` contains small progressive enhancements
 - `api/` holds the Vercel serverless handlers (`book`, `book-call`, `contact`, `investors`)
 - `tests/verify_site.py` validates page coverage and SEO-critical markup
