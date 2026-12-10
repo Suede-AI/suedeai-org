@@ -311,6 +311,15 @@ Training crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended and others) and ans
 WHAT IS LLMS.TXT? (https://suedeai.org/blog/what-is-llms-txt/)
 llms.txt is a Markdown file that summarizes a site for language models. The AI Crawler Access Index found 95 llms.txt candidates among the top 1,000 domains on December 3, 2026, 9.5 percent of the sample.
 
+SCHEMA MARKUP FOR AI SEARCH (https://suedeai.org/blog/schema-markup-for-ai-search/)
+Structured data states a page's facts in machine-readable form. Organization with a stable @id and sameAs, Person, Service, Article and BreadcrumbList matter most. Google says special structured data is not required for AI Overviews or AI Mode; markup should match the visible page.
+
+HOW TO MEASURE AI VISIBILITY (https://suedeai.org/blog/how-to-measure-ai-visibility/)
+Write ten to twenty fixed buyer questions, ask ChatGPT, Perplexity and Google's AI results each one three times, record whether the business is named, how it is described and which sources are cited, and repeat monthly and around each release.
+
+ENTITY SEO FOR SMALL BUSINESSES (https://suedeai.org/blog/entity-seo-for-small-businesses/)
+Write a canonical fact sheet, make the website and its Organization schema the source, align Google Business Profile and directories, connect profiles such as LinkedIn, Crunchbase and Wikidata, retire old names through alternateName, and correct the sources behind wrong AI answers.
+
 ## Frequently asked questions
 
 ### What is Suede?

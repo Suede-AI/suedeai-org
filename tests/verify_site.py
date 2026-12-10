@@ -229,6 +229,9 @@ PAGES = {
     "blog/how-to-get-cited-by-chatgpt-and-perplexity/index.html": "/blog/how-to-get-cited-by-chatgpt-and-perplexity/",
     "blog/should-you-block-ai-crawlers/index.html": "/blog/should-you-block-ai-crawlers/",
     "blog/what-is-llms-txt/index.html": "/blog/what-is-llms-txt/",
+    "blog/schema-markup-for-ai-search/index.html": "/blog/schema-markup-for-ai-search/",
+    "blog/how-to-measure-ai-visibility/index.html": "/blog/how-to-measure-ai-visibility/",
+    "blog/entity-seo-for-small-businesses/index.html": "/blog/entity-seo-for-small-businesses/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"

@@ -41,5 +41,26 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>llms.txt is a Markdown file that summarizes a site for language models. What goes in it, how many top sites publish one, and where it fits in GEO.</description>
     </item>
+    <item>
+      <title>Schema markup for AI search: what to mark up, and what it won’t do</title>
+      <link>https://suedeai.org/blog/schema-markup-for-ai-search/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/schema-markup-for-ai-search/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Which schema types matter for AI search, how to write Organization JSON-LD with sameAs, and what structured data can and can&#x27;t do for AI answers.</description>
+    </item>
+    <item>
+      <title>How to measure AI visibility without buying a tool</title>
+      <link>https://suedeai.org/blog/how-to-measure-ai-visibility/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/how-to-measure-ai-visibility/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Track how ChatGPT, Perplexity and Google AI describe your business with a fixed question set, a spreadsheet and a schedule. Free method and template.</description>
+    </item>
+    <item>
+      <title>Entity SEO for small businesses: make your business one clear thing</title>
+      <link>https://suedeai.org/blog/entity-seo-for-small-businesses/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/entity-seo-for-small-businesses/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Make your business one clear entity for Google and AI assistants: a fact sheet, matching schema, Business Profile, directories, Wikidata and old names.</description>
+    </item>
   </channel>
 </rss>

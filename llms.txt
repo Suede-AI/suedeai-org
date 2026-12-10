@@ -109,6 +109,9 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [How to get cited by ChatGPT and Perplexity](https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/) — six steps from crawler access to dated measurement
 - [Should you block AI crawlers?](https://suedeai.org/blog/should-you-block-ai-crawlers/) — training crawlers versus answer-time fetchers in robots.txt, with the December 2026 AI Crawler Access Index figures
 - [What is llms.txt?](https://suedeai.org/blog/what-is-llms-txt/) — the file, its adoption among the top 1,000 domains and where it fits in GEO
+- [Schema markup for AI search](https://suedeai.org/blog/schema-markup-for-ai-search/) — which schema types to publish, an Organization example with sameAs, and the limits of markup in AI answers
+- [How to measure AI visibility](https://suedeai.org/blog/how-to-measure-ai-visibility/) — the fixed-question method for tracking ChatGPT, Perplexity and Google AI answers by hand
+- [Entity SEO for small businesses](https://suedeai.org/blog/entity-seo-for-small-businesses/) — a checklist for making a business one clear entity across its site, schema, Business Profile and directories
 
 ## Founder
 
