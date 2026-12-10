@@ -95,22 +95,7 @@
       "permanent": true
     },
     {
-      "source": "/blog/page/:n",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/category/:path*",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/tag/:path*",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/author/:path*",
+      "source": "/blog/(page|category|tag|author)/(.*)",
       "destination": "/blog/",
       "permanent": true
     },
