@@ -22,8 +22,8 @@
   --body: #b4bcd6;
   --muted: #949ec0;
   --accent: #06cfef;
-  --accent-soft: rgba(6, 207, 239, 0.12);
-  --accent-glow: rgba(6, 207, 239, 0.35);
+  --accent-soft: rgba(79, 70, 229, 0.12);
+  --accent-glow: rgba(79, 70, 229, 0.35);
   --fill: #ffffff;
   --on-fill: #0c1127;
   --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
@@ -281,7 +281,7 @@
 .inv-note a {
   color: var(--accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(6, 207, 239, 0.35);
+  border-bottom: 1px solid rgba(79, 70, 229, 0.35);
   transition: border-color 0.2s, color 0.2s;
 }
 .inv-link:hover,
@@ -329,9 +329,9 @@
   animation: inv-ping 2.4s infinite;
 }
 @keyframes inv-ping {
-  0% { box-shadow: 0 0 0 0 rgba(6, 207, 239, 0.55); }
-  70% { box-shadow: 0 0 0 0.6rem rgba(6, 207, 239, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(6, 207, 239, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.55); }
+  70% { box-shadow: 0 0 0 0.6rem rgba(79, 70, 229, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0); }
 }
 
 /* ---------- Buttons ---------- */
@@ -365,12 +365,12 @@
 .inv-page .inv__btn--primary {
   background: var(--fill);
   color: var(--on-fill);
-  box-shadow: 0 20px 40px -16px rgba(6, 207, 239, 0.5);
+  box-shadow: 0 20px 40px -16px rgba(79, 70, 229, 0.5);
 }
 .inv-btn--primary:hover,
 .inv-page .inv__btn--primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08), 0 24px 50px -16px rgba(6, 207, 239, 0.7);
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08), 0 24px 50px -16px rgba(79, 70, 229, 0.7);
 }
 .inv-btn__arr {
   transition: transform 0.25s var(--ease);
@@ -380,7 +380,7 @@
 }
 .inv-btn--ghost {
   border-color: var(--hairline-2);
-  background: rgba(22, 31, 60, 0.55);
+  background: #ffffff;
   color: var(--ink);
 }
 .inv-btn--ghost:hover {
@@ -417,7 +417,7 @@
   padding-top: clamp(3.5rem, 2rem + 6vw, 7.5rem);
   padding-bottom: clamp(3.5rem, 2rem + 4vw, 6rem);
   background:
-    radial-gradient(60% 70% at 80% 38%, #16306a 0%, rgba(12, 17, 39, 0) 70%),
+    radial-gradient(60% 70% at 80% 38%, rgba(196, 188, 255, 0.55) 0%, rgba(250, 251, 253, 0) 70%),
     radial-gradient(110% 80% at 100% 0%, var(--lift) 0%, var(--ground) 55%, var(--ground-deep) 100%);
 }
 .inv-hero__grid {
@@ -435,7 +435,7 @@
   border: 1px solid var(--hairline);
   border-radius: 10px;
   overflow: hidden;
-  background: rgba(22, 31, 60, 0.7);
+  background: #ffffff;
   backdrop-filter: blur(6px);
 }
 .inv-hero__meta > div {
@@ -474,7 +474,7 @@
   position: absolute;
   inset: 8%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(6, 207, 239, 0.22), transparent 65%);
+  background: radial-gradient(circle, rgba(79, 70, 229, 0.22), transparent 65%);
   filter: blur(20px);
   animation: inv-breathe 6s ease-in-out infinite;
 }
@@ -496,7 +496,7 @@
   height: 100%;
   overflow: visible;
   color: var(--ink);
-  filter: drop-shadow(0 0 40px rgba(6, 207, 239, 0.2));
+  filter: drop-shadow(0 0 40px rgba(79, 70, 229, 0.2));
 }
 .inv-arc {
   stroke-dasharray: var(--len);
@@ -545,7 +545,7 @@
   background: var(--surface-2);
 }
 .inv-strip__cell--hot {
-  background: linear-gradient(160deg, rgba(6, 207, 239, 0.16), var(--surface) 62%);
+  background: linear-gradient(160deg, rgba(79, 70, 229, 0.16), var(--surface) 62%);
 }
 .inv-strip__main {
   display: flex;
@@ -628,7 +628,7 @@
   padding: clamp(1.5rem, 1rem + 1.6vw, 2.4rem);
 }
 .inv-versus__side + .inv-versus__mid + .inv-versus__side {
-  background: linear-gradient(200deg, rgba(6, 207, 239, 0.08), transparent 55%);
+  background: linear-gradient(200deg, rgba(79, 70, 229, 0.08), transparent 55%);
 }
 .inv-versus__mid {
   position: relative;
@@ -796,7 +796,7 @@
   border-color: var(--accent);
   background: var(--accent);
   color: var(--on-fill);
-  box-shadow: 0 0 0 8px rgba(6, 207, 239, 0.08), 0 0 44px rgba(6, 207, 239, 0.4);
+  box-shadow: 0 0 0 8px rgba(79, 70, 229, 0.08), 0 0 44px rgba(79, 70, 229, 0.4);
 }
 .inv-page .inv-stage__name {
   margin-bottom: 0.6rem;
@@ -846,7 +846,7 @@
   gap: 0.4rem;
   padding: 0.65rem 0.9rem;
   border-bottom: 1px solid var(--hairline);
-  background: #10182f;
+  background: #221d45;
 }
 .inv-frame__bar i,
 .inv-term__bar i {
@@ -899,7 +899,7 @@
   border-bottom: 0;
 }
 .inv-ledger th {
-  background: rgba(16, 24, 47, 0.8);
+  background: #f8f8fc;
   font-family: var(--mono);
   font-size: 0.6875rem;
   font-weight: 500;
@@ -959,7 +959,7 @@
   background: var(--term);
 }
 .inv-frame--dev .inv-ledger tbody tr:hover {
-  background: rgba(27, 38, 73, 0.6);
+  background: rgba(255, 255, 255, 0.06);
 }
 
 /* ---------- Traction ---------- */
@@ -985,7 +985,7 @@
   background: var(--surface);
 }
 .inv-nums li:first-child {
-  background: linear-gradient(160deg, rgba(6, 207, 239, 0.16), var(--surface) 62%);
+  background: linear-gradient(160deg, rgba(79, 70, 229, 0.16), var(--surface) 62%);
 }
 .inv-nums__v {
   font-family: var(--serif);
@@ -1081,7 +1081,7 @@
 .inv-apps__head .inv-h3 a {
   color: var(--accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(6, 207, 239, 0.35);
+  border-bottom: 1px solid rgba(79, 70, 229, 0.35);
 }
 .inv-apps__head .inv-note {
   margin: 0;
@@ -1218,12 +1218,12 @@ a.inv-apps__name:hover {
   align-items: center;
   margin-top: clamp(2.5rem, 2rem + 2vw, 3.5rem);
   padding: clamp(1.5rem, 1rem + 1.5vw, 2.3rem);
-  border: 1px solid rgba(6, 207, 239, 0.45);
+  border: 1px solid rgba(79, 70, 229, 0.45);
   border-radius: var(--radius);
   background:
-    radial-gradient(70% 120% at 0% 0%, rgba(6, 207, 239, 0.12), transparent 60%),
+    radial-gradient(70% 120% at 0% 0%, rgba(79, 70, 229, 0.12), transparent 60%),
     var(--surface);
-  box-shadow: 0 0 0 6px rgba(6, 207, 239, 0.04);
+  box-shadow: 0 0 0 6px rgba(79, 70, 229, 0.04);
 }
 .inv-boundary__icon {
   display: grid;
@@ -1402,7 +1402,7 @@ a.inv-apps__name:hover {
   margin: 0;
   padding: 0.85rem 1.2rem;
   border-bottom: 1px solid var(--hairline);
-  background: #10182f;
+  background: #221d45;
 }
 .inv-prices__meta {
   font-family: var(--mono);
@@ -1416,7 +1416,7 @@ a.inv-apps__name:hover {
   align-items: center;
   gap: 0.5rem;
   padding: 0.28rem 0.7rem;
-  border: 1px solid rgba(6, 207, 239, 0.4);
+  border: 1px solid rgba(79, 70, 229, 0.4);
   border-radius: 999px;
   background: var(--accent-soft);
   font-family: var(--mono);
@@ -1557,7 +1557,7 @@ a.inv-apps__name:hover {
   background: var(--surface);
 }
 .inv-books__list li.is-hot {
-  background: linear-gradient(160deg, rgba(6, 207, 239, 0.14), var(--surface) 70%);
+  background: linear-gradient(160deg, rgba(79, 70, 229, 0.14), var(--surface) 70%);
 }
 .inv-books__list a {
   min-width: 0;
@@ -1581,7 +1581,7 @@ a.inv-apps__name:hover {
 /* ---------- Ask ---------- */
 .inv-ask {
   background:
-    radial-gradient(60% 60% at 50% 105%, rgba(6, 207, 239, 0.16), transparent 70%),
+    radial-gradient(60% 60% at 50% 105%, rgba(79, 70, 229, 0.16), transparent 70%),
     radial-gradient(110% 80% at 100% 0%, var(--lift) 0%, var(--ground) 55%, var(--ground-deep) 100%);
 }
 .inv-ask .inv-h2 {
@@ -1599,7 +1599,7 @@ a.inv-apps__name:hover {
 }
 .inv-terms > div {
   padding: 1.1rem 1.3rem;
-  background: rgba(22, 31, 60, 0.92);
+  background: #ffffff;
 }
 .inv-terms dt {
   font-family: var(--mono);
@@ -1678,9 +1678,9 @@ a.inv-apps__name:hover {
 .inv-milestone {
   margin-top: 1.4rem;
   padding: clamp(1.6rem, 1rem + 2vw, 2.6rem);
-  border: 1px solid rgba(6, 207, 239, 0.4);
+  border: 1px solid rgba(79, 70, 229, 0.4);
   border-radius: var(--radius);
-  background: linear-gradient(120deg, rgba(6, 207, 239, 0.12), rgba(22, 31, 60, 0.9) 55%);
+  background: linear-gradient(120deg, rgba(79, 70, 229, 0.12), rgba(255, 255, 255, 0.92) 55%);
 }
 .inv-milestone__lab {
   display: flex;
@@ -1747,7 +1747,7 @@ a.inv-apps__name:hover {
   padding: clamp(1.4rem, 1rem + 2vw, 2.6rem);
   border: 1px solid var(--hairline-2);
   border-radius: 14px;
-  background: linear-gradient(180deg, rgba(27, 38, 73, 0.9), rgba(22, 31, 60, 0.95));
+  background: #ffffff;
   box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 .inv-page .inv__form {
@@ -1828,7 +1828,7 @@ a.inv-apps__name:hover {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
   border-color: var(--accent);
-  box-shadow: 0 0 0 5px rgba(6, 207, 239, 0.16);
+  box-shadow: 0 0 0 5px rgba(79, 70, 229, 0.16);
 }
 .inv-page .inv__checks {
   display: grid;
@@ -1893,7 +1893,7 @@ a.inv-apps__name:hover {
 }
 .inv-page .inv__status:not(:empty) {
   padding: 0.8rem 1rem;
-  border: 1px solid rgba(6, 207, 239, 0.4);
+  border: 1px solid rgba(79, 70, 229, 0.4);
   border-radius: 8px;
   background: var(--accent-soft);
 }
@@ -1999,7 +1999,7 @@ a.inv-apps__name:hover {
   min-height: calc(100vh - 64px);
   min-height: calc(100dvh - 64px);
   background:
-    radial-gradient(60% 70% at 78% 40%, #16306a 0%, rgba(12, 17, 39, 0) 70%),
+    radial-gradient(60% 70% at 78% 40%, rgba(196, 188, 255, 0.55) 0%, rgba(250, 251, 253, 0) 70%),
     radial-gradient(110% 80% at 100% 0%, var(--lift) 0%, var(--ground) 55%, var(--ground-deep) 100%);
 }
 .inv-thanks > .inv-wrap {
@@ -2040,7 +2040,7 @@ a.inv-apps__name:hover {
   width: 56%;
   height: 56%;
   color: var(--ink);
-  filter: drop-shadow(0 0 40px rgba(6, 207, 239, 0.25));
+  filter: drop-shadow(0 0 40px rgba(79, 70, 229, 0.25));
 }
 .inv-thanks__steps {
   display: grid;
@@ -2056,14 +2056,14 @@ a.inv-apps__name:hover {
 }
 .inv-thanks__steps li {
   padding: 1.1rem 1.2rem;
-  background: rgba(22, 31, 60, 0.92);
+  background: #ffffff;
   color: var(--body);
   font-size: 0.93rem;
   line-height: 1.5;
   text-wrap: balance;
 }
 .inv-thanks__steps li.is-done {
-  background: linear-gradient(160deg, rgba(6, 207, 239, 0.16), rgba(22, 31, 60, 0.92) 65%);
+  background: linear-gradient(160deg, rgba(79, 70, 229, 0.16), #ffffff 65%);
 }
 .inv-thanks__steps span {
   display: block;
@@ -2092,7 +2092,7 @@ a.inv-apps__name:hover {
   padding: 0.45rem 0.95rem;
   border: 1px solid var(--hairline-2);
   border-radius: 999px;
-  background: rgba(22, 31, 60, 0.6);
+  background: #ffffff;
   font-family: var(--mono);
   font-size: 0.7rem;
   letter-spacing: 0.12em;
