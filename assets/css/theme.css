@@ -1189,3 +1189,23 @@ body.editorial #proof .cred-row dt {
   background: rgba(255, 255, 255, 0.06);
   color: var(--sx-lilac);
 }
+
+/* 404 */
+.link-list-404 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 4px 24px;
+  margin: 8px 0 0;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--sx-line);
+  list-style: none;
+}
+.link-list-404 a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  color: var(--sx-indigo-text);
+  text-decoration: underline;
+  text-decoration-color: #bfb8e7;
+  text-underline-offset: 4px;
+}
