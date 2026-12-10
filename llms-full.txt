@@ -320,6 +320,15 @@ Write ten to twenty fixed buyer questions, ask ChatGPT, Perplexity and Google's 
 ENTITY SEO FOR SMALL BUSINESSES (https://suedeai.org/blog/entity-seo-for-small-businesses/)
 Write a canonical fact sheet, make the website and its Organization schema the source, align Google Business Profile and directories, connect profiles such as LinkedIn, Crunchbase and Wikidata, retire old names through alternateName, and correct the sources behind wrong AI answers.
 
+HOW TO WRITE ANSWER-FIRST CONTENT (https://suedeai.org/blog/how-to-write-answer-first-content/)
+Collect real buyer questions, give each a heading, answer it completely in the first 40 to 60 words with the business named and the specifics a buyer needs, use lists and tables for steps and comparisons, close with an FAQ and keep the facts current.
+
+TECHNICAL SEO FOR AI SEARCH (https://suedeai.org/blog/technical-seo-for-ai-search/)
+Eight checks: a 200 response to the crawlers that matter (firewalls included), content in the server-rendered HTML, one URL per page, sitemaps with true lastmod dates, fast and stable mobile pages, markup that matches the page, noindex on machine files, and internal links to every page.
+
+DIGITAL PR FOR GEO (https://suedeai.org/blog/digital-pr-for-geo/)
+Find the sources AI assistants cite in your category, complete directory profiles and earn rankings and reviews, get into comparison articles, publish original data, pitch real news, correct wrong records, and never fake reviews or buy links.
+
 ## Frequently asked questions
 
 ### What is Suede?

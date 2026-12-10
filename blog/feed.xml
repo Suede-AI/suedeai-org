@@ -62,5 +62,26 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Make your business one clear entity for Google and AI assistants: a fact sheet, matching schema, Business Profile, directories, Wikidata and old names.</description>
     </item>
+    <item>
+      <title>How to write answer-first pages that AI assistants quote</title>
+      <link>https://suedeai.org/blog/how-to-write-answer-first-content/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/how-to-write-answer-first-content/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Answer engines quote pages that answer first. How to pick the questions, write a 40-to-60-word answer, add the specifics and structure the rest.</description>
+    </item>
+    <item>
+      <title>Technical SEO for AI search: a checklist for the crawlers that cite you</title>
+      <link>https://suedeai.org/blog/technical-seo-for-ai-search/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/technical-seo-for-ai-search/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.</description>
+    </item>
+    <item>
+      <title>Digital PR for GEO: earn the sources AI assistants cite</title>
+      <link>https://suedeai.org/blog/digital-pr-for-geo/</link>
+      <guid isPermaLink="true">https://suedeai.org/blog/digital-pr-for-geo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI assistants quote what others publish about you. How to find the sources they cite in your category and earn rankings, reviews, comparisons and coverage.</description>
+    </item>
   </channel>
 </rss>

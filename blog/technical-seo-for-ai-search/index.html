@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Technical SEO for AI Search: A Crawler Checklist | Suede</title>
+  <meta name="description" content="Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.">
+  <link rel="canonical" href="https://suedeai.org/blog/technical-seo-for-ai-search/">
+  <link rel="alternate" type="application/rss+xml" title="Suede blog" href="https://suedeai.org/blog/feed.xml">
+  <meta property="og:title" content="Technical SEO for AI Search: A Crawler Checklist | Suede">
+  <meta property="og:description" content="Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Suede">
+  <meta property="og:url" content="https://suedeai.org/blog/technical-seo-for-ai-search/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-10T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-10T00:00:00Z">
+  <meta property="article:section" content="AI search">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Technical SEO for AI Search: A Crawler Checklist | Suede">
+  <meta name="twitter:description" content="Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="technical SEO for AI search, AI crawler checklist, JavaScript rendering AI crawlers, canonical tags, sitemap lastmod, Core Web Vitals, Suede SEO">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/blog/technical-seo-for-ai-search/#webpage", "name": "Technical SEO for AI Search: A Crawler Checklist | Suede", "url": "https://suedeai.org/blog/technical-seo-for-ai-search/", "description": "Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://suedeai.org/blog/"}, {"@type": "ListItem", "position": 3, "name": "Technical SEO for AI search: a checklist for the crawlers that cite you", "item": "https://suedeai.org/blog/technical-seo-for-ai-search/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Technical SEO for AI search: a checklist for the crawlers that cite you", "description": "Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.", "mainEntityOfPage": "https://suedeai.org/blog/technical-seo-for-ai-search/", "url": "https://suedeai.org/blog/technical-seo-for-ai-search/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@id": "https://suedeai.ai/#organization"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en-US", "keywords": "technical SEO for AI search, AI crawler checklist, JavaScript rendering AI crawlers, canonical tags, sitemap lastmod, Core Web Vitals, Suede SEO", "isPartOf": {"@type": "Blog", "@id": "https://suedeai.org/blog/#blog", "name": "Suede blog", "url": "https://suedeai.org/blog/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do AI crawlers render JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "Vercel and MERJ’s December 2024 study found that GPTBot, ClaudeBot and the other major AI crawlers did not execute JavaScript, while Googlebot and Applebot render pages. Serve important content in the initial HTML."}}, {"@type": "Question", "name": "How do I test what an AI crawler sees?", "acceptedAnswer": {"@type": "Answer", "text": "Request the page with the crawler’s user agent, for example with curl, and check both the status code and the returned HTML. A 403 or an HTML shell with no text means the crawler gets nothing to cite."}}, {"@type": "Question", "name": "What is the most common technical blocker for AI search?", "acceptedAnswer": {"@type": "Answer", "text": "Blocked or failed responses: a robots.txt rule, a firewall returning 403, or a page that only shows content after JavaScript runs. Check those before anything else."}}]}
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://suedeai.agency/#suede-seo",
+  "name": "Suede SEO",
+  "url": "https://suedeai.agency/",
+  "parentOrganization": {
+    "@id": "https://suedeai.ai/#organization"
+  }
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Blog</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li aria-current="page">Technical SEO for AI search: a checklist for the crawlers that cite you</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Technical SEO</span>
+      <h1>Technical SEO for AI search: a checklist for the crawlers that cite you</h1>
+      <p class="lede">Before an assistant can cite a page, its crawler has to receive the page, read the content in the HTML and know which URL is the real one. These eight checks cover that path, with the numbers from this site as a worked example.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · <time datetime="2026-12-10">December 10, 2026</time></p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <article class="panel">
+          <h2>1. Return a 200 to the crawlers that matter</h2>
+          <p>robots.txt is only half the access question; firewalls, CDNs and bot-protection services block crawlers too. Between Suede’s September and December 2026 runs of the <a href="https://suedeai.ai/blog/ai-crawler-access-index" target="_blank" rel="noopener">AI Crawler Access Index</a>, seventeen of the top 1,000 domains became unreadable, nine of them now answering 403. Test your own pages with each user agent:</p>
+          <pre><code>curl -s -o /dev/null -w "%{http_code}\n" \
+  -A "Mozilla/5.0 (compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot)" \
+  https://example.com/services/</code></pre>
+          <p>Repeat with PerplexityBot and Googlebot strings, and see <a href="/blog/should-you-block-ai-crawlers/">should you block AI crawlers?</a> for which agents to allow.</p>
+        </article>
+        <article class="panel">
+          <h2>2. Put the content in the HTML</h2>
+          <p>Vercel and MERJ’s <a href="https://vercel.com/blog/the-rise-of-the-ai-crawler" target="_blank" rel="noopener">December 2024 study of AI crawler traffic</a> found that the major AI crawlers, including GPTBot and ClaudeBot, fetched JavaScript files but did not execute them; Googlebot and Applebot render pages. A page whose text, prices or links appear only after client-side JavaScript runs looks empty to a crawler that reads raw HTML. Server-render or pre-render the pages you want cited, and check the source with your browser’s View Source rather than the inspector.</p>
+        </article>
+        <article class="panel">
+          <h2>3. One URL per page</h2>
+          <p>Pick one version of every URL and point everything at it: a <code>rel="canonical"</code> on the page, internal links that use it, and a single redirect from every variant. suedeai.org answers <code>http://</code> and <code>www.</code> requests with one 308 redirect to <code>https://suedeai.org/</code>, and every page carries a trailing slash, so each page has exactly one address to cite.</p>
+        </article>
+        <article class="panel">
+          <h2>4. Sitemaps with honest dates</h2>
+          <p>List every indexable URL, and nothing that redirects or is noindexed. Keep <code>lastmod</code> true: on this site it is derived from each page’s last git commit, and the same date feeds the page’s <code>dateModified</code>, so search engines see a date move only when the page changed. Submit the sitemap in Google Search Console and Bing Webmaster Tools; Bing also accepts instant notifications through IndexNow, and Bing’s index feeds Microsoft Copilot.</p>
+        </article>
+        <article class="panel">
+          <h2>5. Fast and stable on a phone</h2>
+          <p>Slow pages are fetched and rendered less reliably, and they lose the visitors an answer sends. Measure Largest Contentful Paint and Cumulative Layout Shift on a throttled mobile profile. On December 10, 2026, suedeai.org pages measured an LCP between 692 and 1,636 milliseconds and a CLS of 0 on an emulated Pixel 7 at 1.6 Mbps with 150 ms latency and four-times CPU slowdown,.</p>
+        </article>
+        <article class="panel">
+          <h2>6. Markup that matches the page</h2>
+          <p>Publish Organization, Person, Service, Article and BreadcrumbList JSON-LD that repeats what the page says. This site’s tests fail a build when a breadcrumb in the markup is missing from the visible trail, or when a FAQ question in the markup is not a heading on the page. <a href="/blog/schema-markup-for-ai-search/">Schema markup for AI search</a> has the details.</p>
+        </article>
+        <article class="panel">
+          <h2>7. Keep machine files out of the index</h2>
+          <p>Files written for machines, such as llms.txt, JSON feeds and thank-you pages, should not compete with your pages in search results. suedeai.org serves <code>X-Robots-Tag: noindex, follow</code> on its <a href="/blog/what-is-llms-txt/">llms.txt</a> and JSON files, and a <code>noindex</code> meta tag on its form confirmation pages, while their links stay crawlable.</p>
+        </article>
+        <article class="panel">
+          <h2>8. Link every page from somewhere</h2>
+          <p>Crawlers find pages through links. Before suedeai.org’s footer linked every topic page, Search Console listed ten of its URLs as “Discovered – currently not indexed” and five as “Crawled – currently not indexed”, each page having only two to eight internal links. The site now links all of them from every footer, and a test fails if one drops out.</p>
+        </article>
+        <article class="panel">
+          <h2>Have it done for you</h2>
+          <p>Technical SEO is the fifth layer of <a href="https://suedeai.agency/full-stack-geo" target="_blank" rel="noopener">Suede SEO’s full-stack GEO</a>: indexing, canonical conflicts, redirects, rendering and internal links, each fix shipped with a before-and-after readback of the live page. <a href="https://suedeai.agency/" target="_blank" rel="noopener">Request the free assessment on suedeai.agency</a>.</p>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">Technical SEO questions</h2>
+          <h3>Do AI crawlers render JavaScript?</h3>
+          <p>Vercel and MERJ’s December 2024 study found that GPTBot, ClaudeBot and the other major AI crawlers did not execute JavaScript, while Googlebot and Applebot render pages. Serve important content in the initial HTML.</p>
+          <h3>How do I test what an AI crawler sees?</h3>
+          <p>Request the page with the crawler’s user agent, for example with curl, and check both the status code and the returned HTML. A 403 or an HTML shell with no text means the crawler gets nothing to cite.</p>
+          <h3>What is the most common technical blocker for AI search?</h3>
+          <p>Blocked or failed responses: a robots.txt rule, a firewall returning 403, or a page that only shows content after JavaScript runs. Check those before anything else.</p>
+        </section>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is the founder and CEO of Suede and runs Suede SEO, its GEO, AEO and SEO practice. He has 63 pull requests merged across 54 external repositories, holds five Semrush Academy certificates and HubSpot Academy’s AEO Fundamentals certification, and wrote <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a>, Suede’s book on getting cited in AI answers.</p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Suede blog</h2>
+        <ul>
+          <li><a href="/blog/what-is-suede-seo/">What is Suede SEO?</a></li>
+          <li><a href="/blog/geo-vs-aeo-vs-seo/">GEO vs AEO vs SEO: what each one optimizes</a></li>
+          <li><a href="/blog/how-to-get-cited-by-chatgpt-and-perplexity/">How to get your site cited by ChatGPT, Perplexity and Google AI</a></li>
+          <li><a href="/blog/should-you-block-ai-crawlers/">Should you block AI crawlers in robots.txt?</a></li>
+          <li><a href="/blog/what-is-llms-txt/">What is llms.txt, and does your site need one?</a></li>
+          <li><a href="/blog/schema-markup-for-ai-search/">Schema markup for AI search: what to mark up, and what it won’t do</a></li>
+          <li><a href="/blog/how-to-measure-ai-visibility/">How to measure AI visibility without buying a tool</a></li>
+          <li><a href="/blog/entity-seo-for-small-businesses/">Entity SEO for small businesses: make your business one clear thing</a></li>
+          <li><a href="/blog/how-to-write-answer-first-content/">How to write answer-first pages that AI assistants quote</a></li>
+          <li><a href="/blog/technical-seo-for-ai-search/" aria-current="page">Technical SEO for AI search: a checklist for the crawlers that cite you</a></li>
+          <li><a href="/blog/digital-pr-for-geo/">Digital PR for GEO: earn the sources AI assistants cite</a></li>
+          <li><a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO practice</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>

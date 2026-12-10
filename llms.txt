@@ -112,6 +112,9 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [Schema markup for AI search](https://suedeai.org/blog/schema-markup-for-ai-search/) — which schema types to publish, an Organization example with sameAs, and the limits of markup in AI answers
 - [How to measure AI visibility](https://suedeai.org/blog/how-to-measure-ai-visibility/) — the fixed-question method for tracking ChatGPT, Perplexity and Google AI answers by hand
 - [Entity SEO for small businesses](https://suedeai.org/blog/entity-seo-for-small-businesses/) — a checklist for making a business one clear entity across its site, schema, Business Profile and directories
+- [How to write answer-first content](https://suedeai.org/blog/how-to-write-answer-first-content/) — the AEO writing method: question headings, a 40-to-60-word answer, specifics, lists and FAQs
+- [Technical SEO for AI search](https://suedeai.org/blog/technical-seo-for-ai-search/) — eight checks from crawler responses and JavaScript rendering to canonicals, sitemaps, speed and internal links
+- [Digital PR for GEO](https://suedeai.org/blog/digital-pr-for-geo/) — finding the third-party sources AI assistants cite and earning an accurate place in them
 
 ## Founder
 

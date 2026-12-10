@@ -232,6 +232,9 @@ PAGES = {
     "blog/schema-markup-for-ai-search/index.html": "/blog/schema-markup-for-ai-search/",
     "blog/how-to-measure-ai-visibility/index.html": "/blog/how-to-measure-ai-visibility/",
     "blog/entity-seo-for-small-businesses/index.html": "/blog/entity-seo-for-small-businesses/",
+    "blog/how-to-write-answer-first-content/index.html": "/blog/how-to-write-answer-first-content/",
+    "blog/technical-seo-for-ai-search/index.html": "/blog/technical-seo-for-ai-search/",
+    "blog/digital-pr-for-geo/index.html": "/blog/digital-pr-for-geo/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"
