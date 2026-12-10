@@ -83,7 +83,7 @@ async function insertRow(table, row) {
   return { ok: true };
 }
 
-async function sendEmail(payload) {
+async function sendViaResend(payload) {
   const config = getResendConfig();
 
   if (!config) {
@@ -164,6 +164,59 @@ function readField(source, key) {
 function parseFormEncoded(value) {
   const params = new URLSearchParams(String(value || ""));
   return Object.fromEntries(params.entries());
+}
+
+// When the site's own Resend key is missing or rejected, the same message goes
+// through the shared relay (a Supabase Edge Function that holds a working Resend
+// key). Set EMAIL_RELAY_URL and EMAIL_RELAY_SECRET to enable it. Only failures
+// the relay can fix are retried: no key, an auth rejection, or a network error.
+// A Resend validation error (bad address, 422) would fail the same way twice.
+function getRelayConfig() {
+  const url = getEnv("EMAIL_RELAY_URL");
+  const secret = getEnv("EMAIL_RELAY_SECRET");
+  return url && secret ? { url, secret } : null;
+}
+
+function relayCanHelp(result) {
+  return result.status === 503 || result.status === 502 || result.status === 401 || result.status === 403;
+}
+
+async function sendViaRelay(relay, payload) {
+  try {
+    const response = await fetch(relay.url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-relay-secret": relay.secret },
+      body: JSON.stringify(payload),
+    });
+    if (response.ok) {
+      return { ok: true, via: "relay" };
+    }
+    return {
+      ok: false,
+      status: response.status,
+      payload: { error: "Email relay failed.", details: await response.text() },
+    };
+  } catch (error) {
+    return {
+      ok: false,
+      status: 502,
+      payload: { error: "Email relay failed.", details: String(error && error.message) },
+    };
+  }
+}
+
+async function sendEmail(payload) {
+  const direct = await sendViaResend(payload);
+  if (direct.ok) {
+    return direct;
+  }
+  const relay = getRelayConfig();
+  if (!relay || !relayCanHelp(direct)) {
+    return direct;
+  }
+  console.error("[email] direct Resend send failed; using the relay", { status: direct.status });
+  const relayed = await sendViaRelay(relay, payload);
+  return relayed.ok ? relayed : { ...relayed, direct };
 }
 
 function getRequestFields(req) {
