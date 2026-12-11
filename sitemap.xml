@@ -334,4 +334,25 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/digital-pr-for-geo.png</image:loc><image:title>Digital PR for GEO: earn the sources AI assistants cite</image:title></image:image>
   </url>
+  <url>
+    <loc>https://suedeai.org/blog/how-to-appear-in-google-ai-overviews/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/how-to-appear-in-google-ai-overviews.png</image:loc><image:title>How to appear in Google AI Overviews and AI Mode</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/generative-engine-optimization-tools/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/generative-engine-optimization-tools.png</image:loc><image:title>Generative engine optimization tools: what each kind does, and the free ones</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/generative-engine-optimization-services/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/generative-engine-optimization-services.png</image:loc><image:title>Generative engine optimization services: what a GEO agency should deliver</image:title></image:image>
+  </url>
 </urlset>

@@ -235,6 +235,9 @@ PAGES = {
     "blog/how-to-write-answer-first-content/index.html": "/blog/how-to-write-answer-first-content/",
     "blog/technical-seo-for-ai-search/index.html": "/blog/technical-seo-for-ai-search/",
     "blog/digital-pr-for-geo/index.html": "/blog/digital-pr-for-geo/",
+    "blog/how-to-appear-in-google-ai-overviews/index.html": "/blog/how-to-appear-in-google-ai-overviews/",
+    "blog/generative-engine-optimization-tools/index.html": "/blog/generative-engine-optimization-tools/",
+    "blog/generative-engine-optimization-services/index.html": "/blog/generative-engine-optimization-services/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"

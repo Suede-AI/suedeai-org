@@ -329,6 +329,15 @@ Eight checks: a 200 response to the crawlers that matter (firewalls included), c
 DIGITAL PR FOR GEO (https://suedeai.org/blog/digital-pr-for-geo/)
 Find the sources AI assistants cite in your category, complete directory profiles and earn rankings and reviews, get into comparison articles, publish original data, pitch real news, correct wrong records, and never fake reviews or buy links.
 
+HOW TO APPEAR IN GOOGLE AI OVERVIEWS AND AI MODE (https://suedeai.org/blog/how-to-appear-in-google-ai-overviews/)
+Google publishes no special markup for AI Overviews or AI Mode: a page must be indexed and eligible for a snippet. Query fan-out splits one question into many searches, so cover each buyer sub-question with a direct answer. Blocking Google-Extended does not remove a site from AI Overviews; nosnippet, max-snippet and noindex do. Search Console and Bing Webmaster Tools report AI-feature impressions and citations.
+
+GENERATIVE ENGINE OPTIMIZATION TOOLS: WHAT EACH KIND DOES, AND THE FREE ONES (https://suedeai.org/blog/generative-engine-optimization-tools/)
+GEO tools sort into AI visibility trackers, crawler-access checks, structured data validators, webmaster consoles and content checks. Google Search Console, Bing Webmaster Tools, the Rich Results Test, the Schema Markup Validator and Suede's free GEO audit cost nothing. Choose a paid tracker by engines covered, how usage is counted, access to raw answers and who ships the fixes.
+
+GENERATIVE ENGINE OPTIMIZATION SERVICES: WHAT A GEO AGENCY SHOULD DELIVER (https://suedeai.org/blog/generative-engine-optimization-services/)
+GEO services cover measurement, crawler access, technical SEO, entity and schema, citable pages, digital PR and re-measurement on the same buyer questions. Engagements come as an assessment, an implementation sprint or a retainer. Suede SEO starts with a free assessment returned within three business days, then a thirty-day implementation sprint or a monthly retainer.
+
 ## Frequently asked questions
 
 ### What is Suede?

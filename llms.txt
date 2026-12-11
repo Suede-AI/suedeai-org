@@ -115,6 +115,9 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [How to write answer-first content](https://suedeai.org/blog/how-to-write-answer-first-content/) — the AEO writing method: question headings, a 40-to-60-word answer, specifics, lists and FAQs
 - [Technical SEO for AI search](https://suedeai.org/blog/technical-seo-for-ai-search/) — eight checks from crawler responses and JavaScript rendering to canonicals, sitemaps, speed and internal links
 - [Digital PR for GEO](https://suedeai.org/blog/digital-pr-for-geo/) — finding the third-party sources AI assistants cite and earning an accurate place in them
+- [How to appear in Google AI Overviews and AI Mode](https://suedeai.org/blog/how-to-appear-in-google-ai-overviews/) — what Google requires, how query fan-out picks the linked pages, and an eight-step checklist
+- [Generative engine optimization tools: what each kind does, and the free ones](https://suedeai.org/blog/generative-engine-optimization-tools/) — the five kinds of GEO tool, the free ones to start with, and Profound, Peec AI, Otterly.AI and Scrunch side by side
+- [Generative engine optimization services: what a GEO agency should deliver](https://suedeai.org/blog/generative-engine-optimization-services/) — what GEO services include, the deliverables to expect, how engagements are priced and questions to ask a GEO agency
 
 ## Founder
 
