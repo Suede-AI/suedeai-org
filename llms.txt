@@ -121,6 +121,9 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [ChatGPT shopping: how to get your products recommended in AI answers](https://suedeai.org/blog/chatgpt-shopping/) — how ChatGPT, Perplexity and Google AI Mode pick products, what the Agentic Commerce Protocol and Universal Commerce Protocol do, and a catalog checklist
 - [Is SEO dead? What AI search really changes, and what still works](https://suedeai.org/blog/is-seo-dead/) — why AI answers still run on crawled, indexed pages, what AI search changes and where a small business should spend
 - [AI-generated content and SEO: what Google allows, and what gets cited](https://suedeai.org/blog/ai-generated-content-seo/) — what Google's guidance, the scaled content abuse policy and the rater guidelines say about AI content, and a workflow for AI-assisted pages
+- [What is E-E-A-T? A checklist for SEO and the AI answers that cite you](https://suedeai.org/blog/what-is-e-e-a-t/) — Experience, Expertise, Authoritativeness and Trust explained, why Trust matters most, YMYL, and an E-E-A-T checklist for pages AI answers rely on
+- [Local SEO for small businesses: Google Business Profile, Maps and AI answers](https://suedeai.org/blog/local-seo-google-business-profile/) — how Google ranks local results, a Google Business Profile optimization checklist, citations, reviews and local answers in AI search
+- [Zero-click search: how to win when the answer comes before the click](https://suedeai.org/blog/zero-click-search/) — how many searches end without a click, what AI summaries do to click-through rates, and how to win and measure visibility without clicks
 
 ## Founder
 

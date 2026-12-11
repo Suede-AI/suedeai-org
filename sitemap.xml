@@ -376,4 +376,25 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/ai-generated-content-seo.png</image:loc><image:title>AI-generated content and SEO: what Google allows, and what gets cited</image:title></image:image>
   </url>
+  <url>
+    <loc>https://suedeai.org/blog/what-is-e-e-a-t/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/what-is-e-e-a-t.png</image:loc><image:title>What is E-E-A-T? A checklist for SEO and the AI answers that cite you</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/local-seo-google-business-profile/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/local-seo-google-business-profile.png</image:loc><image:title>Local SEO for small businesses: Google Business Profile, Maps and AI answers</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/zero-click-search/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/zero-click-search.png</image:loc><image:title>Zero-click search: how to win when the answer comes before the click</image:title></image:image>
+  </url>
 </urlset>

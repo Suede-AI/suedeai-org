@@ -241,6 +241,9 @@ PAGES = {
     "blog/chatgpt-shopping/index.html": "/blog/chatgpt-shopping/",
     "blog/is-seo-dead/index.html": "/blog/is-seo-dead/",
     "blog/ai-generated-content-seo/index.html": "/blog/ai-generated-content-seo/",
+    "blog/what-is-e-e-a-t/index.html": "/blog/what-is-e-e-a-t/",
+    "blog/local-seo-google-business-profile/index.html": "/blog/local-seo-google-business-profile/",
+    "blog/zero-click-search/index.html": "/blog/zero-click-search/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"

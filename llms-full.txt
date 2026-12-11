@@ -347,6 +347,15 @@ SEO is not dead: Google's AI Overviews and AI Mode build answers from Google's i
 AI-GENERATED CONTENT AND SEO: WHAT GOOGLE ALLOWS, AND WHAT GETS CITED (https://suedeai.org/blog/ai-generated-content-seo/)
 Google rewards helpful content however it is produced; using AI mainly to manipulate rankings violates its spam policies. The scaled content abuse policy (March 2024) covers mass-produced, low-value pages from AI, automation or people, and the rater guidelines rate low-effort AI-generated main content Lowest. Pages get cited for original data, first-hand experience and a named, accountable author.
 
+WHAT IS E-E-A-T? A CHECKLIST FOR SEO AND THE AI ANSWERS THAT CITE YOU (https://suedeai.org/blog/what-is-e-e-a-t/)
+E-E-A-T is the framework Google's Search Quality Rater Guidelines use to judge credibility: Experience (added December 2022), Expertise, Authoritativeness and Trust, the most important member. It is not a single ranking score; Google's systems use many signals. YMYL topics are held to the highest standard. Named authors, first-hand evidence, cited sources and outside recognition help both Google and AI answers trust a page.
+
+LOCAL SEO FOR SMALL BUSINESSES: GOOGLE BUSINESS PROFILE, MAPS AND AI ANSWERS (https://suedeai.org/blog/local-seo-google-business-profile/)
+Google ranks local results on relevance, distance and prominence, and a business's web ranking counts too. A verified, complete Business Profile with the right primary category, consistent name, address and phone number across listings, steady reviews and clear location pages are the main levers. AI answers about local businesses draw on the same profiles, websites, review platforms and directories.
+
+ZERO-CLICK SEARCH: HOW TO WIN WHEN THE ANSWER COMES BEFORE THE CLICK (https://suedeai.org/blog/zero-click-search/)
+SparkToro and Datos found 58.5% of US Google searches ended without a click in 2024; for every 1,000 US searches, 360 clicks went to the open web. Pew Research Center found users clicked a traditional result in 8% of visits with an AI summary against 15% without, and a link inside the summary in 1%. Win by being named in the answer, making clicks worth it, and measuring impressions, branded search and AI answer captures.
+
 ## Frequently asked questions
 
 ### What is Suede?
