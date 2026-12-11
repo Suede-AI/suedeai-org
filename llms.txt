@@ -124,6 +124,9 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [What is E-E-A-T? A checklist for SEO and the AI answers that cite you](https://suedeai.org/blog/what-is-e-e-a-t/) — Experience, Expertise, Authoritativeness and Trust explained, why Trust matters most, YMYL, and an E-E-A-T checklist for pages AI answers rely on
 - [Local SEO for small businesses: Google Business Profile, Maps and AI answers](https://suedeai.org/blog/local-seo-google-business-profile/) — how Google ranks local results, a Google Business Profile optimization checklist, citations, reviews and local answers in AI search
 - [Zero-click search: how to win when the answer comes before the click](https://suedeai.org/blog/zero-click-search/) — how many searches end without a click, what AI summaries do to click-through rates, and how to win and measure visibility without clicks
+- [SEO for small business: a practical plan for Google and AI answers](https://suedeai.org/blog/seo-for-small-business/) — what to fix first, small business SEO in AI answers, a 90-day plan, free SEO tips and how to choose small business SEO services
+- [How to use Google Search Console for SEO and AI search](https://suedeai.org/blog/google-search-console-guide/) — setting up Search Console, sitemaps, URL Inspection and Request indexing, the Page indexing and Performance reports, the generative AI report and Bing Webmaster Tools
+- [On-page SEO checklist: 15 checks for Google and AI answers](https://suedeai.org/blog/on-page-seo-checklist/) — 15 on-page checks from title tag and meta description to headings, answers, internal links, images, schema and Core Web Vitals, and how on-page differs from off-page and technical SEO
 
 ## Founder
 

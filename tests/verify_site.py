@@ -244,6 +244,9 @@ PAGES = {
     "blog/what-is-e-e-a-t/index.html": "/blog/what-is-e-e-a-t/",
     "blog/local-seo-google-business-profile/index.html": "/blog/local-seo-google-business-profile/",
     "blog/zero-click-search/index.html": "/blog/zero-click-search/",
+    "blog/seo-for-small-business/index.html": "/blog/seo-for-small-business/",
+    "blog/google-search-console-guide/index.html": "/blog/google-search-console-guide/",
+    "blog/on-page-seo-checklist/index.html": "/blog/on-page-seo-checklist/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"

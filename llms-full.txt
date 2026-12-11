@@ -356,6 +356,15 @@ Google ranks local results on relevance, distance and prominence, and a business
 ZERO-CLICK SEARCH: HOW TO WIN WHEN THE ANSWER COMES BEFORE THE CLICK (https://suedeai.org/blog/zero-click-search/)
 SparkToro and Datos found 58.5% of US Google searches ended without a click in 2024; for every 1,000 US searches, 360 clicks went to the open web. Pew Research Center found users clicked a traditional result in 8% of visits with an AI summary against 15% without, and a link inside the summary in 1%. Win by being named in the answer, making clicks worth it, and measuring impressions, branded search and AI answer captures.
 
+SEO FOR SMALL BUSINESS: A PRACTICAL PLAN FOR GOOGLE AND AI ANSWERS (https://suedeai.org/blog/seo-for-small-business/)
+SEO for a small business means winning local searches, service searches and searches for its name. Fix in order: a verified, complete Google Business Profile, a fast indexable website, Search Console, one page per service and location, consistent listings and steady reviews, then helpful answers and outside mentions. AI answers draw on the same sources; across iOS and Android, ChatGPT drove 47% of all Suede's app downloads. Google says SEO typically takes four months to a year to show its benefits.
+
+HOW TO USE GOOGLE SEARCH CONSOLE FOR SEO AND AI SEARCH (https://suedeai.org/blog/google-search-console-guide/)
+Google Search Console reports how Google crawls, indexes and shows a site. Use a Domain property (DNS verification) where possible, submit the sitemap, use URL Inspection and Request indexing for key pages (each property has a daily limit), read the Page indexing report for pages you want in Search, and use the Performance report (16 months) for near-miss queries. AI Overviews and AI Mode count in the Performance report, and a generative AI report was added in June 2026. Bing Webmaster Tools can import sites from Search Console and has an AI Performance report for Copilot citations.
+
+ON-PAGE SEO CHECKLIST: 15 CHECKS FOR GOOGLE AND AI ANSWERS (https://suedeai.org/blog/on-page-seo-checklist/)
+On-page SEO covers what is on the page: one intent per page, a specific title tag (Google's title links come mainly from it), a meta description, one clear H1, an answer in the first two sentences, question headings, sourced facts, a named author, descriptive URLs, internal links with descriptive anchors, image alt text, structured data that matches the page, Core Web Vitals in the good range (LCP 2.5 s, INP 200 ms, CLS 0.1) and honest update dates. Google does not use the meta keywords tag. Off-page SEO is links, mentions, reviews and press; technical SEO is crawling and indexing.
+
 ## Frequently asked questions
 
 ### What is Suede?

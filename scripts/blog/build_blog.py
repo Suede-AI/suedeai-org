@@ -23,7 +23,9 @@ for _p in POSTS:
     _p["body"] = _p["body"].replace("CPU slowdown,.", "CPU slowdown.")
 from blog_posts4 import NEW_POSTS4, NEW_EXTRAS4
 from blog_posts5 import NEW_POSTS5, NEW_EXTRAS5
-POSTS = POSTS + NEW_POSTS + NEW_POSTS4 + NEW_POSTS5
+from blog_posts6 import NEW_POSTS6, NEW_EXTRAS6
+POSTS = POSTS + NEW_POSTS + NEW_POSTS4 + NEW_POSTS5 + NEW_POSTS6
+EXTRAS.update(NEW_EXTRAS6)
 EXTRAS.update(NEW_EXTRAS5)
 EXTRAS.update(NEW_EXTRAS)
 EXTRAS.update(NEW_EXTRAS4)
@@ -354,10 +356,10 @@ def build_index():
             </div>
           </li>''')
     topics = [
-        ("Start here", ["what-is-suede-seo", "geo-vs-aeo-vs-seo", "is-seo-dead", "zero-click-search", "generative-engine-optimization-services"]),
+        ("Start here", ["what-is-suede-seo", "seo-for-small-business", "geo-vs-aeo-vs-seo", "is-seo-dead", "zero-click-search", "generative-engine-optimization-services"]),
         ("Get cited", ["how-to-appear-in-google-ai-overviews", "how-to-get-cited-by-chatgpt-and-perplexity", "chatgpt-shopping", "how-to-write-answer-first-content", "ai-generated-content-seo", "what-is-e-e-a-t", "digital-pr-for-geo"]),
-        ("Technical", ["should-you-block-ai-crawlers", "technical-seo-for-ai-search", "what-is-llms-txt", "schema-markup-for-ai-search"]),
-        ("Local, entity and measurement", ["local-seo-google-business-profile", "entity-seo-for-small-businesses", "generative-engine-optimization-tools", "how-to-measure-ai-visibility"]),
+        ("Technical", ["should-you-block-ai-crawlers", "technical-seo-for-ai-search", "on-page-seo-checklist", "what-is-llms-txt", "schema-markup-for-ai-search"]),
+        ("Local, entity and measurement", ["local-seo-google-business-profile", "entity-seo-for-small-businesses", "google-search-console-guide", "generative-engine-optimization-tools", "how-to-measure-ai-visibility"]),
     ]
     tp = "".join(f'<div><p class="topics__label">{t}</p><ul>' + "".join(f'<li><a href="/blog/{s}/">{H.escape(BYSLUG[s]["h1"])}</a></li>' for s in ss) + "</ul></div>" for t, ss in topics)
     out += f'''  <main id="main-content" class="site-shell">

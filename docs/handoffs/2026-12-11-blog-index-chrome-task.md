@@ -31,6 +31,9 @@ Rules:
       confirmation. If it says "URL is on Google", don't request anything,
       just note it.
         https://suedeai.org/blog/
+        https://suedeai.org/blog/seo-for-small-business/
+        https://suedeai.org/blog/google-search-console-guide/
+        https://suedeai.org/blog/on-page-seo-checklist/
         https://suedeai.org/blog/zero-click-search/
         https://suedeai.org/blog/local-seo-google-business-profile/
         https://suedeai.org/blog/what-is-e-e-a-t/
@@ -62,7 +65,7 @@ Rules:
    a. Pick the suedeai.org site.
    b. Sitemaps: make sure https://suedeai.org/sitemap.xml is listed; if not,
       submit it. Note its status and last crawled date.
-   c. URL Submission: if there is quota, submit the ten URLs from list 1c's
+   c. URL Submission: if there is quota, submit the URLs from list 1c's
       first block. (IndexNow already sent them; this is a backup.)
 
 When done, give me one table: URL | Google status before | action taken |
@@ -74,8 +77,8 @@ quota.
 ## Follow-up
 
 - URLs left over because of quota: paste the second block into the same
-  prompt tomorrow (Google allows roughly ten indexing requests a day per
-  property).
+  prompt tomorrow (Google sets a daily limit on indexing requests per
+  property and doesn't publish the number).
 - In two to three weeks, run step 1d again by itself.
 
 ## Results

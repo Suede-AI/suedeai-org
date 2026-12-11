@@ -397,4 +397,25 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/zero-click-search.png</image:loc><image:title>Zero-click search: how to win when the answer comes before the click</image:title></image:image>
   </url>
+  <url>
+    <loc>https://suedeai.org/blog/seo-for-small-business/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/seo-for-small-business.png</image:loc><image:title>SEO for small business: a practical plan for Google and AI answers</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/google-search-console-guide/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/google-search-console-guide.png</image:loc><image:title>How to use Google Search Console for SEO and AI search</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/on-page-seo-checklist/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/on-page-seo-checklist.png</image:loc><image:title>On-page SEO checklist: 15 checks for Google and AI answers</image:title></image:image>
+  </url>
 </urlset>
