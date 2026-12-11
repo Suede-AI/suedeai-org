@@ -355,4 +355,25 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/generative-engine-optimization-services.png</image:loc><image:title>Generative engine optimization services: what a GEO agency should deliver</image:title></image:image>
   </url>
+  <url>
+    <loc>https://suedeai.org/blog/chatgpt-shopping/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/chatgpt-shopping.png</image:loc><image:title>ChatGPT shopping: how to get your products recommended in AI answers</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/is-seo-dead/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/is-seo-dead.png</image:loc><image:title>Is SEO dead? What AI search really changes, and what still works</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://suedeai.org/blog/ai-generated-content-seo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/ai-generated-content-seo.png</image:loc><image:title>AI-generated content and SEO: what Google allows, and what gets cited</image:title></image:image>
+  </url>
 </urlset>

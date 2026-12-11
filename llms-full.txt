@@ -338,6 +338,15 @@ GEO tools sort into AI visibility trackers, crawler-access checks, structured da
 GENERATIVE ENGINE OPTIMIZATION SERVICES: WHAT A GEO AGENCY SHOULD DELIVER (https://suedeai.org/blog/generative-engine-optimization-services/)
 GEO services cover measurement, crawler access, technical SEO, entity and schema, citable pages, digital PR and re-measurement on the same buyer questions. Engagements come as an assessment, an implementation sprint or a retainer. Suede SEO starts with a free assessment returned within three business days, then a thirty-day implementation sprint or a monthly retainer.
 
+CHATGPT SHOPPING: HOW TO GET YOUR PRODUCTS RECOMMENDED IN AI ANSWERS (https://suedeai.org/blog/chatgpt-shopping/)
+ChatGPT shopping recommends products from crawlable product pages, merchant feeds and third-party reviews; OpenAI says results are not ads. Shopify and Etsy catalogs are already integrated, and other merchants can apply to submit a product feed. Perplexity's Instant Buy with PayPal and Google's Universal Commerce Protocol in AI Mode keep the retailer as merchant of record. OpenAI and Stripe's Agentic Commerce Protocol is distinct from the Agent Commerce Protocol on Virtuals, where Suede's Producer agent is registered.
+
+IS SEO DEAD? WHAT AI SEARCH REALLY CHANGES, AND WHAT STILL WORKS (https://suedeai.org/blog/is-seo-dead/)
+SEO is not dead: Google's AI Overviews and AI Mode build answers from Google's index and Google says SEO best practices apply. ChatGPT search and Perplexity cite crawled pages. What changes is that the answer comes before the click, one question fans out into many searches, entity consistency matters more and measurement includes the answers themselves.
+
+AI-GENERATED CONTENT AND SEO: WHAT GOOGLE ALLOWS, AND WHAT GETS CITED (https://suedeai.org/blog/ai-generated-content-seo/)
+Google rewards helpful content however it is produced; using AI mainly to manipulate rankings violates its spam policies. The scaled content abuse policy (March 2024) covers mass-produced, low-value pages from AI, automation or people, and the rater guidelines rate low-effort AI-generated main content Lowest. Pages get cited for original data, first-hand experience and a named, accountable author.
+
 ## Frequently asked questions
 
 ### What is Suede?

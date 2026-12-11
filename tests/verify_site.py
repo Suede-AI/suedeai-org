@@ -238,6 +238,9 @@ PAGES = {
     "blog/how-to-appear-in-google-ai-overviews/index.html": "/blog/how-to-appear-in-google-ai-overviews/",
     "blog/generative-engine-optimization-tools/index.html": "/blog/generative-engine-optimization-tools/",
     "blog/generative-engine-optimization-services/index.html": "/blog/generative-engine-optimization-services/",
+    "blog/chatgpt-shopping/index.html": "/blog/chatgpt-shopping/",
+    "blog/is-seo-dead/index.html": "/blog/is-seo-dead/",
+    "blog/ai-generated-content-seo/index.html": "/blog/ai-generated-content-seo/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"
