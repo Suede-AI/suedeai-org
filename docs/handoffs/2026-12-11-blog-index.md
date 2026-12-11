@@ -76,7 +76,9 @@ Done:
   root. This covers Bing (and so Copilot), Yandex, Seznam, Naver and the
   other IndexNow engines.
 
-Left for Jason (needs a Search Console login):
+Left for Jason (needs a Search Console login). Steps 1 to 3 are written up
+as a paste-ready Claude in Chrome task in
+`2026-12-11-blog-index-chrome-task.md`:
 
 1. Google Search Console → Sitemaps → resubmit `https://suedeai.org/sitemap.xml`.
 2. URL Inspection → Request indexing for `/blog/` and the nine guides
@@ -84,8 +86,8 @@ Left for Jason (needs a Search Console login):
 3. In two to three weeks, check Pages → "Discovered – currently not indexed"
    and "Crawled – currently not indexed" for any `/blog/` URL. The blog is
    linked from the masthead on every page, which helps crawl discovery.
-4. Check Performance → Search results → Generative AI for impressions on
-   the guides once data arrives.
+4. Check Performance → Search results, filtered to pages containing
+   `/blog/`, for impressions and clicks once data arrives.
 
 ## How the blog is built
 
