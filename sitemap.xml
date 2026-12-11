@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://suedeai.org/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/founder-jason-colapietro.png</image:loc><image:title>Jason Colapietro (Johnny Suede) — Founder and CEO of Suede</image:title><image:caption>Jason Colapietro, founder and CEO of Suede</image:caption></image:image>
@@ -157,7 +157,7 @@
 <url><loc>https://suedeai.org/ai-instructions/</loc><lastmod>2026-12-10</lastmod></url>
   <url>
     <loc>https://suedeai.org/research/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -253,74 +253,85 @@
   </url>
   <url>
     <loc>https://suedeai.org/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://suedeai.org/blog/what-is-suede-seo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/what-is-suede-seo.png</image:loc><image:title>What is Suede SEO?</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/geo-vs-aeo-vs-seo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/geo-vs-aeo-vs-seo.png</image:loc><image:title>GEO vs AEO vs SEO: what each one optimizes</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/how-to-get-cited-by-chatgpt-and-perplexity.png</image:loc><image:title>How to get your site cited by ChatGPT, Perplexity and Google AI</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/should-you-block-ai-crawlers/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/should-you-block-ai-crawlers.png</image:loc><image:title>Should you block AI crawlers in robots.txt?</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/what-is-llms-txt/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/what-is-llms-txt.png</image:loc><image:title>What is llms.txt, and does your site need one?</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/schema-markup-for-ai-search/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/schema-markup-for-ai-search.png</image:loc><image:title>Schema markup for AI search: what to mark up, and what it won’t do</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/how-to-measure-ai-visibility/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/how-to-measure-ai-visibility.png</image:loc><image:title>How to measure AI visibility without buying a tool</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/entity-seo-for-small-businesses/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/entity-seo-for-small-businesses.png</image:loc><image:title>Entity SEO for small businesses: make your business one clear thing</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/how-to-write-answer-first-content/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/how-to-write-answer-first-content.png</image:loc><image:title>How to write answer-first pages that AI assistants quote</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/technical-seo-for-ai-search/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/technical-seo-for-ai-search.png</image:loc><image:title>Technical SEO for AI search: a checklist for the crawlers that cite you</image:title></image:image>
   </url>
   <url>
     <loc>https://suedeai.org/blog/digital-pr-for-geo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://suedeai.org/assets/img/blog/digital-pr-for-geo.png</image:loc><image:title>Digital PR for GEO: earn the sources AI assistants cite</image:title></image:image>
   </url>
 </urlset>

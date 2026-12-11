@@ -6,12 +6,14 @@
     <atom:link href="https://suedeai.org/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Guides to SEO, GEO, AEO and AI search from Suede.</description>
     <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>What is Suede SEO?</title>
       <link>https://suedeai.org/blog/what-is-suede-seo/</link>
       <guid isPermaLink="true">https://suedeai.org/blog/what-is-suede-seo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Suede SEO is the GEO, AEO and SEO practice of Suede at suedeai.agency. See what it works on, how an engagement starts and who runs it.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/what-is-suede-seo.png" type="image/png" length="120002"/>
     </item>
     <item>
       <title>GEO vs AEO vs SEO: what each one optimizes</title>
@@ -19,6 +21,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/geo-vs-aeo-vs-seo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>SEO earns rankings, AEO earns the direct answer and GEO earns a mention in AI-written answers. What each optimizes, how they overlap and what to measure.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/geo-vs-aeo-vs-seo.png" type="image/png" length="132471"/>
     </item>
     <item>
       <title>How to get your site cited by ChatGPT, Perplexity and Google AI</title>
@@ -26,6 +29,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Six steps to get cited in ChatGPT, Perplexity and Google AI answers: crawler access, one clear entity, answer-first pages, evidence and measurement.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/how-to-get-cited-by-chatgpt-and-perplexity.png" type="image/png" length="134403"/>
     </item>
     <item>
       <title>Should you block AI crawlers in robots.txt?</title>
@@ -33,6 +37,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/should-you-block-ai-crawlers/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>GPTBot, ClaudeBot and CCBot collect training data; OAI-SearchBot and PerplexityBot fetch for answers. How to set robots.txt, with December 2026 data.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/should-you-block-ai-crawlers.png" type="image/png" length="125522"/>
     </item>
     <item>
       <title>What is llms.txt, and does your site need one?</title>
@@ -40,6 +45,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/what-is-llms-txt/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>llms.txt is a Markdown file that summarizes a site for language models. What goes in it, how many top sites publish one, and where it fits in GEO.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/what-is-llms-txt.png" type="image/png" length="129796"/>
     </item>
     <item>
       <title>Schema markup for AI search: what to mark up, and what it won’t do</title>
@@ -47,6 +53,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/schema-markup-for-ai-search/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Which schema types matter for AI search, how to write Organization JSON-LD with sameAs, and what structured data can and can&#x27;t do for AI answers.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/schema-markup-for-ai-search.png" type="image/png" length="137330"/>
     </item>
     <item>
       <title>How to measure AI visibility without buying a tool</title>
@@ -54,6 +61,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/how-to-measure-ai-visibility/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Track how ChatGPT, Perplexity and Google AI describe your business with a fixed question set, a spreadsheet and a schedule. Free method and template.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/how-to-measure-ai-visibility.png" type="image/png" length="128444"/>
     </item>
     <item>
       <title>Entity SEO for small businesses: make your business one clear thing</title>
@@ -61,6 +69,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/entity-seo-for-small-businesses/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Make your business one clear entity for Google and AI assistants: a fact sheet, matching schema, Business Profile, directories, Wikidata and old names.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/entity-seo-for-small-businesses.png" type="image/png" length="129480"/>
     </item>
     <item>
       <title>How to write answer-first pages that AI assistants quote</title>
@@ -68,6 +77,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/how-to-write-answer-first-content/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Answer engines quote pages that answer first. How to pick the questions, write a 40-to-60-word answer, add the specifics and structure the rest.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/how-to-write-answer-first-content.png" type="image/png" length="133454"/>
     </item>
     <item>
       <title>Technical SEO for AI search: a checklist for the crawlers that cite you</title>
@@ -75,6 +85,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/technical-seo-for-ai-search/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Eight technical checks for AI search: crawler responses, server-rendered HTML, canonicals, redirects, sitemaps, speed, markup and internal links.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/technical-seo-for-ai-search.png" type="image/png" length="132369"/>
     </item>
     <item>
       <title>Digital PR for GEO: earn the sources AI assistants cite</title>
@@ -82,6 +93,7 @@
       <guid isPermaLink="true">https://suedeai.org/blog/digital-pr-for-geo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>AI assistants quote what others publish about you. How to find the sources they cite in your category and earn rankings, reviews, comparisons and coverage.</description>
+      <enclosure url="https://suedeai.org/assets/img/blog/digital-pr-for-geo.png" type="image/png" length="129211"/>
     </item>
   </channel>
 </rss>
