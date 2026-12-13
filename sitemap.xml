@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://suedeai.org/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/founder-jason-colapietro.png</image:loc><image:title>Jason Colapietro (Johnny Suede) — Founder and CEO of Suede</image:title><image:caption>Jason Colapietro, founder and CEO of Suede</image:caption></image:image>
@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://suedeai.org/jason-colapietro/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/founder-jason.png</image:loc><image:title>Jason Colapietro (Johnny Suede) — Founder and CEO of Suede</image:title><image:caption>Jason Colapietro, founder and CEO of Suede</image:caption></image:image>
@@ -157,31 +157,31 @@
 <url><loc>https://suedeai.org/ai-instructions/</loc><lastmod>2026-12-10</lastmod></url>
   <url>
     <loc>https://suedeai.org/research/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://suedeai.org/research/voiceprint/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://suedeai.org/research/provenance/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://suedeai.org/research/hardware/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://suedeai.org/research/notes/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -259,7 +259,7 @@
   </url>
   <url>
     <loc>https://suedeai.org/blog/what-is-suede-seo/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/what-is-suede-seo.png</image:loc><image:title>What is Suede SEO?</image:title></image:image>
@@ -343,7 +343,7 @@
   </url>
   <url>
     <loc>https://suedeai.org/blog/generative-engine-optimization-tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://suedeai.org/assets/img/blog/generative-engine-optimization-tools.png</image:loc><image:title>Generative engine optimization tools: what each kind does, and the free ones</image:title></image:image>
