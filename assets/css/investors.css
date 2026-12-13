@@ -414,6 +414,8 @@
 
 /* ---------- Hero ---------- */
 .inv-hero {
+  /* The rotating square around the dashed circle extends beyond its painted edge. */
+  overflow-x: clip;
   padding-top: clamp(3.5rem, 2rem + 6vw, 7.5rem);
   padding-bottom: clamp(3.5rem, 2rem + 4vw, 6rem);
   background:
@@ -485,7 +487,7 @@
   border-radius: 50%;
 }
 .inv-orb__ring--outer {
-  inset: -12%;
+  inset: max(-12%, calc(1px - var(--gutter)));
   border-style: dashed;
   border-color: rgba(58, 70, 112, 0.7);
   animation: inv-spin 80s linear infinite;

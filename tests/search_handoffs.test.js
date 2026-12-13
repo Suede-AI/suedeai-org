@@ -16,6 +16,12 @@ test('comparison answer headings scale with the screen and allow long words to w
   assert.match(css, /\.thesis-panel h2\s*\{[^}]*overflow-wrap:\s*anywhere/);
 });
 
+test('the decorative investor ring stays inside the gutters as it spins', () => {
+  const css = read('assets/css/investors.css');
+  assert.match(css, /\.inv-hero\s*\{[^}]*overflow-x:\s*clip/);
+  assert.match(css, /\.inv-orb__ring--outer\s*\{[^}]*inset:\s*max\(-12%, calc\(1px - var\(--gutter\)\)\)/);
+});
+
 test('long inline URL examples wrap inside articles', () => {
   const css = read('assets/css/theme.css');
   assert.match(css, /\.content-stack :is\(p, li\) code\s*\{[^}]*overflow-wrap:\s*anywhere/);
