@@ -578,6 +578,20 @@ def main() -> int:
         assert_contains(file_name, html, 'property="og:title"', failures)
         assert_contains(file_name, html, 'property="og:description"', failures)
         assert_contains(file_name, html, 'property="og:image"', failures)
+        if route in {"/book/", "/book-a-call/", "/sharp-excerpt/", "/full-preview/"}:
+            # These pages use the portrait cover, unlike the site's landscape cards.
+            cover = f"{SITE_URL}/assets/img/stake-your-claim-cover.jpg"
+            alt = "Stake Your Claim book cover by Jason Colapietro"
+            for attribute, key, value in (
+                ("property", "og:image", cover),
+                ("property", "og:image:width", "1600"),
+                ("property", "og:image:height", "2320"),
+                ("property", "og:image:type", "image/jpeg"),
+                ("property", "og:image:alt", alt),
+                ("name", "twitter:image", cover),
+                ("name", "twitter:image:alt", alt),
+            ):
+                assert_contains(file_name, html, f'<meta {attribute}="{key}" content="{value}">', failures)
         assert_contains(file_name, html, 'name="twitter:card"', failures)
         assert_regex(file_name, html, h1_pattern, failures, flags=h1_flags)
         assert_contains(file_name, html, 'type="application/ld+json"', failures)
