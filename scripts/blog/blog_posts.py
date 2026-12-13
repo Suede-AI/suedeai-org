@@ -4,7 +4,7 @@ AGENCY = "https://suedeai.agency/"
 FULLSTACK = "https://suedeai.agency/full-stack-geo"
 MONITOR = "https://suedeai.agency/compare/monitoring-tools"
 INDEX = "https://suedeai.ai/blog/ai-crawler-access-index"
-SEOLIB = "https://suedeai.ai/seo"
+SEOLIB = "https://suedeai.agency/resources"
 BOOK = "https://suedeai.ai/seo/book"
 
 def a(href, text, ext=True):
@@ -66,7 +66,7 @@ POSTS = [
         </article>
         <article class="panel">
           <h2>Research Suede SEO publishes</h2>
-          <p>The {a(INDEX, "AI Crawler Access Index")} measures how the top 1,000 domains treat AI crawlers in robots.txt and how many publish an llms.txt; two posts here work from its December 2026 figures: {a("/blog/should-you-block-ai-crawlers/", "should you block AI crawlers?", False)} and {a("/blog/what-is-llms-txt/", "what is llms.txt?", False)} The full library of guides and research is at {a(SEOLIB, "suedeai.ai/seo")}.</p>
+          <p>The {a(INDEX, "AI Crawler Access Index")} measures how the top 1,000 domains treat AI crawlers in robots.txt and how many publish an llms.txt; two posts here work from its December 2026 figures: {a("/blog/should-you-block-ai-crawlers/", "should you block AI crawlers?", False)} and {a("/blog/what-is-llms-txt/", "what is llms.txt?", False)} The full library of guides and research is at {a(SEOLIB, "suedeai.agency/resources")}.</p>
         </article>
         <section class="panel faq-block" aria-labelledby="faq-title">
           <h2 id="faq-title">Suede SEO questions</h2>

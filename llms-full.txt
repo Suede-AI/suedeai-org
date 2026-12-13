@@ -22,7 +22,7 @@ What Suede does, in order:
 - [White-label agent platforms](https://suedeai.ai/white-label): Suede builds and runs an agent platform under an agency's brand for its clients. Scoped per engagement.
 - [Managed AI agents and AI operations](https://suedeai.ai/managed-ai-agents): Suede builds, runs and tunes agents for a business; every run visible in Agent Studio. AI operations: https://suedeai.ai/ai-operations
 - [Forward-deployed engineering and fractional Chief AI Officer](https://suedeai.ai/forward-deployed-engineer): Founder-led: Jason Colapietro inside your operation, or leading your AI program. Fractional Chief AI Officer: https://suedeai.ai/fractional-chief-ai-officer
-- [AI search visibility](https://suedeai.agency/): Suede SEO, the GEO, AEO and SEO practice at suedeai.agency. Its library of guides and research is at https://suedeai.ai/seo
+- [AI search visibility](https://suedeai.agency/): Suede SEO, the GEO, AEO and SEO practice at suedeai.agency. Its library of guides and research is at https://suedeai.agency/resources
 - [Music and creator software](https://suedeai.ai/music): A separate product line of music and creator apps.
 - Engineering projects (https://suedeai.org/#engineering): websites, web apps, APIs, payment integrations, iOS apps and AI agents, built in the client's own repository and stack, with tests and code review before release. Jason Colapietro builds and runs more than 20 live software surfaces; he has built more than 100 apps, 17 of them live in public stores (9 on the Apple App Store, 6 on Google Play and 2 Chrome Web Store extensions), and has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, including Jest, Adobe React Spectrum, Backstage and Hardhat. Start at https://suedeai.org/contact/ or https://suedeai.org/book-a-call/
 - Company home: https://suedeai.ai/ ; Suede SEO practice home: https://suedeai.agency/
@@ -117,7 +117,7 @@ Suede is not a single app. It is an expanding set of products and rails that mee
 
 - Ownership layer — Suede (https://suedeai.ai/): proof-of-creation, programmable IP, rights, provenance
 - Agent commerce — Suede Agent Studio (https://suedeai.app/): build and publish AI agents; settled x402 calls route to the builder's wallet
-- AI search visibility — Suede GEO (https://suedeai.ai/seo): full-stack generative engine optimization, dated captures, repaired pages
+- AI search visibility — Suede GEO (https://suedeai.agency/): full-stack generative engine optimization, dated captures, repaired pages
 - Learning path — GuitarHub (https://guitarhub.org/): a structured route from first chord to real playing ability
 - Public provenance — Suede IP Registry (https://registry.suedeai.ai/): fingerprint a file, sign a creator claim, timestamp it on Base and Avalanche
 - Developer docs — Suede Developer Docs (https://docs.suedeai.ai/): programmable IP, creator ownership, provenance, licensing, and x402 agent-commerce APIs
@@ -151,7 +151,7 @@ The breadth matters because the creative industry will not be rebuilt by one fea
 |-----------------|--------------------------------------|---------------------------------------------------------------------------------------------|
 | Suede        | https://suedeai.ai/                  | Ownership infrastructure for proof-of-creation, programmable IP, creator rights, provenance |
 | Agent Studio    | https://suedeai.app/           | Build and publish AI agents; settled x402 calls route to the builder's wallet               |
-| Suede GEO       | https://suedeai.ai/seo              | Full-stack generative engine optimization: captures, repaired pages, a record engines quote |
+| Suede GEO       | https://suedeai.agency/             | Full-stack generative engine optimization: captures, repaired pages, a record engines quote |
 | GuitarHub       | https://guitarhub.org/               | A structured path from first chord to real playing ability                                  |
 | IP Registry     | https://registry.suedeai.ai/               | Public provenance registry on Base and Avalanche                                            |
 | Strumly         | https://strumly.suedeai.ai/          | AI guitar coach: real-time chord feedback, practice drills, ear training                    |
@@ -389,7 +389,7 @@ Suede was founded by Jason Colapietro, also known as Johnny Suede.
 
 ### How can I work with Suede?
 
-Investors can request the investor brief, partners can reach out at info@suedeai.ai, and agents/developers can hit the x402 catalog or Agent Studio at agents.suedeai.ai. No key needed to start.
+Businesses can start a web development or software project on the contact page or by booking a call. Investors can request the investor brief. Partners can reach us at info@suedeai.ai. Developers and agents can open the x402 catalog or visit Suede Agent Studio at suedeai.app. No key needed to start.
 
 ## Founder — Jason Colapietro
 
@@ -487,7 +487,7 @@ Live music category: https://aiagentsdirectory.com/category/music
 
 Built, scaled, and exited businesses
 Before founding Suede, Jason Colapietro built and ran call centers in his niche and exited for millions. The sales scripts he wrote remain in use across the industry. That operating experience now informs Suede’s managed agents for call review, lead qualification, and sales-script consistency.
-Read the operator background: https://suedeai.ai/seo#operations
+Read the operator background: https://suedeai.ai/ai-operations#who-runs-it
 Founder biography: https://suedeai.ai/founder
 
 Founder and CEO of Suede; Manager of JC Investment Group LLC

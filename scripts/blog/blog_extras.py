@@ -437,7 +437,7 @@ DEEP = {
           </table></div>''') +
     panel("Tools, books and open-source work behind the practice", f'''<ul>
             <li>{ext("https://suedeai.ai/seo/book", "The Screenshot")}: the book that sets out Suede’s GEO method, free to read on the web, with its source edition on GitHub.</li>
-            <li>The Founder’s Checklist, published alongside it in the {ext("https://suedeai.ai/seo", "Suede SEO library")}.</li>
+            <li>The Founder’s Checklist, published alongside it in the {ext("https://suedeai.agency/resources", "Suede SEO library")}.</li>
             <li>The {ext("https://chromewebstore.google.com/detail/suede-ai-visibility-%E2%80%94-seo/hekigfiohpacglhcaiidnbphejpihaki", "Suede AI Visibility")} Chrome extension, an SEO and AEO audit in the browser.</li>
             <li>{ext("https://skills.suedeai.ai/", "Suede Creator Skills")}: 76 installable agent skills on GitHub, including SEO, AEO and GEO visibility grading.</li>
             <li>The {ext(INDEX, "AI Crawler Access Index")}: a repeatable measurement of AI crawler rules and llms.txt adoption across the top 1,000 domains.</li>
