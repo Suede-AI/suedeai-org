@@ -1244,6 +1244,7 @@ body.editorial #proof .cred-row dt {
   font-size: 0.82rem;
   font-weight: 600;
 }
+.content-stack :is(p, li) code { overflow-wrap: anywhere; }
 .content-stack pre {
   overflow-x: auto;
   margin: 1rem 0;
@@ -1500,6 +1501,9 @@ body.editorial #proof .cred-row dt {
 
 .page-hero .byline { white-space: normal; overflow-wrap: anywhere; }
 .page-hero .byline time { white-space: nowrap; }
+@media (max-width: 760px) {
+  .page-hero .byline { display: block; }
+}
 .div__row { grid-template-columns: minmax(0, 170px) minmax(0, 1fr); }
 .runs li { grid-template-columns: minmax(0, 190px) auto minmax(0, 1fr); }
 @media (max-width: 520px) { .div__row { grid-template-columns: minmax(0, 118px) minmax(0, 1fr); gap: 8px; } .div__label { font-size: 0.76rem; } }

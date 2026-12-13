@@ -4,6 +4,17 @@ const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 
 const read = file => readFileSync(join(__dirname, '..', file), 'utf8');
+test('article dates and author names can move to the next line at narrow widths', () => {
+  const css = read('assets/css/theme.css');
+  assert.match(css, /\.page-hero \.byline\s*\{[^}]*display:\s*block/);
+  assert.match(css, /\.page-hero \.byline time\s*\{[^}]*white-space:\s*nowrap/);
+});
+
+test('long inline URL examples wrap inside articles', () => {
+  const css = read('assets/css/theme.css');
+  assert.match(css, /\.content-stack :is\(p, li\) code\s*\{[^}]*overflow-wrap:\s*anywhere/);
+});
+
 const studio = 'https://suedeai.app/';
 const catalog = 'https://agents.suedeai.ai/.well-known/x402.json';
 
