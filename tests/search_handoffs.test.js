@@ -54,3 +54,20 @@ test('GEO articles, their sources and the crawler guides use the current researc
     assert.ok(!/https:\/\/suedeai\.ai\/seo(?:["\s)]|$)/.test(read(file)), file);
   }
 });
+
+test('the live project list distinguishes the IP Registry from its public records browser', () => {
+  const home = read('index.html');
+  const grid = home.match(/<div class="eco-grid"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(grid, 'live project grid');
+  assert.doesNotMatch(grid, /Suede NFT Studio|nft\.suedeai\.(?:ai|xyz)/i);
+  const cards = [...grid.matchAll(/<a class="eco-card" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  const registry = cards.find(([, href]) => href === 'https://registry.suedeai.ai/');
+  assert.ok(registry && registry[2].includes('<h3>Suede IP Registry</h3>'));
+  const browser = cards.find(([, href]) => href === 'https://registry.suedeai.ai/explore');
+  assert.ok(browser, 'link directly to the public IP records');
+  assert.match(browser[2], /<h3>Browse public IP records<\/h3>/);
+  assert.match(browser[2], /file fingerprint/i);
+  assert.match(browser[2], /on-chain timestamp/i);
+  assert.ok(home.includes('href="https://suede.social/"'));
+  assert.doesNotMatch(home, /href="https:\/\/social\.suedeai\.ai\/?"/);
+});
