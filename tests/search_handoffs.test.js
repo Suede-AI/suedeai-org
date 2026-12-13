@@ -10,6 +10,12 @@ test('article dates and author names can move to the next line at narrow widths'
   assert.match(css, /\.page-hero \.byline time\s*\{[^}]*white-space:\s*nowrap/);
 });
 
+test('comparison answer headings scale with the screen and allow long words to wrap', () => {
+  const css = read('assets/css/theme.css');
+  assert.match(css, /\.thesis-panel h2\s*\{[^}]*font-size:\s*clamp\(2rem, 10vw, 3rem\)/);
+  assert.match(css, /\.thesis-panel h2\s*\{[^}]*overflow-wrap:\s*anywhere/);
+});
+
 test('long inline URL examples wrap inside articles', () => {
   const css = read('assets/css/theme.css');
   assert.match(css, /\.content-stack :is\(p, li\) code\s*\{[^}]*overflow-wrap:\s*anywhere/);

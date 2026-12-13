@@ -631,6 +631,10 @@ samp {
   font-weight: 565;
   letter-spacing: -0.05em;
 }
+.thesis-panel h2 {
+  font-size: clamp(2rem, 10vw, 3rem);
+  overflow-wrap: anywhere;
+}
 .breadcrumb,
 .breadcrumb a,
 .breadcrumb [aria-current="page"] {
