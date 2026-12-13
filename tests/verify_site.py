@@ -578,6 +578,21 @@ def main() -> int:
         assert_contains(file_name, html, 'property="og:title"', failures)
         assert_contains(file_name, html, 'property="og:description"', failures)
         assert_contains(file_name, html, 'property="og:image"', failures)
+        if 'property="og:image" content="https://suedeai.org/assets/img/og-suede.png' in html:
+            # These pages share one landscape illustration, even when the page titles differ.
+            alt = (
+                "Suede, the AI engineering and digital marketing company founded by Jason Colapietro. Creative rails for the AI era."
+                if route == "/"
+                else "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+            )
+            for attribute, key, value in (
+                ("property", "og:image:type", "image/png"),
+                ("property", "og:image:width", "1200"),
+                ("property", "og:image:height", "630"),
+                ("property", "og:image:alt", alt),
+                ("name", "twitter:image:alt", alt),
+            ):
+                assert_contains(file_name, html, f'<meta {attribute}="{key}" content="{value}">', failures)
         if route in {"/book/", "/book-a-call/", "/sharp-excerpt/", "/full-preview/"}:
             # These pages use the portrait cover, unlike the site's landscape cards.
             cover = f"{SITE_URL}/assets/img/stake-your-claim-cover.jpg"
