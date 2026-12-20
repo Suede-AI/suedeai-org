@@ -84,7 +84,6 @@ module.exports = async (req, res) => {
     if (!notified) {
       console.error("[contact] email notification failed", {
         status: emailResult && emailResult.status,
-        payload: emailResult && emailResult.payload,
       });
     }
   }

@@ -200,8 +200,6 @@ const LEAD_LOST_MESSAGE =
 function logInsertFailure(label, result) {
   console.error(`[${label}] lead insert failed`, {
     status: result && result.status,
-    error: result && result.payload && result.payload.error,
-    details: result && result.payload && result.payload.details,
   });
 }
 

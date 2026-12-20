@@ -89,8 +89,25 @@ for (const name of Object.keys(handlers)) {
   });
 }
 
-test("book: a failed insert still sends the preview and reaches the thanks page", async () => {
+test("book: a failed insert with no stored or notified lead answers 503", async () => {
   setEnv({ CONTACT_EMAIL_FROM: "site@example.com" });
+  const calls = stubFetch({ supabase: "fail", resend: "ok" });
+  const handler = require("../api/book.js");
+  const res = makeRes();
+  const errors = console.error;
+  console.error = () => {};
+  try {
+    await handler(makeReq({ email: "pat@example.com" }), res);
+  } finally {
+    console.error = errors;
+  }
+  assert.strictEqual(res.statusCode, 503);
+  assert.doesNotMatch(res.body, /relation does not exist|supabase/i);
+  assert.strictEqual(calls.filter((c) => c.url.includes("resend")).length, 0);
+});
+
+test("book: a failed insert can still be captured by the team inbox", async () => {
+  setEnv({ CONTACT_EMAIL_FROM: "site@example.com", CONTACT_NOTIFY_TO: "team@example.com" });
   const calls = stubFetch({ supabase: "fail", resend: "ok" });
   const handler = require("../api/book.js");
   const res = makeRes();
@@ -103,7 +120,7 @@ test("book: a failed insert still sends the preview and reaches the thanks page"
   }
   assert.strictEqual(res.statusCode, 200);
   assert.strictEqual(JSON.parse(res.body).redirectTo, "/book/thanks/");
-  assert.ok(calls.some((c) => c.url.includes("resend")));
+  assert.strictEqual(calls.filter((c) => c.url.includes("resend")).length, 2);
 });
 
 test("book: the team inbox gets a copy of every preview request", async () => {

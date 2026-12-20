@@ -18,8 +18,11 @@ function getToken(req) {
   } catch (_) {}
   if (req.body && typeof req.body === "object" && req.body.token) return String(req.body.token).trim();
   if (typeof req.body === "string") {
-    const m = req.body.match(/token=([^&\s]+)/);
-    if (m) return decodeURIComponent(m[1]);
+    const m = req.body.match(/(?:^|&)token=([^&\s]+)/);
+    if (m) {
+      try { return decodeURIComponent(m[1].replace(/\+/g, " ")); }
+      catch (_) { return ""; }
+    }
   }
   return "";
 }
@@ -32,14 +35,43 @@ module.exports = async (req, res) => {
   const url = getEnv("SUPABASE_URL");
   const key = getEnv("SUPABASE_PUBLISHABLE_KEY") || getEnv("SUPABASE_ANON_KEY");
 
+  // A token supplied to an unconfigured endpoint was not processed. Keep the
+  // same generic message regardless of token contents so configuration state
+  // cannot become a token-validity oracle.
+  if (token && (!url || !key)) {
+    res.statusCode = 503;
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    res.end(page("Unsubscribe not complete",
+      "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+    return;
+  }
+
   if (token && url && key) {
     try {
-      await fetch(`${url}/rest/v1/rpc/marketing_unsubscribe`, {
+      const response = await fetch(`${url}/rest/v1/rpc/marketing_unsubscribe`, {
         method: "POST",
         headers: { apikey: key, Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
         body: JSON.stringify({ p_token: token }),
+        signal: AbortSignal.timeout(5000),
       });
-    } catch (_) { /* generic success either way — no enumeration signal */ }
+      // The RPC deliberately returns true for both known and unknown tokens.
+      // Requiring its boolean acknowledgment detects missing grants/schema and
+      // provider errors without revealing whether a token matched a subscriber.
+      if (!response.ok || (await response.text()).trim() !== "true") {
+        res.statusCode = 503;
+        res.setHeader("Content-Type", "text/html; charset=utf-8");
+        res.end(page("Unsubscribe not complete",
+          "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+        return;
+      }
+    } catch (_) {
+      // Keep the URL token and provider response out of logs and the page.
+      res.statusCode = 503;
+      res.setHeader("Content-Type", "text/html; charset=utf-8");
+      res.end(page("Unsubscribe not complete",
+        "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+      return;
+    }
   }
 
   res.statusCode = 200;

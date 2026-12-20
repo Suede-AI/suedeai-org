@@ -185,7 +185,6 @@ module.exports = async (req, res) => {
     if (!notified) {
       console.error("[investors] email notification failed", {
         status: notifyResult && notifyResult.status,
-        payload: notifyResult && notifyResult.payload,
       });
     }
   }

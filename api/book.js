@@ -10,6 +10,7 @@ const {
   redirect,
   sendEmail,
   sendJson,
+  sendLeadLost,
   wantsJson,
 } = require("./_shared");
 const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
@@ -246,13 +247,35 @@ module.exports = async (req, res) => {
     submitted_at: new Date().toISOString(),
   });
 
-  // The thanks page links the preview directly and the email below sends it,
-  // so a failed row is logged rather than shown to the reader as a dead end.
   if (!result.ok) {
     logInsertFailure("book", result);
   }
 
   const sender = getEnv("BOOK_EMAIL_FROM") || getEnv("CONTACT_EMAIL_FROM");
+  // A successful row or internal notification is the captured request. Do
+  // not send the reader into a success flow when neither copy exists.
+  const notifyTo = getEnv("BOOK_NOTIFY_TO") || getEnv("CONTACT_NOTIFY_TO");
+  let notified = false;
+  if (notifyTo && sender && getEnv("RESEND_API_KEY")) {
+    const notifyResult = await sendEmail({
+      from: sender,
+      to: [notifyTo],
+      subject: `${reviewPrefix(gate)}New book preview request${name ? `: ${name}` : ""}`,
+      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${reviewNote(gate)}`,
+      reply_to: email,
+    });
+    notified = Boolean(notifyResult && notifyResult.ok);
+    if (!notified) {
+      console.error("[book] team notification failed", {
+        status: notifyResult && notifyResult.status,
+      });
+    }
+  }
+
+  if (!result.ok && !notified) {
+    sendLeadLost(req, res);
+    return;
+  }
 
   if (!sender || !getEnv("RESEND_API_KEY")) {
     console.error("[book] email delivery is not configured");
@@ -270,26 +293,6 @@ module.exports = async (req, res) => {
     if (!emailResult.ok) {
       console.error("[book] email delivery failed", {
         status: emailResult.status,
-        payload: emailResult.payload,
-      });
-    }
-  }
-
-  // Every book request also reaches the team inbox, the same way contact,
-  // call and investor leads do, so a reader is never only a database row.
-  const notifyTo = getEnv("BOOK_NOTIFY_TO") || getEnv("CONTACT_NOTIFY_TO");
-  if (notifyTo && sender && getEnv("RESEND_API_KEY")) {
-    const notifyResult = await sendEmail({
-      from: sender,
-      to: [notifyTo],
-      subject: `${reviewPrefix(gate)}New book preview request${name ? `: ${name}` : ""}`,
-      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${reviewNote(gate)}`,
-      reply_to: email,
-    });
-    if (!notifyResult || !notifyResult.ok) {
-      console.error("[book] team notification failed", {
-        status: notifyResult && notifyResult.status,
-        payload: notifyResult && notifyResult.payload,
       });
     }
   }

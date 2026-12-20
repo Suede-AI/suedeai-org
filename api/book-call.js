@@ -120,7 +120,6 @@ module.exports = async (req, res) => {
     if (!notified) {
       console.error("[book-call] email notification failed", {
         status: notifyResult && notifyResult.status,
-        payload: notifyResult && notifyResult.payload,
       });
     }
   }
