@@ -65,7 +65,9 @@ for (const name of Object.keys(handlers)) {
     const { res, calls } = await run(name, { supabase: "fail", resend: "ok" });
     assert.strictEqual(res.statusCode, 200);
     assert.strictEqual(JSON.parse(res.body).ok, true);
-    assert.ok(calls.some((c) => c.url.includes("resend")), "the notification carries the lead");
+    const notification = calls.find((c) => c.url.includes("resend"));
+    assert.ok(notification, "the notification carries the lead");
+    assert.match(JSON.parse(notification.body).text, /Supabase (?:storage|insert) failed.*recovery copy/i);
   });
 
   test(`${name}: an unreachable database still succeeds when the team email lands`, async () => {
@@ -103,7 +105,7 @@ test("book: a failed insert with no stored or notified lead answers 503", async 
   }
   assert.strictEqual(res.statusCode, 503);
   assert.doesNotMatch(res.body, /relation does not exist|supabase/i);
-  assert.strictEqual(calls.filter((c) => c.url.includes("resend")).length, 0);
+  assert.strictEqual(calls.filter((c) => c.url.includes("resend")).length, 1, "reader keeps access to the preview during storage outage");
 });
 
 test("book: a failed insert can still be captured by the team inbox", async () => {
@@ -121,6 +123,27 @@ test("book: a failed insert can still be captured by the team inbox", async () =
   assert.strictEqual(res.statusCode, 200);
   assert.strictEqual(JSON.parse(res.body).redirectTo, "/book/thanks/");
   assert.strictEqual(calls.filter((c) => c.url.includes("resend")).length, 2);
+  const notification = JSON.parse(calls.find((c) => c.url.includes("resend") && JSON.parse(c.body).to.includes("team@example.com")).body);
+  assert.match(notification.text, /Supabase insert failed.*recovery copy/i);
+});
+
+test("book: reader still gets the preview during a storage outage without a false success response", async () => {
+  setEnv({ CONTACT_EMAIL_FROM: "site@example.com" });
+  const calls = stubFetch({ supabase: "fail", resend: "ok" });
+  const handler = require("../api/book.js");
+  const res = makeRes();
+  const errors = console.error;
+  console.error = () => {};
+  try {
+    await handler(makeReq({ email: "pat@example.com" }), res);
+  } finally {
+    console.error = errors;
+  }
+  assert.equal(res.statusCode, 503);
+  assert.match(JSON.parse(res.body).error, /could not record/i);
+  assert.match(JSON.parse(res.body).error, /full-preview/);
+  assert.equal(JSON.parse(res.body).emailSent, true);
+  assert.equal(calls.filter((c) => c.url.includes("resend")).length, 1);
 });
 
 test("book: the team inbox gets a copy of every preview request", async () => {
@@ -142,4 +165,21 @@ test("site.js keeps the visitor on the form after a server error instead of resu
   const afterResponse = source.slice(source.indexOf("const result = await response.json()"));
   assert.doesNotMatch(afterResponse, /submitNatively\(\)/, "a server answer must not trigger a native resubmit");
   assert.match(afterResponse, /data-fallback-email/);
+});
+
+test("storage failure logs are structured and contain no submitted data or provider response", () => {
+  const { logInsertFailure } = require("../api/_shared.js");
+  const original = console.error;
+  let logged;
+  console.error = value => { logged = value; };
+  try {
+    logInsertFailure("contact", {
+      status: 503,
+      payload: { details: "private@example.com relation failure" },
+    });
+  } finally {
+    console.error = original;
+  }
+  assert.deepEqual(JSON.parse(logged), { event: "lead_storage_failed", form: "contact", status: 503 });
+  assert.doesNotMatch(logged, /private|relation|email/i);
 });

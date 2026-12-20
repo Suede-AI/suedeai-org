@@ -198,9 +198,11 @@ const LEAD_LOST_MESSAGE =
   "We could not send that just now. Please try again in a minute.";
 
 function logInsertFailure(label, result) {
-  console.error(`[${label}] lead insert failed`, {
+  console.error(JSON.stringify({
+    event: "lead_storage_failed",
+    form: label,
     status: result && result.status,
-  });
+  }));
 }
 
 function sendLeadLost(req, res) {

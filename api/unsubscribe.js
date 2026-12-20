@@ -10,6 +10,14 @@ function page(title, body) {
     + `</article></section></main></body></html>`;
 }
 
+function sendHtml(res, status, title, body) {
+  res.statusCode = status;
+  res.setHeader("Content-Type", "text/html; charset=utf-8");
+  res.end(page(title, body));
+}
+
+const UUID_TOKEN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 function getToken(req) {
   try {
     const u = new URL(req.url, "https://suedeai.org");
@@ -32,6 +40,11 @@ module.exports = async (req, res) => {
     res.statusCode = 405; res.end("Method not allowed."); return;
   }
   const token = getToken(req);
+  if (!UUID_TOKEN.test(token)) {
+    sendHtml(res, 400, "Invalid unsubscribe link",
+      "This unsubscribe link is missing or invalid. Use the link from the email you received.");
+    return;
+  }
   const url = getEnv("SUPABASE_URL");
   const key = getEnv("SUPABASE_PUBLISHABLE_KEY") || getEnv("SUPABASE_ANON_KEY");
 
@@ -39,10 +52,8 @@ module.exports = async (req, res) => {
   // same generic message regardless of token contents so configuration state
   // cannot become a token-validity oracle.
   if (token && (!url || !key)) {
-    res.statusCode = 503;
-    res.setHeader("Content-Type", "text/html; charset=utf-8");
-    res.end(page("Unsubscribe not complete",
-      "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+    sendHtml(res, 503, "Unsubscribe not complete",
+      "We could not process this request right now. Please open this unsubscribe link again in a few minutes.");
     return;
   }
 
@@ -58,24 +69,18 @@ module.exports = async (req, res) => {
       // Requiring its boolean acknowledgment detects missing grants/schema and
       // provider errors without revealing whether a token matched a subscriber.
       if (!response.ok || (await response.text()).trim() !== "true") {
-        res.statusCode = 503;
-        res.setHeader("Content-Type", "text/html; charset=utf-8");
-        res.end(page("Unsubscribe not complete",
-          "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+        sendHtml(res, 503, "Unsubscribe not complete",
+          "We could not process this request right now. Please open this unsubscribe link again in a few minutes.");
         return;
       }
     } catch (_) {
       // Keep the URL token and provider response out of logs and the page.
-      res.statusCode = 503;
-      res.setHeader("Content-Type", "text/html; charset=utf-8");
-      res.end(page("Unsubscribe not complete",
-        "We could not process this request right now. Please open this unsubscribe link again in a few minutes."));
+      sendHtml(res, 503, "Unsubscribe not complete",
+        "We could not process this request right now. Please open this unsubscribe link again in a few minutes.");
       return;
     }
   }
 
-  res.statusCode = 200;
-  res.setHeader("Content-Type", "text/html; charset=utf-8");
-  res.end(page("You&rsquo;re unsubscribed",
-    "You won&rsquo;t receive further re-engagement emails from Suede. If this was a mistake, just reply to any Suede email and we&rsquo;ll sort it out."));
+  sendHtml(res, 200, "You&rsquo;re unsubscribed",
+    "You won&rsquo;t receive further re-engagement emails from Suede. If this was a mistake, just reply to any Suede email and we&rsquo;ll sort it out.");
 };

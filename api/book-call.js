@@ -105,6 +105,7 @@ module.exports = async (req, res) => {
       `Topic: ${topic || "(none)"}`,
       `Company: ${company || "(none)"}`,
       `Timeframe: ${timeframe || "(none)"}`,
+      ...(!result.ok ? [`Storage status: Supabase insert failed (HTTP ${result.status || "unknown"}); this email is the recovery copy.`] : []),
       "",
       message,
     ].join("\n");

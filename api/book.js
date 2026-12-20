@@ -261,7 +261,7 @@ module.exports = async (req, res) => {
       from: sender,
       to: [notifyTo],
       subject: `${reviewPrefix(gate)}New book preview request${name ? `: ${name}` : ""}`,
-      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${reviewNote(gate)}`,
+      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${!result.ok ? `\n\nStorage status: Supabase insert failed (HTTP ${result.status || "unknown"}); this email is the recovery copy.` : ""}${reviewNote(gate)}`,
       reply_to: email,
     });
     notified = Boolean(notifyResult && notifyResult.ok);
@@ -272,11 +272,7 @@ module.exports = async (req, res) => {
     }
   }
 
-  if (!result.ok && !notified) {
-    sendLeadLost(req, res);
-    return;
-  }
-
+  let readerEmailSent = false;
   if (!sender || !getEnv("RESEND_API_KEY")) {
     console.error("[book] email delivery is not configured");
   } else {
@@ -290,6 +286,7 @@ module.exports = async (req, res) => {
       reply_to: getEnv("BOOK_REPLY_TO") || sender,
     });
 
+    readerEmailSent = Boolean(emailResult && emailResult.ok);
     if (!emailResult.ok) {
       console.error("[book] email delivery failed", {
         status: emailResult.status,
@@ -297,8 +294,24 @@ module.exports = async (req, res) => {
     }
   }
 
+  if (!result.ok && !notified) {
+    if (readerEmailSent) {
+      const message = "We could not record your request. The preview is available at https://suedeai.org/full-preview/. Please retry if you want Suede to follow up.";
+      if (wantsJson(req)) {
+        sendJson(res, 503, { error: message, emailSent: true });
+        return;
+      }
+      res.statusCode = 503;
+      res.setHeader("Content-Type", "text/plain; charset=utf-8");
+      res.end(message);
+      return;
+    }
+    sendLeadLost(req, res);
+    return;
+  }
+
   if (wantsJson(req)) {
-    sendJson(res, 200, { ok: true, redirectTo: "/book/thanks/" });
+    sendJson(res, 200, { ok: true, redirectTo: "/book/thanks/", emailSent: readerEmailSent });
     return;
   }
 

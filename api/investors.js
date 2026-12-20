@@ -170,6 +170,7 @@ module.exports = async (req, res) => {
       `Source: ${source}${storedSource !== source ? ` (stored as ${storedSource})` : ""}`,
       `UTM: ${utmSource || "-"} / ${utmCampaign || "-"}`,
       `Consent: ${consentMarketing ? "yes" : "no"}`,
+      ...(!result.ok ? [`Storage status: Supabase insert failed (HTTP ${result.status || "unknown"}); this email is the recovery copy.`] : []),
       "",
       message || "(no message)",
     ].join("\n");

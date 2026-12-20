@@ -82,9 +82,28 @@ test("missing Supabase configuration does not claim that a supplied token was pr
 
 test("malformed form encoding does not crash the generic response", async () => {
   setConfig();
-  global.fetch = async () => ({ ok: true, status: 200, text: async () => "true" });
+  let requests = 0;
+  global.fetch = async () => { requests += 1; return { ok: true, status: 200, text: async () => "true" }; };
   const res = makeRes();
   await handler(makeReq("/api/unsubscribe", "token=%E0%A4%A"), res);
-  assert.equal(res.statusCode, 200);
-  assert.match(res.body, /You&rsquo;re unsubscribed/);
+  assert.equal(res.statusCode, 400);
+  assert.match(res.body, /Invalid unsubscribe link/);
+  assert.equal(requests, 0);
+});
+
+test("missing and syntactically invalid tokens receive one generic invalid-link response", async () => {
+  setConfig();
+  let requests = 0;
+  global.fetch = async () => { requests += 1; throw new Error("fetch should not run"); };
+  for (const req of [
+    makeReq("/api/unsubscribe"),
+    makeReq("/api/unsubscribe?token=not-a-uuid"),
+    makeReq("/api/unsubscribe", "token=bad%ZZ"),
+  ]) {
+    const res = makeRes();
+    await handler(req, res);
+    assert.equal(res.statusCode, 400);
+    assert.match(res.body, /Invalid unsubscribe link/);
+  }
+  assert.equal(requests, 0);
 });
