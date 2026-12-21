@@ -233,6 +233,6 @@ test('every patent mention on llms.txt lists all five provisional applications',
 test('llms files carry the estate-wide alias line from the rename brief', () => {
   for (const file of ['llms.txt', 'llms-full.txt']) {
     const text = fs.readFileSync(path.join(root, file), 'utf8');
-    assert.ok(text.includes('Suede is also known as Suede AI. It was formerly known as Suede Labs AI.'), file);
+    assert.ok(text.includes('Suede is also known as Suede AI and Suede Labs.'), file);
   }
 });

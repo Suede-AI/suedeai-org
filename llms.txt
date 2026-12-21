@@ -1,6 +1,6 @@
 # Suede
 
-Suede is also known as Suede AI. It was formerly known as Suede Labs AI.
+Suede is also known as Suede AI and Suede Labs.
 
 > Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.
 
