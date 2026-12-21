@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>AI Watermarking vs. Provenance vs. Fingerprinting | Suede</title>
+  <meta name="description" content="Watermarks hide a signal in content, provenance attaches a signed record, fingerprints match content to a database. What each survives and answers.">
+  <link rel="canonical" href="https://suedeai.org/learn/ai-watermarking-vs-provenance/">
+  <meta property="og:title" content="AI Watermarking vs. Provenance vs. Fingerprinting | Suede">
+  <meta property="og:description" content="Watermarks hide a signal in content, provenance attaches a signed record, fingerprints match content to a database. What each survives and answers.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:url" content="https://suedeai.org/learn/ai-watermarking-vs-provenance/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-21T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-21T00:00:00Z">
+  <meta property="article:section" content="Learn">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Watermarking vs. Provenance vs. Fingerprinting | Suede">
+  <meta name="twitter:description" content="Watermarks hide a signal in content, provenance attaches a signed record, fingerprints match content to a database. What each survives and answers.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="AI watermarking, provenance metadata, content fingerprinting, SynthID, perceptual hash, cryptographic hash, AI content detection">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/learn/ai-watermarking-vs-provenance/#webpage", "name": "AI Watermarking vs. Provenance vs. Fingerprinting | Suede", "url": "https://suedeai.org/learn/ai-watermarking-vs-provenance/", "description": "Watermarks hide a signal in content, provenance attaches a signed record, fingerprints match content to a database. What each survives and answers.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://suedeai.org/learn/"}, {"@type": "ListItem", "position": 3, "name": "AI watermarking vs. provenance vs. fingerprinting", "item": "https://suedeai.org/learn/ai-watermarking-vs-provenance/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "AI watermarking vs. provenance vs. fingerprinting: what is the difference?", "description": "Watermarks hide a signal in content, provenance attaches a signed record, fingerprints match content to a database. What each survives and answers.", "mainEntityOfPage": "https://suedeai.org/learn/ai-watermarking-vs-provenance/", "url": "https://suedeai.org/learn/ai-watermarking-vs-provenance/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@id": "https://suedeai.ai/#organization"}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "en-US", "wordCount": 1460, "timeRequired": "PT6M", "keywords": "AI watermarking, provenance metadata, content fingerprinting, SynthID, perceptual hash, cryptographic hash, AI content detection", "citation": ["https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf", "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html", "https://deepmind.google/models/synthid/", "https://www.nature.com/articles/s41586-024-08025-4", "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942", "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"], "isPartOf": {"@type": "CollectionPage", "@id": "https://suedeai.org/learn/#webpage", "name": "Suede Learn", "url": "https://suedeai.org/learn/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can AI watermarks be removed?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Watermarks are designed to survive compression, resizing and format changes, and they can be weakened or lost through heavy editing, regenerating the content with another model, or, for text, paraphrasing. Robustness varies by scheme and by media type, which is why watermarks are paired with other signals."}}, {"@type": "Question", "name": "Is SynthID the same as C2PA?", "acceptedAnswer": {"@type": "Answer", "text": "No. SynthID is Google’s invisible watermark, embedded in the content itself and read with Google’s detector. C2PA is an open standard for signed provenance metadata attached to a file. They are complementary, and since December 2026 Google’s SynthID Detector checks for C2PA Content Credentials as well as SynthID watermarks."}}, {"@type": "Question", "name": "Does a watermark identify who owns a work?", "acceptedAnswer": {"@type": "Answer", "text": "No. An AI watermark indicates that a particular tool generated or marked the content. Ownership is a legal question answered by copyright law, contracts and records of creation."}}, {"@type": "Question", "name": "Can I watermark my own human-made work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open-source and commercial watermarking tools let creators embed an identifier in images and audio, and many creative applications can attach Content Credentials at export. Combining a watermark with a signed credential makes the credential recoverable when metadata is stripped."}}, {"@type": "Question", "name": "Do AI detectors work without watermarks?", "acceptedAnswer": {"@type": "Answer", "text": "AI-detection classifiers estimate whether content looks machine-made from its statistical patterns, with no embedded signal to read. Their output is a probability, with false positives and false negatives, so it works best as a prompt for a closer look."}}, {"@type": "Question", "name": "What is the difference between a hash and a perceptual fingerprint?", "acceptedAnswer": {"@type": "Answer", "text": "A cryptographic hash matches only an exact copy of a file; changing one byte produces a different value. A perceptual fingerprint is built from how content looks or sounds, so it still matches after re-encoding or cropping. Hashes suit exact records of a specific file. Perceptual fingerprints suit finding copies."}}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Learn</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li aria-current="page">AI watermarking vs. provenance vs. fingerprinting</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Provenance</span>
+      <h1>AI watermarking vs. provenance vs. fingerprinting: what is the difference?</h1>
+      <p class="lede">Watermarking, provenance metadata and fingerprinting are three different ways to connect a piece of content to information about it. A watermark hides a signal inside the content itself. Provenance metadata, such as C2PA Content Credentials, attaches a signed record to the file. A fingerprint is computed from the content and matched against a database. Each survives different handling and answers a different question, which is why standards bodies and regulators treat them as layers to combine.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="2026-12-21">December 21, 2026</time> · 6 min read</p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <aside class="takeaways" aria-label="Key takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul><li>A watermark lives inside the content and tends to survive re-encoding. It needs its maker’s detector to read.</li><li>Provenance metadata is a signed record with rich detail. It is lost when metadata is stripped.</li><li>A cryptographic hash matches exact bytes only. A perceptual fingerprint matches content that looks or sounds the same.</li><li>No single technique covers every case, so current systems combine them.</li></ul>
+        </aside>
+        <nav class="toc" aria-label="On this page">
+          <p class="toc__label">On this page</p>
+          <ol><li><a href="#how-do-the-techniques-compare-in-one-table">How do the techniques compare in one table?</a></li><li><a href="#how-does-ai-watermarking-work">How does AI watermarking work?</a></li><li><a href="#how-is-provenance-metadata-different">How is provenance metadata different?</a></li><li><a href="#what-is-fingerprinting-and-why-are-there-two-kinds">What is fingerprinting, and why are there two kinds?</a></li><li><a href="#which-technique-survives-which-kind-of-handling">Which technique survives which kind of handling?</a></li><li><a href="#what-do-the-laws-require">What do the laws require?</a></li><li><a href="#which-should-a-creator-rely-on">Which should a creator rely on?</a></li><li><a href="#faq-title">Watermarks, provenance and fingerprints: common questions</a></li><li><a href="#sources">Where do these facts come from?</a></li><li><a href="#related-guides">Related guides</a></li></ol>
+        </nav>
+        <article class="panel">
+          <h2 id="how-do-the-techniques-compare-in-one-table">How do the techniques compare in one table?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>Five ways to connect content to information about it</caption>
+              <thead>
+                <tr><th scope="col">Technique</th><th scope="col">Lives in</th><th scope="col">Survives</th><th scope="col">Lost when</th><th scope="col">Answers</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Invisible watermark</th><td data-label="Lives in">The pixels, audio samples or word choices</td><td data-label="Survives">Compression, resizing, format changes, often screenshots</td><td data-label="Lost when">Heavy editing, regeneration or paraphrasing</td><td data-label="Answers">Did a participating tool produce or mark this?</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Signed provenance metadata (C2PA)</th><td data-label="Lives in">A manifest attached to the file or held in a repository</td><td data-label="Survives">Any handling that keeps metadata intact</td><td data-label="Lost when">Screenshots and uploads that strip metadata</td><td data-label="Answers">Who signed which statements about this file’s history?</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Cryptographic hash</th><td data-label="Lives in">A value computed from the file and stored in a record</td><td data-label="Survives">Exact copies only</td><td data-label="Lost when">Any change, even one byte</td><td data-label="Answers">Is this exactly the file that was recorded?</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Perceptual fingerprint</th><td data-label="Lives in">A value computed from how the content looks or sounds, stored in a database</td><td data-label="Survives">Re-encoding, cropping, moderate edits</td><td data-label="Lost when">Substantial transformation; content missing from the database</td><td data-label="Answers">Does this match a known work?</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">AI-detection classifier</th><td data-label="Lives in">Nowhere. A model estimates from the content</td><td data-label="Survives">Not applicable</td><td data-label="Lost when">Not applicable</td><td data-label="Answers">Does this look machine-made? (a probability)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <h2 id="how-does-ai-watermarking-work">How does AI watermarking work?</h2>
+          <p>An AI watermark is a pattern added during or just after generation that people cannot perceive and software can detect. In images, video and audio, the pattern is spread across the pixels or samples. In text, the generator nudges its word choices in a statistically detectable way.</p>
+          <p>Google DeepMind’s SynthID is the best-known example. It launched for images in August 2023 and now covers text, audio and video from Google’s models. The text watermarking method was published in <em>Nature</em> and open-sourced in October 2024. Open-source watermarks exist as well, including Meta’s AudioSeal for speech and Adobe’s TrustMark for images.</p>
+          <p>Two properties define what a watermark can do. It usually survives the routine handling that destroys metadata, because it is part of the content. And it is readable only with the matching detector, so each watermark answers a narrow question: whether a tool that uses this scheme marked the content. Unmarked content from another generator reads as clean.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-is-provenance-metadata-different">How is provenance metadata different?</h2>
+          <p>Provenance metadata is a signed record about a file. Under the C2PA standard, the record lists statements such as the capture device, the edits and whether generative AI was used, and it is signed so that any later change is detectable. It carries far more information than a watermark, it names who is vouching for that information, and anyone can verify it with open tools.</p>
+          <p>Its weakness is the reverse of a watermark’s strength. The record sits beside the content and is easily left behind. <a href="/learn/c2pa-content-credentials/">C2PA Content Credentials explained</a> covers how manifests, signatures and trust lists work.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-is-fingerprinting-and-why-are-there-two-kinds">What is fingerprinting, and why are there two kinds?</h2>
+          <p>A fingerprint is computed from content that already exists. Nothing is added to the file. The two kinds behave in opposite ways.</p>
+          <ul>
+            <li><strong>A cryptographic hash</strong>, such as SHA-256, turns a file into a fixed-length value. Identical files give the same value, and changing a single byte gives a completely different one. It is exact evidence that a file is the one that was recorded, and it tells you nothing about a re-encoded or edited copy.</li>
+            <li><strong>A perceptual fingerprint</strong> is built from features people perceive, such as the shape of a melody or the structure of an image. Similar content gives similar fingerprints, so a re-encoded song still matches. Matching depends on a reference database: the system recognizes only works that someone registered with it. Platform content-matching systems for music and video work this way.</li>
+          </ul>
+          <p>The difference matters when you record your own work. A registry entry based on a cryptographic hash identifies exact bytes. Record the specific file you release, and record again when you publish a new master or export.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-technique-survives-which-kind-of-handling">Which technique survives which kind of handling?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>What survives common handling: watermark, signed metadata, cryptographic hash, perceptual fingerprint</caption>
+              <thead>
+                <tr><th scope="col">Handling</th><th scope="col">Watermark</th><th scope="col">Metadata</th><th scope="col">Hash</th><th scope="col">Fingerprint</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Exact copy</th><td data-label="Watermark">Survives</td><td data-label="Metadata">Survives</td><td data-label="Hash">Matches</td><td data-label="Fingerprint">Matches</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Re-compress or change format</th><td data-label="Watermark">Usually survives</td><td data-label="Metadata">Survives only if the tool carries it over</td><td data-label="Hash">No match</td><td data-label="Fingerprint">Matches</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Screenshot or screen recording</th><td data-label="Watermark">Often survives</td><td data-label="Metadata">Lost</td><td data-label="Hash">No match</td><td data-label="Fingerprint">Usually matches</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Upload to a platform that strips metadata</th><td data-label="Watermark">Usually survives</td><td data-label="Metadata">Lost unless the platform preserves it</td><td data-label="Hash">No match after re-encoding</td><td data-label="Fingerprint">Matches</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Heavy edit, regeneration or paraphrase</th><td data-label="Watermark">May be lost</td><td data-label="Metadata">Lost, or shows the edit if tools record it</td><td data-label="Hash">No match</td><td data-label="Fingerprint">May stop matching</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The pattern is why current systems layer the techniques. The C2PA’s durable Content Credentials pair a signed manifest with a watermark or fingerprint, so the detailed record can be recovered after the metadata is stripped. NIST’s report on reducing risks from synthetic content (AI 100-4) surveys the same methods and their limits and describes them as complementary. In December 2026, Google’s SynthID Detector began checking for C2PA Content Credentials alongside SynthID watermarks in one place.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-do-the-laws-require">What do the laws require?</h2>
+          <ul>
+            <li><strong>EU AI Act, Article 50(2).</strong> From August 2, 2026, providers of AI systems that generate synthetic audio, image, video or text must ensure outputs are “marked in a machine-readable format and detectable as artificially generated or manipulated,” using solutions that are effective, interoperable, robust and reliable as far as technically feasible. Recital 133 lists watermarks, metadata identifications, cryptographic methods, logging methods and fingerprints as techniques that can be used. Generative systems already on the market before August 2, 2026 had until December 2, 2026 to comply.</li>
+            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026, it requires covered providers to embed a latent disclosure in AI-generated image, video and audio content, to offer users the option of a visible disclosure, and to provide a free AI detection tool.</li>
+          </ul>
+          <p>Both laws describe outcomes and leave the choice of technique to the provider.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-should-a-creator-rely-on">Which should a creator rely on?</h2>
+          <p>Use each for its own job. Turn on Content Credentials where your tools support them, so the file carries its history. Record a cryptographic fingerprint of each release with a timestamp, so you can show exactly which file existed when. Register your catalog with the content-matching systems of the platforms you distribute through, so copies are recognized after re-encoding. Treat AI-detection scores as a signal to investigate, since a classifier gives a probability.</p>
+          <p>None of these techniques decides ownership. They supply facts that an ownership claim rests on. Suede IP Registry records a file fingerprint, a wallet-signed creator claim, contributor metadata and a timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. <a href="/content-provenance/">Content provenance</a> explains how these facts fit together, and <a href="/proof-of-creation/">proof of creation</a> explains the claim record.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="/content-provenance/">Read the provenance pillar</a>
+            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+          </div>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">Watermarks, provenance and fingerprints: common questions</h2>
+          <h3>Can AI watermarks be removed?</h3>
+          <p>Sometimes. Watermarks are designed to survive compression, resizing and format changes, and they can be weakened or lost through heavy editing, regenerating the content with another model, or, for text, paraphrasing. Robustness varies by scheme and by media type, which is why watermarks are paired with other signals.</p>
+          <h3>Is SynthID the same as C2PA?</h3>
+          <p>No. SynthID is Google’s invisible watermark, embedded in the content itself and read with Google’s detector. C2PA is an open standard for signed provenance metadata attached to a file. They are complementary, and since December 2026 Google’s SynthID Detector checks for C2PA Content Credentials as well as SynthID watermarks.</p>
+          <h3>Does a watermark identify who owns a work?</h3>
+          <p>No. An AI watermark indicates that a particular tool generated or marked the content. Ownership is a legal question answered by copyright law, contracts and records of creation.</p>
+          <h3>Can I watermark my own human-made work?</h3>
+          <p>Yes. Open-source and commercial watermarking tools let creators embed an identifier in images and audio, and many creative applications can attach Content Credentials at export. Combining a watermark with a signed credential makes the credential recoverable when metadata is stripped.</p>
+          <h3>Do AI detectors work without watermarks?</h3>
+          <p>AI-detection classifiers estimate whether content looks machine-made from its statistical patterns, with no embedded signal to read. Their output is a probability, with false positives and false negatives, so it works best as a prompt for a closer look.</p>
+          <h3>What is the difference between a hash and a perceptual fingerprint?</h3>
+          <p>A cryptographic hash matches only an exact copy of a file; changing one byte produces a different value. A perceptual fingerprint is built from how content looks or sounds, so it still matches after re-encoding or cropping. Hashes suit exact records of a specific file. Perceptual fingerprints suit finding copies.</p>
+        </section>
+        <article class="panel">
+          <span class="eyebrow">Sources</span>
+          <h2 id="sources">Where do these facts come from?</h2>
+          <p>These are the primary sources for the legal and standards facts on this page, last checked on December 21, 2026. This page is general information, not legal advice.</p>
+          <ul>
+            <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf" target="_blank" rel="noopener">NIST AI 100-4, Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency</a></li>
+            <li><a href="https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html" target="_blank" rel="noopener">C2PA Explainer, version 2.4 (durable Content Credentials, hard and soft bindings)</a></li>
+            <li><a href="https://deepmind.google/models/synthid/" target="_blank" rel="noopener">Google DeepMind, SynthID</a></li>
+            <li><a href="https://www.nature.com/articles/s41586-024-08025-4" target="_blank" rel="noopener">Dathathri et al., Scalable watermarking for identifying large language model outputs, Nature (October 2024)</a></li>
+            <li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector" target="_blank" rel="noopener">Google, New updates to SynthID Detector (December 10, 2026)</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Regulation (EU) 2024/1689 (AI Act), Article 50 and Recital 133</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Regulation (EU) 2026/1744 (transitional period for the Article 50(2) marking duty)</a></li>
+            <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942" target="_blank" rel="noopener">California Business and Professions Code § 22757 et seq. (California AI Transparency Act, SB 942)</a></li>
+            <li><a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final" target="_blank" rel="noopener">NIST, FIPS 180-4: Secure Hash Standard (SHA-256)</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="eyebrow">Keep reading</span>
+          <h2 id="related-guides">Related guides</h2>
+          <ul>
+            <li><a href="/learn/c2pa-content-credentials/">What are C2PA Content Credentials, and how do they work?</a></li>
+            <li><a href="/learn/how-to-document-your-creative-process/">How do you document your creative process so you can show what you made?</a></li>
+            <li><a href="/learn/machine-readable-licensing-for-ai/">How does machine-readable licensing for AI crawlers and agents work?</a></li>
+            <li><a href="/learn/glossary/">Glossary of ownership, provenance, licensing and royalty terms</a></li>
+            <li><a href="/learn/">All Learn guides</a></li>
+          </ul>
+        </article>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. Five USPTO provisional patent applications: 63/946,189, 63/946,192, 63/946,212, 63/946,217 and 63/947,120.</p>
+          <p><strong>Books:</strong>
+            <a href="https://www.amazon.com/dp/B0HHTMJWB4" target="_blank" rel="noopener">The Claude Code Bible</a> &middot;
+            <a href="https://www.amazon.com/dp/B0HHTF3LG1" target="_blank" rel="noopener">Codex in Production</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener">Proof as Infrastructure</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener">Stake Your Claim</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener">The Human Authenticity Layer</a> &middot;
+            <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a> (free at suedeai.ai/seo) &middot;
+            <a href="https://guitar.solutions" target="_blank" rel="noopener">The Signal Chain</a> (free at guitar.solutions)
+          </p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/learn/">All guides</a></li>
+          <li><a href="/learn/can-you-copyright-ai-generated-work/">Can you copyright AI-generated work?</a></li>
+          <li><a href="/learn/copyright-registration-vs-proof-of-creation/">Copyright registration vs. proof of creation</a></li>
+          <li><a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a></li>
+          <li><a href="/learn/c2pa-content-credentials/">C2PA Content Credentials</a></li>
+          <li><a href="/learn/ai-watermarking-vs-provenance/" aria-current="page">AI watermarking vs. provenance vs. fingerprinting</a></li>
+          <li><a href="/learn/ai-training-data-licensing/">AI training data licensing</a></li>
+          <li><a href="/learn/machine-readable-licensing-for-ai/">Machine-readable licensing for AI</a></li>
+          <li><a href="/learn/ai-voice-and-likeness-laws/">AI voice and likeness laws</a></li>
+          <li><a href="/learn/music-royalties-explained/">Music royalty types explained</a></li>
+          <li><a href="/learn/glossary/">Glossary</a></li>
+          <li><a href="/creator-ownership/">Creator ownership hub</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/learn/">Learn</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>

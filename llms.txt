@@ -104,6 +104,20 @@ Suede runs SEO, GEO and AEO so businesses show up in Google and AI answers, and 
 - [Suede vs Numbers Protocol](https://suedeai.org/compare/suede-ai-vs-numbers-protocol/), plus [Numbers Protocol alternatives](https://suedeai.org/compare/numbers-protocol-alternatives/)
 - [Suede vs Adobe Content Authenticity](https://suedeai.org/compare/suede-ai-vs-adobe-content-authenticity/), plus [Adobe Content Authenticity alternatives](https://suedeai.org/compare/adobe-content-authenticity-alternatives/)
 
+## Learn
+
+- [Suede Learn](https://suedeai.org/learn/) — sourced reference guides to ownership, provenance, licensing and royalties, each with primary sources and a last-checked date
+- [Can you copyright AI-generated work?](https://suedeai.org/learn/can-you-copyright-ai-generated-work/) — U.S. rule on copyright in AI-generated and AI-assisted work, the Copyright Office's Part 2 report, disclosure on registration, and the Thaler, Zarya and Allen decisions
+- [Copyright registration vs. proof of creation](https://suedeai.org/learn/copyright-registration-vs-proof-of-creation/) — what U.S. copyright registration provides (17 U.S.C. §§ 410, 411, 412, 504), what a creation record provides, fees before and after January 5, 2027, and how to use both
+- [How to document your creative process](https://suedeai.org/learn/how-to-document-your-creative-process/) — a practical record-keeping system for creators: working files, versions, fingerprints and timestamps, an AI-use log, contributor splits and licenses
+- [C2PA Content Credentials](https://suedeai.org/learn/c2pa-content-credentials/) — how C2PA manifests, assertions, signatures, trust lists and durable credentials work, what a Content Credential shows, the specification history through version 2.5 (October 2026), and related legal duties
+- [AI watermarking vs. provenance vs. fingerprinting](https://suedeai.org/learn/ai-watermarking-vs-provenance/) — the difference between invisible watermarks (such as SynthID), signed provenance metadata (C2PA), cryptographic hashes and perceptual fingerprints, what each survives, and the EU and California marking rules
+- [AI training data licensing](https://suedeai.org/learn/ai-training-data-licensing/) — the state of U.S. fair use rulings on AI training (Thomson Reuters v. Ross, Bartz v. Anthropic, Kadrey v. Meta), the EU text-and-data-mining opt-out, licensing deal models, and key license terms
+- [Machine-readable licensing for AI](https://suedeai.org/learn/machine-readable-licensing-for-ai/) — how robots.txt, Content Signals, the IETF AIPREF drafts, TDMRep, RSL 1.0 and HTTP 402 payment protocols (x402) express AI usage and license terms, with examples and their legal weight
+- [AI voice and likeness laws](https://suedeai.org/learn/ai-voice-and-likeness-laws/) — U.S. state digital replica statutes (Tennessee, California, New York, Illinois), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears
+- [Music royalty types explained](https://suedeai.org/learn/music-royalties-explained/) — the composition and sound recording copyrights, performance, mechanical, digital performance, master and sync royalties, who collects each in the United States, 2026 statutory rates, and where creators must register
+- [Glossary](https://suedeai.org/learn/glossary/) — plain-language definitions of 45 terms in copyright, content provenance, AI licensing, voice and likeness rights and music royalties, each with an anchor
+
 ## Blog
 
 - [Suede blog](https://suedeai.org/blog/) — guides to SEO, GEO, AEO and AI search from the team behind Suede SEO

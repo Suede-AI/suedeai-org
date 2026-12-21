@@ -174,6 +174,7 @@ FOOTER_LINKED_PAGES = [
     "/full-preview/",
     "/voice/terms/",
     "/voice/privacy/",
+    "/learn/",
 ]
 
 # Machine-readable feeds and records that answer 200 but are not pages. Left
@@ -247,6 +248,17 @@ PAGES = {
     "blog/seo-for-small-business/index.html": "/blog/seo-for-small-business/",
     "blog/google-search-console-guide/index.html": "/blog/google-search-console-guide/",
     "blog/on-page-seo-checklist/index.html": "/blog/on-page-seo-checklist/",
+    "learn/index.html": "/learn/",
+    "learn/can-you-copyright-ai-generated-work/index.html": "/learn/can-you-copyright-ai-generated-work/",
+    "learn/copyright-registration-vs-proof-of-creation/index.html": "/learn/copyright-registration-vs-proof-of-creation/",
+    "learn/how-to-document-your-creative-process/index.html": "/learn/how-to-document-your-creative-process/",
+    "learn/c2pa-content-credentials/index.html": "/learn/c2pa-content-credentials/",
+    "learn/ai-watermarking-vs-provenance/index.html": "/learn/ai-watermarking-vs-provenance/",
+    "learn/ai-training-data-licensing/index.html": "/learn/ai-training-data-licensing/",
+    "learn/machine-readable-licensing-for-ai/index.html": "/learn/machine-readable-licensing-for-ai/",
+    "learn/ai-voice-and-likeness-laws/index.html": "/learn/ai-voice-and-likeness-laws/",
+    "learn/music-royalties-explained/index.html": "/learn/music-royalties-explained/",
+    "learn/glossary/index.html": "/learn/glossary/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"
