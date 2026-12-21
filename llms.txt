@@ -135,7 +135,7 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 
 Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
 
-Jason Colapietro has built more than 100 apps. 17 are live in public stores: 9 on the Apple App Store, 6 on Google Play and 2 Chrome Web Store extensions. App Store developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
+Jason Colapietro has built more than 100 apps. 22 are live in public stores: 12 on the Apple App Store, 8 on Google Play and 2 Chrome Web Store extensions. App Store developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
 
 - Founder profile: https://suedeai.org/jason-colapietro/
 - Personal identity page: https://jasoncolapietro.com/
