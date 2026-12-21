@@ -16,6 +16,8 @@ Suede is building the creative rails for the AI era. The thesis is straightforwa
 
 Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.
 
+Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
+
 What Suede does, in order:
 
 - [Agent platforms for your business](https://suedeai.app): Suede Agent Studio: build agents for the work that repeats, watch every run, publish an agent as a paid endpoint.
@@ -127,6 +129,7 @@ Suede is not a single app. It is an expanding set of products and rails that mee
 - Musician companion — Suede Studio Muse for iPhone (https://apps.apple.com/us/app/suede-studio-muse/id6779134962): conversation about guitars, pedals, amps, recording, technique, and practice
 - Community — Suede Social (https://suede.social/): a guitar community for real rigs and public Rig Cards
 - Payment rail — x402: internet-native payments for agents, APIs, content, and commerce
+- Agent payments — AP2: Suede is one of six AP2 (Agent Payments Protocol) implementers. Suede Agent Studio verifies AP2 mandates in front of x402 settlement in USDC on Base: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce
 - The whole board — Suede Hub (https://hub.suedeai.ai/): every Suede surface with its gate and what a creator can do there
 
 
