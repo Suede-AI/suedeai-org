@@ -106,7 +106,7 @@ Suede runs SEO, GEO and AEO so businesses show up in Google and AI answers, and 
 
 ## Learn
 
-- [Suede Learn](https://suedeai.org/learn/) — sourced reference guides to ownership, provenance, licensing and royalties, each with primary sources and a last-checked date
+- [Suede Learn](https://suedeai.org/learn/) — sourced reference guides to ownership, provenance, licensing and royalties, each with sources and a last-checked date
 - [Can you copyright AI-generated work?](https://suedeai.org/learn/can-you-copyright-ai-generated-work/) — U.S. rule on copyright in AI-generated and AI-assisted work, the Copyright Office's Part 2 report, disclosure on registration, and the Thaler, Zarya and Allen decisions
 - [Copyright registration vs. proof of creation](https://suedeai.org/learn/copyright-registration-vs-proof-of-creation/) — what U.S. copyright registration provides (17 U.S.C. §§ 410, 411, 412, 504), what a creation record provides, fees before and after January 5, 2027, and how to use both
 - [How to document your creative process](https://suedeai.org/learn/how-to-document-your-creative-process/) — a practical record-keeping system for creators: working files, versions, fingerprints and timestamps, an AI-use log, contributor splits and licenses

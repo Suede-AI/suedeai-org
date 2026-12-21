@@ -41,7 +41,7 @@ PAGES_B = [
                 <tr><th scope="row"><em>Bartz v. Anthropic</em></th><td>N.D. Cal., June 23, 2025</td><td>Training on books was fair use, and so was scanning purchased print books. Keeping pirated copies in a permanent central library was not. A $1.5 billion class settlement received final approval on July 20, 2026.</td></tr>
                 <tr><th scope="row"><em>Kadrey v. Meta Platforms</em></th><td>N.D. Cal., June 25, 2025</td><td>Summary judgment for Meta on fair use against 13 authors, on the record they presented. The judge wrote that evidence of market harm from AI output could produce a different result in another case.</td></tr>
                 <tr><th scope="row"><em>In re OpenAI, Inc. Copyright Infringement Litigation</em></th><td>S.D.N.Y., MDL No. 3143</td><td>Consolidated cases brought by news publishers and authors, including The New York Times. Pending, with no fair use ruling when this page was last checked.</td></tr>
-                <tr><th scope="row">Record labels v. Suno and Udio</th><td>Filed June 2024</td><td>Universal Music Group settled with Udio in October 2025, and Warner Music Group settled with Udio and with Suno in November 2025. Each settlement came with a license for new licensed products.</td></tr>
+                <tr><th scope="row">Record labels v. Suno and Udio</th><td>Filed June 2024</td><td>Universal Music Group settled with Udio in October 2025, and Warner Music Group settled with Udio and with Suno in November 2025. Each settlement came with a license for new licensed products. Universal and Sony are still litigating against Suno and filed a second suit on September 18, 2026; Sony has settled with neither company.</td></tr>
               </tbody>
             </table>
           </div>
@@ -128,6 +128,7 @@ PAGES_B = [
             ("Congressional Research Service, Generative Artificial Intelligence and Copyright Law (LSB10922)", "https://www.congress.gov/crs-product/LSB10922"),
             ("Directive (EU) 2019/790 on copyright in the Digital Single Market, Articles 3 and 4", "https://eur-lex.europa.eu/eli/dir/2019/790/oj"),
             ("Regulation (EU) 2024/1689 (AI Act), Article 53", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
+            ("Music Business Worldwide, Universal and Sony sue Suno for a second time (September 18, 2026)", "https://www.musicbusinessworldwide.com/universal-and-sony-sue-suno-for-a-second-time-claiming-platforms-v6-models-are-the-fruit-of-the-same-poisoned-tree/"),
             ("RSL 1.0 specification (December 10, 2025)", "https://rslstandard.org/rsl"),
             ("Cloudflare, Introducing pay per crawl (July 1, 2025)", "https://blog.cloudflare.com/introducing-pay-per-crawl/"),
         ],
@@ -180,7 +181,7 @@ PAGES_B = [
         </article>
         <article class="panel">
           <h2>How do you state AI usage preferences in robots.txt?</h2>
-          <p>Classic robots.txt rules answer one question per crawler: may you fetch this path? The Content Signals Policy adds a second line that states what the fetched content may be used for. It defines three signals: <code>search</code> (building a search index and showing links and snippets), <code>ai-input</code> (feeding content into a model at answer time, as in retrieval-augmented generation) and <code>ai-train</code> (training or fine-tuning models). Each is set to <code>yes</code> or <code>no</code>, and leaving one out expresses no preference.</p>
+          <p>Classic robots.txt rules answer one question per crawler: may you fetch this path? The Content Signals Policy adds a second line that states what the fetched content may be used for. It defines three signals: <code>search</code> (building a search index and showing links and snippets), <code>ai-input</code> (feeding content into a model at answer time, as in retrieval-augmented generation) and <code>ai-train</code> (training or fine-tuning models). Each is set to <code>yes</code> or <code>no</code>, and leaving one out neither grants nor restricts permission for that use through the signal.</p>
 <pre><code>User-Agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /</code></pre>
@@ -219,7 +220,7 @@ Allow: /</code></pre>
           <p>HTTP has had a status code for this since the 1990s. <code>402 Payment Required</code> is reserved in the HTTP specification for future use, and several protocols now put it to work. The pattern is the same in each: the client requests a resource, the server answers 402 with a price and payment instructions, the client pays and repeats the request with proof of payment, and the server returns the content.</p>
           <ul>
             <li><strong>x402</strong> is an open protocol for payments over HTTP. The Linux Foundation announced the x402 Foundation in April 2026, and it began operating on July 14, 2026 with 40 member organizations, including payment networks, cloud providers and commerce platforms.</li>
-            <li><strong>Pay per crawl</strong>, introduced by Cloudflare on July 1, 2025, lets a site set a price that participating AI crawlers pay per request, using 402 responses.</li>
+            <li><strong>Pay per crawl</strong>, introduced by Cloudflare on July 1, 2025, lets a site set a price that participating AI crawlers pay per request, using 402 responses. On September 30, 2026 Cloudflare added Pay Per Use, a beta that pays publishers when AI uses their work.</li>
             <li><strong>RSL license servers</strong> issue tokens for paid licenses under the Open License Protocol.</li>
           </ul>
           <p>Suede works on this layer. It runs paid x402 resources on Base mainnet, where agents pay per call in USDC for music, video and image generation. <a href="/agentic-commerce/">Agentic commerce</a> explains how agents discover, authorize and settle those payments.</p>
@@ -269,6 +270,7 @@ Allow: /</code></pre>
             ("IETF, RFC 9110: HTTP Semantics, section 15.5.3 (402 Payment Required)", "https://www.rfc-editor.org/rfc/rfc9110#section-15.5.3"),
             ("Linux Foundation, operational launch of the x402 Foundation (July 14, 2026)", "https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications"),
             ("Cloudflare, Introducing pay per crawl (July 1, 2025)", "https://blog.cloudflare.com/introducing-pay-per-crawl/"),
+            ("Cloudflare, Pay Per Use (September 30, 2026)", "https://blog.cloudflare.com/pay-per-use/"),
             ("Directive (EU) 2019/790 on copyright in the Digital Single Market, Article 4", "https://eur-lex.europa.eu/eli/dir/2019/790/oj"),
             ("llms.txt proposal", "https://llmstxt.org/"),
         ],
@@ -286,7 +288,7 @@ Allow: /</code></pre>
         "lede": "In the United States, state law does most of the work of protecting your voice and face from AI cloning: right-of-publicity law, plus digital replica statutes led by Tennessee, California, New York and Illinois. The federal TAKE IT DOWN Act covers intimate imagery, and consumer-protection and trademark law cover deception and false endorsement. As of December 21, 2026, no single federal law gives every person a right over AI copies of themselves; the NO FAKES Act cleared the Senate Judiciary Committee in June 2026 and has not been enacted. In the EU, the AI Act requires deepfakes to be disclosed.",
         "card": "A jurisdiction-by-jurisdiction reference: the ELVIS Act, California, New York and Illinois digital replica statutes, the TAKE IT DOWN Act, where the NO FAKES Act stands, and the EU deepfake disclosure duty.",
         "llms": "U.S. state digital replica statutes (Tennessee, California, New York, Illinois), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears",
-        "llms_full": "A reference to voice and likeness law as of December 21, 2026. No general federal digital-replica right exists in the United States; the NO FAKES Act of 2026 (S. 4591 / H.R. 8915) was approved by the Senate Judiciary Committee on June 18, 2026 and has not been enacted. The TAKE IT DOWN Act (Pub. L. 119-12, signed May 19, 2025) criminalizes publishing nonconsensual intimate imagery, including AI-generated forgeries, and requires covered platforms to remove it within 48 hours of a valid request, enforced by the FTC since May 19, 2026. State law covers Tennessee's ELVIS Act (effective July 1, 2024), California AB 2602 and AB 1836 (effective January 1, 2025), New York's Civil Rights Law §§ 50, 51 and 50-f and General Business Law § 396-b, and Illinois Public Act 103-0836. Also covers Article 50(4) of the EU AI Act, why copyright does not protect a voice, and what to do when a clone appears.",
+        "llms_full": "A reference to voice and likeness law as of December 21, 2026. No general federal digital-replica right exists in the United States; the NO FAKES Act of 2026 (S. 4591 / H.R. 8915) was approved by the Senate Judiciary Committee on June 18, 2026 and has not been enacted. The TAKE IT DOWN Act (Pub. L. 119-12, signed May 19, 2025) criminalizes publishing nonconsensual intimate imagery, including AI-generated forgeries, and requires covered platforms to remove it within 48 hours of a valid request, enforced by the FTC since May 19, 2026. State law covers Tennessee's ELVIS Act (effective July 1, 2024), California AB 2602 and AB 1836 (effective January 1, 2025), New York's Civil Rights Law §§ 50, 51 and 50-f and General Business Law § 396-b, Illinois Public Act 103-0836 and Washington SSB 5886 (effective June 11, 2026). Also covers Article 50(4) of the EU AI Act, why copyright does not protect a voice, and what to do when a clone appears.",
         "takeaways": [
             "There is no general federal right over digital replicas yet. The NO FAKES Act remains a bill.",
             "State law does the work: Tennessee, California, New York and Illinois have statutes aimed at AI replicas of voice and likeness.",
@@ -315,12 +317,13 @@ Allow: /</code></pre>
                 <tr><th scope="col">State and law</th><th scope="col">What it does</th><th scope="col">In effect</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Tennessee: ELVIS Act (Tenn. Code Ann. § 47-25-1101 et seq.)</th><td>Adds voice to the protected name, photograph and likeness. Covers simulated voices. Reaches people who distribute tools whose primary purpose is making unauthorized replicas. Civil action and a Class A misdemeanor.</td><td>July 1, 2024</td></tr>
-                <tr><th scope="row">California: AB 2602 (Labor Code § 927)</th><td>Makes a contract term unenforceable if it lets a digital replica replace work the person would have done, unless the uses are described with reasonable specificity and the person had a lawyer or union representation.</td><td>January 1, 2025</td></tr>
+                <tr><th scope="row">Tennessee: ELVIS Act (Tenn. Code Ann. § 47-25-1101 et seq.)</th><td>Adds voice to the protected name, photograph and likeness. Covers simulated voices. Reaches people who distribute a tool whose primary purpose is producing a particular, identifiable person’s voice or likeness, knowing that the use is not authorized. Civil action and a Class A misdemeanor.</td><td>July 1, 2024</td></tr>
+                <tr><th scope="row">California: AB 2602 (Labor Code § 927)</th><td>Makes a contract term unenforceable when it lets a digital replica replace work the person would have done, does not describe the intended uses with reasonable specificity, and was agreed without a lawyer or union representation.</td><td>January 1, 2025</td></tr>
                 <tr><th scope="row">California: AB 1836 (Civil Code § 3344.1)</th><td>Requires consent from the estate to use a digital replica of a deceased personality in an audiovisual work or sound recording. Damages are the greater of $10,000 or actual damages.</td><td>January 1, 2025</td></tr>
                 <tr><th scope="row">New York: Civil Rights Law §§ 50, 51 and 50-f</th><td>Bars use of a living person’s name, portrait, picture or voice for advertising or trade without written consent. Section 50-f covers digital replicas of deceased performers and was amended by a law signed December 11, 2025.</td><td>In force; 2025 amendment effective on signing</td></tr>
                 <tr><th scope="row">New York: General Business Law § 396-b</th><td>Requires a conspicuous disclosure when an advertisement uses a “synthetic performer.” Civil penalty of $1,000 for a first violation and $5,000 after that.</td><td>June 2026 (180 days after signing on December 11, 2025)</td></tr>
                 <tr><th scope="row">Illinois: Public Act 103-0836 (HB 4875)</th><td>Amends the Right of Publicity Act to cover unauthorized digital replicas of a person’s voice, image or likeness.</td><td>January 1, 2025</td></tr>
+                <tr><th scope="row">Washington: SSB 5886</th><td>Extends the state’s personality rights law to a person’s forged digital likeness.</td><td>June 11, 2026</td></tr>
                 <tr><th scope="row">Illinois: Digital Voice and Likeness Protection Act (HB 4762)</th><td>Limits contract terms that would let a digital replica replace a person’s own work, with similar safeguards to California’s.</td><td>Signed August 9, 2024</td></tr>
               </tbody>
             </table>
@@ -335,7 +338,7 @@ Allow: /</code></pre>
             <li>give each individual a licensable right in digital replicas of their voice and visual likeness;</li>
             <li>set up a notice-and-takedown system for online services, with a counter-notice process for uploaders and penalties for knowing misrepresentation;</li>
             <li>exempt certain uses, including specified uses by libraries and archives;</li>
-            <li>preempt future state laws on digital replicas while leaving existing state laws in place.</li>
+            <li>preempt state claims over digital replicas in expressive works, while keeping state statutes and common law in existence on January 2, 2025, and state laws on sexually explicit and election-related replicas.</li>
           </ul>
           <p>Until a bill like this is enacted, state law and the federal laws above are what apply.</p>
         </article>
@@ -355,7 +358,7 @@ Allow: /</code></pre>
         </article>
         <article class="panel">
           <h2>Does copyright protect your voice or face?</h2>
-          <p>No. Copyright protects works, such as a specific sound recording or photograph. It does not protect a voice or a face as such. The Ninth Circuit put it plainly in <em>Midler v. Ford Motor Co.</em> (1988): “A voice is not copyrightable.” Bette Midler still won that case, on a California common-law claim that Ford had deliberately imitated her distinctive voice to sell a product.</p>
+          <p>No. Copyright protects works, such as a specific sound recording or photograph. It does not protect a voice or a face as such. The Ninth Circuit put it plainly in <em>Midler v. Ford Motor Co.</em> (1988): “A voice is not copyrightable.” Bette Midler still prevailed: the court held that deliberately imitating a widely known singer’s distinctive voice to sell a product is actionable under California common law, and a jury later awarded her $400,000 against Ford’s advertising agency, Young &amp; Rubicam.</p>
           <p>That is why voice and likeness are handled by publicity, privacy and consumer-protection law, and why a license to use your recordings does not by itself give anyone the right to clone your voice.</p>
         </article>
         <article class="panel">
@@ -379,7 +382,7 @@ Allow: /</code></pre>
             ("Is it illegal to clone someone's voice with AI?", "It depends on the use and the place. Using a cloned voice commercially without consent violates right-of-publicity law in many U.S. states, and Tennessee, California, New York and Illinois have statutes aimed at AI replicas. Using a clone to defraud, to make robocalls without consent, or to create intimate imagery breaks other laws. No single federal statute covers every case."),
             ("Has the NO FAKES Act passed?", "No. The revised NO FAKES Act was reintroduced on May 20, 2026 as S. 4591 and H.R. 8915, and the Senate Judiciary Committee approved it on June 18, 2026. It had not received a floor vote or been signed into law as of December 21, 2026."),
             ("Does the ELVIS Act apply outside Tennessee?", "The ELVIS Act is Tennessee law. It protects individuals under Tennessee's personal rights statute, and whether it reaches a particular out-of-state use depends on the connection to Tennessee and on choice-of-law rules. Other states have their own statutes, and their terms differ."),
-            ("Can a contract give a studio the right to use my digital replica?", "Yes, with limits in some states. In California and Illinois, a contract term that lets a digital replica replace work you would have performed is unenforceable unless it describes the intended uses with reasonable specificity and you were represented by a lawyer or a union. Read any digital replica or AI clause closely before signing."),
+            ("Can a contract give a studio the right to use my digital replica?", "Yes, with limits in some states. In California and Illinois, a contract term that lets a digital replica replace work you would have performed is unenforceable if it both lacks a reasonably specific description of the intended uses and was agreed without a lawyer or union representing you. Read any digital replica or AI clause closely before signing."),
             ("Do these laws protect people who are not famous?", "Mostly yes. Tennessee's statute protects every individual, California's Civil Code § 3344 protects any person, and the TAKE IT DOWN Act protects anyone depicted in nonconsensual intimate imagery. Fame affects the size of a damages claim more than the existence of the right."),
             ("How fast must a platform remove an intimate deepfake?", "Within 48 hours of receiving a valid removal request. The TAKE IT DOWN Act requires covered platforms to remove the reported image and make reasonable efforts to remove known identical copies, and the Federal Trade Commission has enforced that requirement since May 19, 2026."),
         ],
@@ -393,9 +396,11 @@ Allow: /</code></pre>
             ("California AB 1836 (2024), Civil Code § 3344.1", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1836"),
             ("New York Senate Bill S8420A (2025), General Business Law § 396-b", "https://www.nysenate.gov/legislation/bills/2025/S8420/amendment/A"),
             ("Illinois Public Act 103-0836", "https://ilga.gov/Legislation/publicacts/view/103-0836"),
+            ("Cooley, Washington expands its personality rights law to cover forged digital likenesses (April 2026)", "https://www.cooley.com/news/insight/2026/2026-04-06-washington-state-expands-personality-rights-law-to-cover-ai-generated-deepfakes"),
             ("Federal Communications Commission, declaratory ruling on AI-generated voices in robocalls (February 8, 2024)", "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal"),
             ("Regulation (EU) 2024/1689 (AI Act), Articles 50 and 99", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
             ("Midler v. Ford Motor Co., 849 F.2d 460 (9th Cir. 1988)", "https://law.justia.com/cases/federal/appellate-courts/F2/849/460/37485/"),
+            ("Midler v. Young &amp; Rubicam, 944 F.2d 909 (9th Cir. 1991), recording the 1989 jury award", "https://law.resource.org/pub/us/case/reporter/F2/944/944.F2d.909.90-55028.90-55027.html"),
         ],
         "related": ["ai-training-data-licensing", "ai-watermarking-vs-provenance", "can-you-copyright-ai-generated-work"],
     },
@@ -411,12 +416,12 @@ Allow: /</code></pre>
         "lede": "Every recorded song contains two copyrights, the composition and the sound recording, and each earns its own royalties. In the United States, performance royalties for the composition are collected by performing rights organizations, mechanical royalties from streaming and downloads by The MLC, and digital performance royalties for the recording on non-interactive services by SoundExchange. Royalties for the recording on interactive streaming and sales are paid through your label or distributor. Each collector pays only the people registered with it.",
         "card": "Two copyrights, six royalty streams and four kinds of collector. Which royalty is which, who collects it in the United States, how 2026 rates are set, and the registrations that get you paid.",
         "llms": "the composition and sound recording copyrights, performance, mechanical, digital performance, master and sync royalties, who collects each in the United States, 2026 statutory rates, and where creators must register",
-        "llms_full": "A reference to U.S. music royalties. Every track has two copyrights: the composition (songwriters and publishers) and the sound recording (artists and labels). Performance royalties for compositions are collected by performing rights organizations (ASCAP, BMI, SESAC, GMR); mechanical royalties for interactive streaming and downloads by The MLC under the blanket license created by the Music Modernization Act (since January 1, 2021); digital performance royalties for recordings on non-interactive services by SoundExchange, split 50% rights owner, 45% featured artist and 5% non-featured performers under 17 U.S.C. § 114(g); master royalties through labels and distributors; and sync fees by direct license. Covers 2026 statutory mechanical rates (13.1 cents per physical or download copy; 15.3% headline rate for interactive streaming), the absence of a sound recording royalty on U.S. AM/FM radio, registration steps, and how licensed AI music fits.",
+        "llms_full": "A reference to U.S. music royalties. Every track has two copyrights: the composition (songwriters and publishers) and the sound recording (artists and labels). Performance royalties for compositions are collected by performing rights organizations (ASCAP, BMI, SESAC, GMR); mechanical royalties for interactive streaming and downloads by The MLC under the blanket license created by the Music Modernization Act (since January 1, 2021); digital performance royalties for recordings on non-interactive services by SoundExchange, split 50% rights owner, 45% featured artist and 5% non-featured performers under 17 U.S.C. § 114(g); master royalties through labels and distributors; and sync fees by direct license. Covers 2026 statutory mechanical rates (13.1 cents per physical or download copy, rising to 13.6 cents in 2027; 15.3% headline rate for interactive streaming in 2026), the absence of a sound recording royalty on U.S. AM/FM radio, registration steps, and how licensed AI music fits.",
         "takeaways": [
             "A song has two copyrights: the composition (writers and publishers) and the sound recording (artists and labels).",
             "Performance royalties go through a PRO, streaming mechanicals through The MLC, and non-interactive digital performance royalties through SoundExchange.",
             "Your distributor pays you for the recording only. Composition royalties arrive through separate registrations.",
-            "The 2026 statutory mechanical rate for physical copies and downloads is 13.1 cents per song.",
+            "The 2026 statutory mechanical rate for physical copies and downloads is 13.1 cents per song, rising to 13.6 cents on January 1, 2027.",
         ],
         "body": """
         <article class="panel">
@@ -461,7 +466,7 @@ Allow: /</code></pre>
         <article class="panel">
           <h2>How are the rates set?</h2>
           <ul>
-            <li><strong>Mechanical royalties</strong> are set by the Copyright Royalty Board. For 2026 the rate for physical copies and permanent downloads is 13.1 cents per song, or 2.52 cents per minute of playing time for songs over five minutes, whichever is larger. For interactive streaming, the headline rate for 2026 is 15.3% of a service’s revenue, inside a formula with minimums, from which performance royalties are deducted.</li>
+            <li><strong>Mechanical royalties</strong> are set by the Copyright Royalty Board. For 2026 the rate for physical copies and permanent downloads is 13.1 cents per song, or 2.52 cents per minute of playing time for songs over five minutes, whichever is larger. For 2027 they rise to 13.6 cents and 2.62 cents per minute. For interactive streaming, the headline rate for 2026 is 15.3% of a service’s revenue, inside a formula with minimums, from which performance royalties are deducted.</li>
             <li><strong>Non-interactive digital performance royalties</strong> for recordings are also set by the Copyright Royalty Board, as per-performance or percentage-of-revenue rates depending on the type of service.</li>
             <li><strong>Performance royalties</strong> for compositions are negotiated between the PROs and licensees. ASCAP and BMI operate under long-standing consent decrees with the Department of Justice, with a federal court available to set a rate when the parties cannot agree.</li>
             <li><strong>Master royalties and sync fees</strong> are set by negotiation in the open market.</li>
@@ -471,7 +476,7 @@ Allow: /</code></pre>
           <h2>Where do you need to be registered to get paid?</h2>
           <p>An independent artist who writes and records needs a registration for each stream. Missing one means the money for that stream is collected and held without a payee.</p>
           <ol>
-            <li><strong>Join a PRO as a songwriter</strong>, and register each composition with its writers and shares. If you have no publisher, register as your own publisher as well so the publisher’s share reaches you.</li>
+            <li><strong>Join a PRO as a songwriter</strong>, and register each composition with its writers and shares. If you have no publisher, check how your PRO pays the publisher’s share: BMI pays it to the writer when a work has no publisher.</li>
             <li><strong>Join The MLC</strong> if you administer your own publishing, and register your works there. If you use a publisher or publishing administrator, they do this for you.</li>
             <li><strong>Register with SoundExchange</strong> both as the featured artist and, if you own your masters, as the rights owner.</li>
             <li><strong>Deliver through a distributor</strong> with complete metadata: writers, performers, and an ISRC for each recording.</li>
@@ -487,7 +492,7 @@ Allow: /</code></pre>
         </article>
         <article class="panel">
           <h2>How does AI change music royalties?</h2>
-          <p>The existing streams stay as they are. What AI adds is new licensed uses, such as training a music model on a catalog or generating tracks in a named artist’s style with consent, and those are paid under negotiated licenses. The settlements and licenses that Universal Music Group and Warner Music Group reached with Udio and Suno in late 2025 are the first large examples. AI royalties are not one new statutory royalty category. They are contract terms, and they depend on the same thing every royalty depends on: knowing whose work was used.</p>
+          <p>The existing streams stay as they are. What AI adds is new licensed uses, such as training a music model on a catalog or generating tracks in a named artist’s style with consent, and those are paid under negotiated licenses. The settlements and licenses that Universal Music Group reached with Udio, and Warner Music Group reached with Udio and Suno, in late 2025 are the first large examples. AI royalties are not one new statutory royalty category. They are contract terms, and they depend on the same thing every royalty depends on: knowing whose work was used.</p>
           <p>That is the subject of Suede’s <a href="/royalties/">AI royalties</a> pillar, which explains what has to be true before a royalty can be automated. For the licensing side, see <a href="/learn/ai-training-data-licensing/">AI training data licensing</a>.</p>
           <div class="button-row">
             <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
@@ -509,6 +514,8 @@ Allow: /</code></pre>
             ("U.S. Copyright Office, Circular 56A: Copyright Registration of Musical Compositions and Sound Recordings", "https://www.copyright.gov/circs/circ56a.pdf"),
             ("17 U.S.C. chapter 1 (§§ 114, 115)", "https://www.copyright.gov/title17/92chap1.html"),
             ("Copyright Royalty Board, cost of living adjustment to royalty rates for making and distributing phonorecords, Federal Register (December 1, 2025)", "https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm"),
+            ("Copyright Royalty Board, 2027 royalty rate adjustment, Federal Register (November 27, 2026)", "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm"),
+            ("BMI, how royalties are split between songwriters and publishers", "https://www.bmi.com/faq/entry/how_does_bmi_split_royalties_between_songwriters_and_publishers"),
             ("37 CFR § 385.21: royalty rates and calculations for interactive streaming", "https://www.ecfr.gov/current/title-37/chapter-III/subchapter-E/part-385/subpart-C/section-385.21"),
             ("The Mechanical Licensing Collective (The MLC)", "https://www.themlc.com/"),
             ("SoundExchange", "https://www.soundexchange.com/"),

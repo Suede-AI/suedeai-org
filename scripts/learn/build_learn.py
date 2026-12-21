@@ -269,7 +269,7 @@ def sources_block(p):
         <article class="panel">
           <span class="eyebrow">Sources</span>
           <h2 id="sources">Where do these facts come from?</h2>
-          <p>These are the primary sources for the legal and standards facts on this page, last checked on {human(CHECKED)}. This page is general information, not legal advice.</p>
+          <p>These are the main sources for the legal and standards facts on this page, last checked on {human(CHECKED)}. This page is general information, not legal advice.</p>
           <ul>{items}
           </ul>
         </article>'''
@@ -458,7 +458,7 @@ def build_hub():
       </nav>
       <span class="eyebrow">Suede Learn</span>
       <h1>{H.escape(HUB_H1)}</h1>
-      <p class="lede">Plain-language answers to the questions creators, publishers and their lawyers ask about owning creative work in the AI era. Each guide answers one question, cites the statute, ruling or specification it relies on, and carries the date it was last checked.</p>
+      <p class="lede">Plain-language answers to the questions creators, publishers and their lawyers ask about owning creative work in the AI era. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked.</p>
       <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="{MODIFIED}">{human(MODIFIED)}</time></p>
     </section>
     <div class="page-layout">
@@ -469,7 +469,7 @@ def build_hub():
         </ul>
         <article class="panel">
           <h2>How are these guides written?</h2>
-          <p>Every guide opens with the direct answer, then shows the working. Legal and standards claims link to the primary source: the U.S. Copyright Office, the statute or bill text, the court ruling, or the published specification. Each page lists its sources and the date they were checked, and is revised when the law or the standard changes. The guides are general information, not legal advice.</p>
+          <p>Every guide opens with the direct answer, then shows the working. Each page links the main sources it relies on, such as the U.S. Copyright Office, statute or bill text, court rulings and published specifications. Each page lists its sources and the date they were checked, and is revised when the law or the standard changes. The guides are general information, not legal advice.</p>
         </article>
         <article class="panel">
           <h2>Where do the guides fit in Suede’s ownership system?</h2>
@@ -490,13 +490,13 @@ def build_hub():
 
 
 def llms_blocks():
-    lines = ["## Learn", "", f"- [Suede Learn]({HUB_URL}) — sourced reference guides to ownership, provenance, licensing and royalties, each with primary sources and a last-checked date"]
+    lines = ["## Learn", "", f"- [Suede Learn]({HUB_URL}) — sourced reference guides to ownership, provenance, licensing and royalties, each with sources and a last-checked date"]
     for s in ORDER:
         p = BYSLUG[s]
         lines.append(f"- [{short(p)}]({SITE}/learn/{s}/) — {p['llms']}")
     lines.append(f"- [Glossary]({SITE}/learn/glossary/) — {GLOSSARY_META['llms']}")
     full = ["## Learn", "", f"SUEDE LEARN ({HUB_URL})",
-            "Sourced reference guides to ownership, provenance, licensing and royalties. Each guide answers one question, links the statute, ruling or specification it relies on, and carries the date it was last checked (" + human(CHECKED) + "). The guides are general information, not legal advice.", ""]
+            "Sourced reference guides to ownership, provenance, licensing and royalties. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked (" + human(CHECKED) + "). The guides are general information, not legal advice.", ""]
     for s in ORDER:
         p = BYSLUG[s]
         full += [f"{short(p).upper()} ({SITE}/learn/{s}/)", p["llms_full"], ""]

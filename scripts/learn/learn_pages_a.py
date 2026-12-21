@@ -90,7 +90,7 @@ PAGES_A = [
           <h2>How do other jurisdictions treat AI-generated work?</h2>
           <p>The answer changes by country, which matters if you publish or license internationally.</p>
           <ul>
-            <li><strong>United Kingdom.</strong> Section 9(3) of the Copyright, Designs and Patents Act 1988 gives copyright in a “computer-generated” literary, dramatic, musical or artistic work to “the person by whom the arrangements necessary for the creation of the work are undertaken,” and section 12(7) sets the term at 50 years from the end of the year the work was made. The UK government’s copyright and AI consultation, opened in December 2024, asked whether to keep that provision.</li>
+            <li><strong>United Kingdom.</strong> Section 9(3) of the Copyright, Designs and Patents Act 1988 gives copyright in a “computer-generated” literary, dramatic, musical or artistic work to “the person by whom the arrangements necessary for the creation of the work are undertaken,” and section 12(7) sets the term at 50 years from the end of the year the work was made. The UK government’s copyright and AI consultation, opened in December 2024, asked whether to keep that provision. In its report of March 18, 2026, the government proposed removing that protection while keeping protection for AI-assisted works; the law has not yet changed.</li>
             <li><strong>European Union.</strong> EU law protects a work that is the “author’s own intellectual creation,” the standard the Court of Justice set in <em>Infopaq</em> (C-5/08). That standard looks for free and creative choices made by a person.</li>
           </ul>
         </article>
@@ -120,6 +120,7 @@ PAGES_A = [
             ("U.S. Copyright Office Review Board, decision on Théâtre D’opéra Spatial (September 5, 2023)", "https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf"),
             ("Congressional Research Service, Generative Artificial Intelligence and Copyright Law (LSB10922)", "https://www.congress.gov/crs-product/LSB10922"),
             ("UK Copyright, Designs and Patents Act 1988, section 9", "https://www.legislation.gov.uk/ukpga/1988/48/section/9"),
+            ("UK government, Report on Copyright and Artificial Intelligence (March 18, 2026)", "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence"),
             ("Court of Justice of the EU, Infopaq International A/S v Danske Dagblades Forening (C-5/08)", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62008CJ0005"),
         ],
         "related": ["copyright-registration-vs-proof-of-creation", "how-to-document-your-creative-process", "ai-training-data-licensing"],
@@ -148,7 +149,7 @@ PAGES_A = [
           <h2>What does copyright registration give you that nothing else does?</h2>
           <p>Registration is a claim examined and recorded by the U.S. Copyright Office. It is optional for ownership, since protection starts at fixation, and it carries four legal effects that no private record can supply.</p>
           <ul>
-            <li><strong>Access to federal court.</strong> Under 17 U.S.C. § 411(a), no civil infringement action over a United States work can be filed until the copyright has been registered or the Office has refused registration. In <em>Fourth Estate Public Benefit Corp. v. Wall-Street.com</em> (2019), the Supreme Court held that this means the Office has acted on the application; filing the application is not enough.</li>
+            <li><strong>Access to federal court.</strong> Under 17 U.S.C. § 411(a), no civil infringement action over a United States work can be filed until the copyright has been preregistered or registered, or the Office has refused registration. In <em>Fourth Estate Public Benefit Corp. v. Wall-Street.com</em> (2019), the Supreme Court held that this means the Office has acted on the application; filing the application is not enough.</li>
             <li><strong>Statutory damages and attorney’s fees.</strong> Section 412 makes these available only when the work was registered before the infringement began, or within three months after first publication. Statutory damages under § 504(c) run from $750 to $30,000 per work, and up to $150,000 per work for willful infringement, with no need to show your actual loss.</li>
             <li><strong>A legal presumption.</strong> Under § 410(c), a certificate from a registration made before or within five years after first publication is prima facie evidence that the copyright is valid and that the facts on the certificate are true. The other side then carries the burden of rebutting it.</li>
             <li><strong>A public record.</strong> The claim, the claimant and the date appear in the Office’s searchable catalog, which licensees and counsel consult.</li>
@@ -207,7 +208,8 @@ PAGES_A = [
                 <tr><th scope="row">Standard Application, electronic</th><td>$65</td><td>$85</td></tr>
                 <tr><th scope="row">Paper application</th><td>$125</td><td>$185</td></tr>
                 <tr><th scope="row">Group of unpublished works</th><td>$85</td><td>$130</td></tr>
-                <tr><th scope="row">Group of works published on the same album of music</th><td>$65</td><td>$85</td></tr>
+                <tr><th scope="row">Group of musical works published on the same album</th><td>$65</td><td>$85</td></tr>
+                <tr><th scope="row">Group of sound recordings (with artwork and liner notes) on the same album</th><td>$65</td><td>$130</td></tr>
               </tbody>
             </table>
           </div>
@@ -490,7 +492,7 @@ PAGES_A = [
           <p>No law names C2PA as the required method. Two laws that began applying in August 2026 require the kind of marking it provides:</p>
           <ul>
             <li><strong>EU AI Act, Article 50(2).</strong> Providers of AI systems that generate synthetic audio, image, video or text must ensure the outputs are “marked in a machine-readable format and detectable as artificially generated or manipulated.” The transparency duties in Article 50 apply from August 2, 2026, and generative systems already on the market before that date had until December 2, 2026 to meet the marking duty.</li>
-            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026, it requires covered generative AI providers to include a latent disclosure in AI-generated image, video and audio content and to offer a free detection tool.</li>
+            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026, it requires covered generative AI providers to include a latent disclosure in AI-generated image, video and audio content and to offer a free disclosure verification tool.</li>
           </ul>
           <p>Signed metadata and watermarks are the usual ways providers meet those duties, which is one reason the two are increasingly shipped together.</p>
         </article>
@@ -521,6 +523,7 @@ PAGES_A = [
             ("Regulation (EU) 2024/1689 (AI Act), Article 50", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
             ("Regulation (EU) 2026/1744 (transitional period for the Article 50(2) marking duty)", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"),
             ("California Business and Professions Code § 22757 et seq. (California AI Transparency Act, SB 942)", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942"),
+            ("Morrison Foerster, California revamps AI transparency requirements (SB 1000, October 2026)", "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements"),
             ("Content Authenticity Initiative, Verify tool", "https://contentcredentials.org/verify"),
             ("Content Authenticity Initiative, open-source C2PA SDK (c2pa-rs)", "https://github.com/contentauth/c2pa-rs"),
         ],
@@ -607,7 +610,7 @@ PAGES_A = [
           <h2>What do the laws require?</h2>
           <ul>
             <li><strong>EU AI Act, Article 50(2).</strong> From August 2, 2026, providers of AI systems that generate synthetic audio, image, video or text must ensure outputs are “marked in a machine-readable format and detectable as artificially generated or manipulated,” using solutions that are effective, interoperable, robust and reliable as far as technically feasible. Recital 133 lists watermarks, metadata identifications, cryptographic methods, logging methods and fingerprints as techniques that can be used. Generative systems already on the market before August 2, 2026 had until December 2, 2026 to comply.</li>
-            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026, it requires covered providers to embed a latent disclosure in AI-generated image, video and audio content, to offer users the option of a visible disclosure, and to provide a free AI detection tool.</li>
+            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026 and amended on September 30, 2026 by SB 1000, it requires covered providers to embed a latent disclosure in AI-generated image, video and audio content and to make a free disclosure verification tool available. SB 1000 removed the earlier requirement to offer a visible disclosure.</li>
           </ul>
           <p>Both laws describe outcomes and leave the choice of technique to the provider.</p>
         </article>
@@ -638,6 +641,7 @@ PAGES_A = [
             ("Regulation (EU) 2024/1689 (AI Act), Article 50 and Recital 133", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
             ("Regulation (EU) 2026/1744 (transitional period for the Article 50(2) marking duty)", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"),
             ("California Business and Professions Code § 22757 et seq. (California AI Transparency Act, SB 942)", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942"),
+            ("Morrison Foerster, California revamps AI transparency requirements (SB 1000, October 2026)", "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements"),
             ("NIST, FIPS 180-4: Secure Hash Standard (SHA-256)", "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"),
         ],
         "related": ["c2pa-content-credentials", "how-to-document-your-creative-process", "machine-readable-licensing-for-ai"],
