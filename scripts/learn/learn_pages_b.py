@@ -277,13 +277,13 @@ Allow: /</code></pre>
     # ------------------------------------------------------------------
     {
         "slug": "ai-voice-and-likeness-laws",
-        "title": "AI Voice and Likeness Laws by Jurisdiction | Suede",
+        "title": "Is AI Voice Cloning Legal? Voice and Likeness Laws | Suede",
         "description": "Which laws protect your voice and likeness from AI cloning in 2026: state digital replica statutes, the TAKE IT DOWN Act, the NO FAKES bill and the EU.",
         "keywords": "AI voice and likeness laws, digital replica laws, NO FAKES Act status, ELVIS Act, TAKE IT DOWN Act, right of publicity AI, deepfake laws by state",
         "eyebrow": "Identity",
         "crumb": "AI voice and likeness laws",
         "h1": "Which laws protect your voice and likeness from AI cloning?",
-        "lede": "As of December 21, 2026, no single U.S. federal law gives every person a right over AI copies of their voice or face. Protection comes from state right-of-publicity law, a growing set of state statutes written for digital replicas (Tennessee, California, New York and Illinois lead), the federal TAKE IT DOWN Act for intimate imagery, and consumer-protection and trademark law. The NO FAKES Act, which would create a federal digital-replica right, was approved by the Senate Judiciary Committee in June 2026 and has not been enacted. In the EU, the AI Act requires deepfakes to be disclosed.",
+        "lede": "In the United States, state law does most of the work of protecting your voice and face from AI cloning: right-of-publicity law, plus digital replica statutes led by Tennessee, California, New York and Illinois. The federal TAKE IT DOWN Act covers intimate imagery, and consumer-protection and trademark law cover deception and false endorsement. As of December 21, 2026, no single federal law gives every person a right over AI copies of themselves; the NO FAKES Act cleared the Senate Judiciary Committee in June 2026 and has not been enacted. In the EU, the AI Act requires deepfakes to be disclosed.",
         "card": "A jurisdiction-by-jurisdiction reference: the ELVIS Act, California, New York and Illinois digital replica statutes, the TAKE IT DOWN Act, where the NO FAKES Act stands, and the EU deepfake disclosure duty.",
         "llms": "U.S. state digital replica statutes (Tennessee, California, New York, Illinois), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears",
         "llms_full": "A reference to voice and likeness law as of December 21, 2026. No general federal digital-replica right exists in the United States; the NO FAKES Act of 2026 (S. 4591 / H.R. 8915) was approved by the Senate Judiciary Committee on June 18, 2026 and has not been enacted. The TAKE IT DOWN Act (Pub. L. 119-12, signed May 19, 2025) criminalizes publishing nonconsensual intimate imagery, including AI-generated forgeries, and requires covered platforms to remove it within 48 hours of a valid request, enforced by the FTC since May 19, 2026. State law covers Tennessee's ELVIS Act (effective July 1, 2024), California AB 2602 and AB 1836 (effective January 1, 2025), New York's Civil Rights Law §§ 50, 51 and 50-f and General Business Law § 396-b, and Illinois Public Act 103-0836. Also covers Article 50(4) of the EU AI Act, why copyright does not protect a voice, and what to do when a clone appears.",
@@ -490,8 +490,8 @@ Allow: /</code></pre>
           <p>The existing streams stay as they are. What AI adds is new licensed uses, such as training a music model on a catalog or generating tracks in a named artist’s style with consent, and those are paid under negotiated licenses. The settlements and licenses that Universal Music Group and Warner Music Group reached with Udio and Suno in late 2025 are the first large examples. AI royalties are not one new statutory royalty category. They are contract terms, and they depend on the same thing every royalty depends on: knowing whose work was used.</p>
           <p>That is the subject of Suede’s <a href="/royalties/">AI royalties</a> pillar, which explains what has to be true before a royalty can be automated. For the licensing side, see <a href="/learn/ai-training-data-licensing/">AI training data licensing</a>.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/royalties/">Read the AI royalties pillar</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
+            <a class="button button--secondary" href="/royalties/">Read the AI royalties pillar</a>
           </div>
         </article>""",
         "faq_title": "Music royalties: common questions",

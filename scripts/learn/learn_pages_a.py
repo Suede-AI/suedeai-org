@@ -10,7 +10,7 @@ PAGES_A = [
     # ------------------------------------------------------------------
     {
         "slug": "can-you-copyright-ai-generated-work",
-        "title": "Can You Copyright AI-Generated Work? | Suede",
+        "title": "Can You Copyright AI-Generated Work? Art & Music | Suede",
         "description": "U.S. copyright protects human authorship. See what you can register when AI is involved, what to disclose, and how the key cases were decided.",
         "keywords": "copyright AI-generated work, AI copyright registration, human authorship requirement, Thaler v. Perlmutter, Copyright Office AI guidance, AI-assisted work",
         "eyebrow": "Copyright and AI",
@@ -99,8 +99,8 @@ PAGES_A = [
           <p>Keep the human contribution identifiable. The parts you wrote, performed, drew, selected, arranged and edited are the parts you can claim, so the working files that show those decisions are worth keeping. A dated record of each milestone makes the account easier to support later. <a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a> covers what to keep and how to log AI use.</p>
           <p>A creation record sits alongside copyright rather than replacing it. Suede IP Registry records a file fingerprint, a wallet-signed creator claim, contributor metadata and a timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. For the wider argument about what copyright covers and where creators need more, read <a href="/why-copyright-fails/">why copyright alone falls short for AI-era creators</a> and <a href="/proof-of-creation/">proof of creation</a>.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/proof-of-creation/">What a creation record shows</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
+            <a class="button button--secondary" href="/proof-of-creation/">What a creation record shows</a>
           </div>
         </article>""",
         "faq_title": "AI and copyright: common questions",
@@ -127,13 +127,13 @@ PAGES_A = [
     # ------------------------------------------------------------------
     {
         "slug": "copyright-registration-vs-proof-of-creation",
-        "title": "Copyright Registration vs. a Creation Record | Suede",
+        "title": "Copyright Registration vs. Proof of Creation | Suede",
         "description": "Copyright registration unlocks U.S. lawsuits and statutory damages. A creation record is dated evidence. See what each gives you, costs and timing.",
         "keywords": "copyright registration, creation record, poor man's copyright, statutory damages, copyright registration fees, timestamp evidence, when to register a copyright",
         "eyebrow": "Copyright and AI",
         "crumb": "Copyright registration vs. proof of creation",
         "h1": "Copyright registration vs. proof of creation: what does each one give you?",
-        "lede": "Copyright exists automatically from the moment an original work is fixed. Registration with the U.S. Copyright Office is the government record of that claim, and for U.S. works it is the key to the courthouse: you must register before you can sue for infringement, and timely registration unlocks statutory damages and attorney’s fees. A proof-of-creation record is evidence, a dated and tamper-evident record that a specific file existed and who claimed it. The two do different jobs, and they work best together.",
+        "lede": "Copyright registration gives your claim legal force, and a proof-of-creation record gives you dated evidence of a specific file. Registration with the U.S. Copyright Office is required before you can sue over a U.S. work, and timely registration unlocks statutory damages and attorney’s fees. A creation record is tamper-evident evidence that a file existed and who claimed it. Copyright itself arises when an original work is fixed, so record as you create and register what you release.",
         "card": "Registration is the key to U.S. courts and statutory damages. A creation record is dated evidence of a specific file. What each gives you, what it costs through the January 2027 fee change, and how to use both.",
         "llms": "what U.S. copyright registration provides (17 U.S.C. §§ 410, 411, 412, 504), what a creation record provides, fees before and after January 5, 2027, and how to use both",
         "llms_full": "Copyright exists from fixation; U.S. registration is required before suing over a U.S. work (17 U.S.C. § 411(a); Fourth Estate v. Wall-Street.com, 2019), creates a prima facie presumption if made within five years of publication (§ 410(c)), and unlocks statutory damages of $750 to $30,000 per work, up to $150,000 for willful infringement, plus attorney's fees when made on time (§§ 412, 504(c), 505). A creation record is dated, tamper-evident evidence that a specific file existed and who claimed it. Covers the three-month window, U.S. Copyright Office fees ($45 single and $65 standard, rising to $55 and $85 on January 5, 2027 under 91 Fed. Reg. 74,110), the 'poor man's copyright' question, and a combined workflow.",
@@ -141,7 +141,7 @@ PAGES_A = [
             "You own the copyright when you fix the work. Registration is optional for ownership and required to sue over a U.S. work.",
             "Register before infringement starts, or within three months of first publication, to keep statutory damages and attorney’s fees available.",
             "A creation record is evidence of a file, a claim and a time. It carries no statutory presumption.",
-            "Electronic filing fees are $45 and $65 today and rise to $55 and $85 on January 5, 2027.",
+            "Electronic filing fees are $45 (Single) and $65 (Standard) through January 4, 2027, and $55 and $85 from January 5, 2027.",
         ],
         "body": """
         <article class="panel">
@@ -384,7 +384,7 @@ PAGES_A = [
     # ------------------------------------------------------------------
     {
         "slug": "c2pa-content-credentials",
-        "title": "C2PA Content Credentials Explained | Suede",
+        "title": "What Is C2PA? Content Credentials Explained | Suede",
         "description": "C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.",
         "keywords": "C2PA Content Credentials, what is C2PA, C2PA manifest, C2PA specification 2.5, durable Content Credentials, C2PA trust list, AI content labeling standard",
         "eyebrow": "Provenance",
@@ -499,8 +499,8 @@ PAGES_A = [
           <p>A Content Credential documents the history of a file: which device or tool produced it and what happened next. An ownership record documents a claim: who says they made the work, with whom, and when. A license documents permission. Each answers a different question, and a serious record keeps all three.</p>
           <p>Suede IP Registry covers the claim layer. It records a file fingerprint, a wallet-signed creator claim, contributor metadata and a timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. For the full picture of how provenance supports ownership, continue to <a href="/content-provenance/">content provenance</a> and <a href="/proof-of-creation/">proof of creation</a>.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/content-provenance/">Read the provenance pillar</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
+            <a class="button button--secondary" href="/content-provenance/">Read the provenance pillar</a>
           </div>
         </article>""",
         "faq_title": "C2PA and Content Credentials: common questions",
@@ -616,8 +616,8 @@ PAGES_A = [
           <p>Use each for its own job. Turn on Content Credentials where your tools support them, so the file carries its history. Record a cryptographic fingerprint of each release with a timestamp, so you can show exactly which file existed when. Register your catalog with the content-matching systems of the platforms you distribute through, so copies are recognized after re-encoding. Treat AI-detection scores as a signal to investigate, since a classifier gives a probability.</p>
           <p>None of these techniques decides ownership. They supply facts that an ownership claim rests on. Suede IP Registry records a file fingerprint, a wallet-signed creator claim, contributor metadata and a timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. <a href="/content-provenance/">Content provenance</a> explains how these facts fit together, and <a href="/proof-of-creation/">proof of creation</a> explains the claim record.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/content-provenance/">Read the provenance pillar</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
+            <a class="button button--secondary" href="/content-provenance/">Read the provenance pillar</a>
           </div>
         </article>""",
         "faq_title": "Watermarks, provenance and fingerprints: common questions",

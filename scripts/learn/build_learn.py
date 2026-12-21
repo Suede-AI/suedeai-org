@@ -30,12 +30,12 @@ CHECKED = "2026-12-21"
 OG_IMAGE = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
 OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
 AUTHOR = {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}
-PUBLISHER = {"@id": "https://suedeai.ai/#organization"}
+PUBLISHER = {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}
 HUB_URL = SITE + "/learn/"
-HUB_TITLE = "Learn: Ownership, Provenance and Licensing Guides | Suede"
-HUB_H1 = "Learn: reference guides to ownership, provenance, licensing and royalties"
+HUB_TITLE = "AI Copyright, Provenance and Licensing Guides | Suede"
+HUB_H1 = "Reference guides to ownership, provenance, licensing and royalties"
 HUB_DESC = "Sourced reference guides from Suede on copyright and AI, C2PA, watermarking, AI training licenses, voice and likeness law, and music royalties."
-HUB_KEYWORDS = "ownership guides, content provenance guides, AI copyright explainers, AI licensing reference, music royalty reference, voice and likeness law reference"
+HUB_KEYWORDS = "AI copyright, ownership guides, content provenance guides, AI copyright explainers, AI licensing reference, music royalty reference, voice and likeness law reference"
 
 PAGES = PAGES_A + PAGES_B
 BYSLUG = {p["slug"]: p for p in PAGES}
@@ -288,6 +288,16 @@ def related_block(p):
         </article>'''
 
 
+# Pages a creator acts from carry a button above the fold of the article body.
+REGISTER_PAGES = {
+    "can-you-copyright-ai-generated-work", "copyright-registration-vs-proof-of-creation",
+    "how-to-document-your-creative-process", "c2pa-content-credentials",
+    "ai-watermarking-vs-provenance", "music-royalties-explained",
+}
+REGISTER_ROW = '''
+        <div class="button-row"><a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a></div>'''
+
+
 def takeaways(p):
     li = "".join(f"<li>{t}</li>" for t in p["takeaways"])
     return f'''
@@ -325,7 +335,7 @@ def build_page(p):
     out += hero(p, short(p), minutes)
     full_body = body + faq + sources_block(p) + related_block(p)
     out += f'''    <div class="page-layout">
-      <div class="content-stack">{takeaways(p)}{toc(full_body)}{full_body}
+      <div class="content-stack">{takeaways(p)}{REGISTER_ROW if p["slug"] in REGISTER_PAGES else ""}{toc(full_body)}{full_body}
         {author_panel}
       </div>
 {sidebar(p["slug"])}

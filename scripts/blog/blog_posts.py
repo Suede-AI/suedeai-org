@@ -269,7 +269,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
         </article>
         <article class="panel">
           <h2>When to open training crawlers too</h2>
-          <p>A company that wants its name, products and facts known to models before anyone searches can leave the training crawlers open. suedeai.org does: its <a href="/robots.txt">robots.txt</a> names GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, Google-Extended, Meta-ExternalAgent and CCBot and allows them, and it publishes an {a("/blog/what-is-llms-txt/", "llms.txt", False)} and {a("/ai-instructions/", "AI instructions", False)} page. A publisher selling its archive makes the opposite call. Either way, decide token by token and write the decision down.</p>
+          <p>A company that wants its name, products and facts known to models before anyone searches can leave the training crawlers open. suedeai.org does: its <a href="/robots.txt">robots.txt</a> names GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, Google-Extended, Meta-ExternalAgent and CCBot and allows them, and it publishes an {a("/blog/what-is-llms-txt/", "llms.txt", False)} and {a("/ai-instructions/", "AI instructions", False)} page. A publisher selling its archive makes the opposite call. Either way, decide token by token and write the decision down. To state allowed uses alongside the blocks, add <a href="/learn/machine-readable-licensing-for-ai/">machine-readable licensing signals</a>.</p>
         </article>
         <article class="panel">
           <h2>Check it, then measure it</h2>
@@ -340,14 +340,14 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
         <section class="panel faq-block" aria-labelledby="faq-title">
           <h2 id="faq-title">llms.txt questions</h2>
           <h3>Is llms.txt the same as robots.txt?</h3>
-          <p>No. robots.txt tells crawlers which paths they may fetch. llms.txt is a Markdown summary of the site with links to its most useful pages.</p>
+          <p>No. robots.txt tells crawlers which paths they may fetch. llms.txt is a Markdown summary of the site with links to its most useful pages. For usage permissions, see <a href="/learn/machine-readable-licensing-for-ai/">machine-readable licensing for AI crawlers</a>.</p>
           <h3>Does Google use llms.txt for AI Overviews?</h3>
           <p>Google says new AI text files are not required to appear in AI Overviews or AI Mode. Googlebot crawling and clear, indexable pages are what count there.</p>
           <h3>How many websites have an llms.txt?</h3>
           <p>Suede’s AI Crawler Access Index found 95 llms.txt candidates among the top 1,000 domains on December 3, 2026, or 9.5 percent of the sample.</p>
         </section>""",
     "faq": [
-      ("Is llms.txt the same as robots.txt?", "No. robots.txt tells crawlers which paths they may fetch. llms.txt is a Markdown summary of the site with links to its most useful pages."),
+      ("Is llms.txt the same as robots.txt?", "No. robots.txt tells crawlers which paths they may fetch. llms.txt is a Markdown summary of the site with links to its most useful pages. For usage permissions, see machine-readable licensing for AI crawlers."),
       ("Does Google use llms.txt for AI Overviews?", "Google says new AI text files are not required to appear in AI Overviews or AI Mode. Googlebot crawling and clear, indexable pages are what count there."),
       ("How many websites have an llms.txt?", "Suede’s AI Crawler Access Index found 95 llms.txt candidates among the top 1,000 domains on December 3, 2026, or 9.5 percent of the sample."),
     ],
