@@ -500,12 +500,13 @@ def main() -> int:
         home_html = read_text(home_path)
         # The homepage leads with what Suede is and builds (owner direction
         # 2026-11-30), not the creator-rights thesis. Since 2026-12-04 the H1
-        # names what suedeai.org covers beyond suedeai.ai: agents, agentic
-        # commerce and programmable IP. GEO and AI search belong to suedeai.agency.
-        assert_contains("index.html", home_html, "AI agents, agentic commerce and programmable IP.", failures)
+        # names what suedeai.org covers beyond suedeai.ai. Since 2026-12-21 it
+        # leads with SEO and GEO (owner direction 2026-12-01: "focus on geo",
+        # "yes seo geo"), then agents and agentic commerce.
+        assert_contains("index.html", home_html, "SEO, GEO, AI agents and agentic commerce.", failures)
         # The title names what suedeai.org covers beyond suedeai.ai's "AI
         # Engineering, GEO & AI Search Visibility" (owner direction 2026-12-04).
-        assert_contains("index.html", home_html, "<title>Suede: AI Agents, Agentic Commerce &amp; Programmable IP</title>", failures)
+        assert_contains("index.html", home_html, "<title>Suede: SEO, GEO, AI Agents &amp; Agentic Commerce</title>", failures)
         # The company is "Suede" (owner direction 2026-11-21); "Suede AI" and
         # "Suede Labs" are schema alternateName aliases only.
         assert_contains("index.html", home_html, "Talk to Suede", failures)
@@ -520,9 +521,8 @@ def main() -> int:
         # Compare the confirmed business fields as schema, independently of formatting.
         company = next((node for node in json_ld_nodes(home_html)
                         if node.get("@id") == CANONICAL_ORGANIZATION_ID), {})
-        expected_address = {"@type": "PostalAddress", "streetAddress": "138 Victorian Lane",
-                            "addressLocality": "Jupiter", "addressRegion": "FL",
-                            "postalCode": "33458", "addressCountry": "US"}
+        expected_address = {"@type": "PostalAddress", "addressLocality": "Jupiter",
+                            "addressRegion": "FL", "addressCountry": "US"}
         if company.get("address") != expected_address:
             failures.append("index.html: company business address differs from the confirmed Jupiter address")
         if company.get("alternateName") != ["Suede AI", "Suede Labs AI", "Suede Labs"]:
