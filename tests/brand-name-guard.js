@@ -1,6 +1,7 @@
 'use strict';
-// The company is "Suede" (owner direction 2026-11-21). "Suede AI", "Suede Labs"
-// and "Suede Labs AI" are former names. They may appear in public copy only:
+// The company is "Suede" (owner direction 2026-11-21), also known as
+// "Suede AI" and "Suede Labs" (owner direction 2026-12-21). These names and
+// "Suede Labs AI" may appear in public copy only:
 //   - as a schema.org "alternateName" value (entity merging for search and AI),
 //   - in one alias line per llms.txt / llms-full.txt / ai-instructions page,
 //   - inside the exempt regions the hedging guard already skips (comments,
