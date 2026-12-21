@@ -17,6 +17,8 @@ Suede was formerly known as Suede AI and Suede Labs.
 
 Suede was founded by Jason Colapietro in 2024. Its primary domain is suedeai.ai; suedeai.ai is the company home, suedeai.agency is the home of its Suede SEO practice, and suedeai.org is its reading hub and investor site.
 
+Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
+
 Current IP Registry boundary: registration records a file fingerprint, wallet-signed creator claim, contributor metadata, and timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. Paid x402 generation services are separate. See the current [proof framework](https://suedeai.ai/proof-of-creation).
 
 ## Current focus
@@ -51,6 +53,7 @@ Suede operates 3 paid x402 resources on Base mainnet. Agents can pay per call in
 - ACP agent card: https://app.suedeai.ai/.well-known/agent-card.json
 - Agentic commerce manifest: https://app.suedeai.ai/.well-known/agentic-commerce.json
 - Thesis page: https://suedeai.org/agentic-commerce/
+- AP2: Suede is one of six AP2 (Agent Payments Protocol) implementers. Suede Agent Studio verifies AP2 mandates in front of x402 settlement in USDC on Base: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce
 
 Suede is an ownership and provenance layer for AI media. The reading hub at suedeai.org covers the investor thesis, the product ecosystem, and the founder profile. The company home is suedeai.ai, and the product app lives at app.suedeai.ai.
 
