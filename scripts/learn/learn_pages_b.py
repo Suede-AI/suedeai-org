@@ -41,7 +41,7 @@ PAGES_B = [
                 <tr><th scope="row"><em>Bartz v. Anthropic</em></th><td>N.D. Cal., June 23, 2025</td><td>Training on books was fair use, and so was scanning purchased print books. Keeping pirated copies in a permanent central library was not. A $1.5 billion class settlement received final approval on July 20, 2026.</td></tr>
                 <tr><th scope="row"><em>Kadrey v. Meta Platforms</em></th><td>N.D. Cal., June 25, 2025</td><td>Summary judgment for Meta on fair use against 13 authors, on the record they presented. The judge wrote that evidence of market harm from AI output could produce a different result in another case.</td></tr>
                 <tr><th scope="row"><em>In re OpenAI, Inc. Copyright Infringement Litigation</em></th><td>S.D.N.Y., MDL No. 3143</td><td>Consolidated cases brought by news publishers and authors, including The New York Times. Pending, with no fair use ruling when this page was last checked.</td></tr>
-                <tr><th scope="row">Record labels v. Suno and Udio</th><td>Filed June 2024</td><td>Universal Music Group settled with Udio in October 2025, and Warner Music Group settled with Udio and with Suno in November 2025. Each settlement came with a license for new licensed products. Universal and Sony are still litigating against Suno and filed a second suit on September 18, 2026; Sony has settled with neither company.</td></tr>
+                <tr><th scope="row">Record labels v. Suno and Udio</th><td>Filed June 2024</td><td>Universal Music Group settled with Udio in October 2025, and Warner Music Group settled with Udio and with Suno in November 2025. Each settlement came with a license for new licensed products. Universal and Sony are still litigating against Suno and filed a second suit on September 18, 2026;</td></tr>
               </tbody>
             </table>
           </div>
@@ -287,7 +287,7 @@ Allow: /</code></pre>
         "h1": "Which laws protect your voice and likeness from AI cloning?",
         "lede": "In the United States, state law does most of the work of protecting your voice and face from AI cloning: right-of-publicity law, plus digital replica statutes led by Tennessee, California, New York and Illinois. The federal TAKE IT DOWN Act covers intimate imagery, and consumer-protection and trademark law cover deception and false endorsement. As of December 21, 2026, no single federal law gives every person a right over AI copies of themselves; the NO FAKES Act cleared the Senate Judiciary Committee in June 2026 and has not been enacted. In the EU, the AI Act requires deepfakes to be disclosed.",
         "card": "A jurisdiction-by-jurisdiction reference: the ELVIS Act, California, New York and Illinois digital replica statutes, the TAKE IT DOWN Act, where the NO FAKES Act stands, and the EU deepfake disclosure duty.",
-        "llms": "U.S. state digital replica statutes (Tennessee, California, New York, Illinois), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears",
+        "llms": "U.S. state digital replica statutes (Tennessee, California, New York, Illinois, Washington), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears",
         "llms_full": "A reference to voice and likeness law as of December 21, 2026. No general federal digital-replica right exists in the United States; the NO FAKES Act of 2026 (S. 4591 / H.R. 8915) was approved by the Senate Judiciary Committee on June 18, 2026 and has not been enacted. The TAKE IT DOWN Act (Pub. L. 119-12, signed May 19, 2025) criminalizes publishing nonconsensual intimate imagery, including AI-generated forgeries, and requires covered platforms to remove it within 48 hours of a valid request, enforced by the FTC since May 19, 2026. State law covers Tennessee's ELVIS Act (effective July 1, 2024), California AB 2602 and AB 1836 (effective January 1, 2025), New York's Civil Rights Law §§ 50, 51 and 50-f and General Business Law § 396-b, Illinois Public Act 103-0836 and Washington SSB 5886 (effective June 11, 2026). Also covers Article 50(4) of the EU AI Act, why copyright does not protect a voice, and what to do when a clone appears.",
         "takeaways": [
             "There is no general federal right over digital replicas yet. The NO FAKES Act remains a bill.",
@@ -323,8 +323,8 @@ Allow: /</code></pre>
                 <tr><th scope="row">New York: Civil Rights Law §§ 50, 51 and 50-f</th><td>Bars use of a living person’s name, portrait, picture or voice for advertising or trade without written consent. Section 50-f covers digital replicas of deceased performers and was amended by a law signed December 11, 2025.</td><td>In force; 2025 amendment effective on signing</td></tr>
                 <tr><th scope="row">New York: General Business Law § 396-b</th><td>Requires a conspicuous disclosure when an advertisement uses a “synthetic performer.” Civil penalty of $1,000 for a first violation and $5,000 after that.</td><td>June 2026 (180 days after signing on December 11, 2025)</td></tr>
                 <tr><th scope="row">Illinois: Public Act 103-0836 (HB 4875)</th><td>Amends the Right of Publicity Act to cover unauthorized digital replicas of a person’s voice, image or likeness.</td><td>January 1, 2025</td></tr>
-                <tr><th scope="row">Washington: SSB 5886</th><td>Extends the state’s personality rights law to a person’s forged digital likeness.</td><td>June 11, 2026</td></tr>
                 <tr><th scope="row">Illinois: Digital Voice and Likeness Protection Act (HB 4762)</th><td>Limits contract terms that would let a digital replica replace a person’s own work, with similar safeguards to California’s.</td><td>Signed August 9, 2024</td></tr>
+                <tr><th scope="row">Washington: SSB 5886</th><td>Extends the state’s personality rights law to a person’s forged digital likeness.</td><td>June 11, 2026</td></tr>
               </tbody>
             </table>
           </div>
@@ -400,7 +400,7 @@ Allow: /</code></pre>
             ("Federal Communications Commission, declaratory ruling on AI-generated voices in robocalls (February 8, 2024)", "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal"),
             ("Regulation (EU) 2024/1689 (AI Act), Articles 50 and 99", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
             ("Midler v. Ford Motor Co., 849 F.2d 460 (9th Cir. 1988)", "https://law.justia.com/cases/federal/appellate-courts/F2/849/460/37485/"),
-            ("Midler v. Young &amp; Rubicam, 944 F.2d 909 (9th Cir. 1991), recording the 1989 jury award", "https://law.resource.org/pub/us/case/reporter/F2/944/944.F2d.909.90-55028.90-55027.html"),
+            ("Midler v. Young & Rubicam, 944 F.2d 909 (9th Cir. 1991), recording the 1989 jury award", "https://law.resource.org/pub/us/case/reporter/F2/944/944.F2d.909.90-55028.90-55027.html"),
         ],
         "related": ["ai-training-data-licensing", "ai-watermarking-vs-provenance", "can-you-copyright-ai-generated-work"],
     },
