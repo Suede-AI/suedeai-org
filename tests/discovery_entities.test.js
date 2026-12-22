@@ -135,7 +135,7 @@ test('every full company node shares one identity, logo and accurate company con
     assert.deepEqual(org, organizations[0]);
     assert.equal(org.name, 'Suede');
     assert.equal(org.disambiguatingDescription, "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.");
-    assert.ok(org.alternateName.includes('Suede Labs AI'));
+    assert.deepEqual(org.alternateName, ['Suede AI', 'Suede Labs']);
     assert.equal(org.legalName, undefined);
     assert.equal(org.logo, 'https://suedeai.ai/suede-ai-logo-transparent.png');
     assert.equal(org.address.addressLocality, 'Jupiter');
