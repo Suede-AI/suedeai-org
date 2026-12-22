@@ -223,7 +223,7 @@ Allow: /</code></pre>
             <li><strong>Pay per crawl</strong>, introduced by Cloudflare on July 1, 2025, lets a site set a price that participating AI crawlers pay per request, using 402 responses. On September 30, 2026 Cloudflare added Pay Per Use, a beta that pays publishers when AI uses their work.</li>
             <li><strong>RSL license servers</strong> issue tokens for paid licenses under the Open License Protocol.</li>
           </ul>
-          <p>Suede works on this layer. It runs paid x402 resources on Base mainnet, where agents pay per call in USDC for music, video and image generation. <a href="/agentic-commerce/">Agentic commerce</a> explains how agents discover, authorize and settle those payments.</p>
+          <p>Suede works on this layer. It runs paid x402 resources on Base mainnet, where agents pay per call in USDC for music, video and image generation. <a href="/agentic-commerce/">Agentic commerce</a> explains how agents discover, authorize and settle those payments. For the full flow, read <a href="/learn/x402-protocol/">how x402 and HTTP 402 payments work</a>, and for the alternatives, <a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols compared</a>.</p>
         </article>
         <article class="panel">
           <h2>Are these signals legally binding?</h2>

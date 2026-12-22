@@ -258,6 +258,9 @@ PAGES = {
     "learn/machine-readable-licensing-for-ai/index.html": "/learn/machine-readable-licensing-for-ai/",
     "learn/ai-voice-and-likeness-laws/index.html": "/learn/ai-voice-and-likeness-laws/",
     "learn/music-royalties-explained/index.html": "/learn/music-royalties-explained/",
+    "learn/x402-protocol/index.html": "/learn/x402-protocol/",
+    "learn/ai-agent-payment-protocols/index.html": "/learn/ai-agent-payment-protocols/",
+    "learn/prepare-store-for-ai-shopping-agents/index.html": "/learn/prepare-store-for-ai-shopping-agents/",
     "learn/glossary/index.html": "/learn/glossary/",
 }
 

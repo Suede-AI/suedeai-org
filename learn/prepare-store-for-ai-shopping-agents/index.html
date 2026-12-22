@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Get Your Store Ready for AI Shopping Agents | Suede</title>
+  <meta name="description" content="A checklist for AI shopping agents: product feeds, structured data, crawler and firewall access, checkout routes on Google, ChatGPT and Shopify, and tests.">
+  <link rel="canonical" href="https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/">
+  <meta property="og:title" content="Get Your Store Ready for AI Shopping Agents | Suede">
+  <meta property="og:description" content="A checklist for AI shopping agents: product feeds, structured data, crawler and firewall access, checkout routes on Google, ChatGPT and Shopify, and tests.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:url" content="https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:section" content="Learn">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Get Your Store Ready for AI Shopping Agents | Suede">
+  <meta name="twitter:description" content="A checklist for AI shopping agents: product feeds, structured data, crawler and firewall access, checkout routes on Google, ChatGPT and Shopify, and tests.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="AI shopping agents, agentic commerce checklist, product feed for ChatGPT, UCP checkout, AI crawler access, product structured data">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/#webpage", "name": "Get Your Store Ready for AI Shopping Agents | Suede", "url": "https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/", "description": "A checklist for AI shopping agents: product feeds, structured data, crawler and firewall access, checkout routes on Google, ChatGPT and Shopify, and tests.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://suedeai.org/learn/"}, {"@type": "ListItem", "position": 3, "name": "Store readiness for AI shopping agents", "item": "https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "How do you get a store ready for AI shopping agents?", "description": "A checklist for AI shopping agents: product feeds, structured data, crawler and firewall access, checkout routes on Google, ChatGPT and Shopify, and tests.", "mainEntityOfPage": "https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/", "url": "https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}, "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "en-US", "wordCount": 1623, "timeRequired": "PT7M", "keywords": "AI shopping agents, agentic commerce checklist, product feed for ChatGPT, UCP checkout, AI crawler access, product structured data", "citation": ["https://developers.openai.com/api/docs/bots", "https://developers.openai.com/commerce/llms-full.txt", "https://developers.openai.com/commerce/guides/submit-product-feeds", "https://developers.openai.com/commerce/specs/file-upload/products", "https://openai.com/index/introducing-chatgpt-wallet/", "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler", "https://docs.perplexity.ai/docs/resources/perplexity-crawlers", "https://developers.google.com/crawling/docs/google-extended", "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing", "https://support.google.com/merchants/answer/7052112", "https://developers.google.com/merchant/ucp/guides/overview/merchant-center", "https://developers.google.com/merchant/ucp/guides/merchant-center/overview", "https://developers.google.com/merchant/ucp/guides/overview/network-and-waf", "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/", "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts", "https://developer.paypal.com/agent-ready/overview", "https://web.dev/articles/ai-agent-site-ux", "https://developer.chrome.com/docs/ai/webmcp"], "isPartOf": {"@type": "CollectionPage", "@id": "https://suedeai.org/learn/#webpage", "name": "Suede Learn", "url": "https://suedeai.org/learn/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to implement a protocol to appear in AI shopping results?", "acceptedAnswer": {"@type": "Answer", "text": "No. Discovery draws on crawlable pages, search indexes and product feeds. A protocol or platform integration matters when you want the purchase completed directly in an assistant or through an agent’s API calls."}}, {"@type": "Question", "name": "Does blocking GPTBot remove my store from ChatGPT search?", "acceptedAnswer": {"@type": "Answer", "text": "No. OpenAI controls search with OAI-SearchBot and training with GPTBot, and the two settings are independent."}}, {"@type": "Question", "name": "Do I need an llms.txt file?", "acceptedAnswer": {"@type": "Answer", "text": "Google states that Google Search does not use llms.txt or other special AI files. Put your effort into crawlable product pages, accurate feeds and structured data first."}}, {"@type": "Question", "name": "Who is the merchant of record when an agent buys?", "acceptedAnswer": {"@type": "Answer", "text": "With UCP, the business remains the merchant of record. On other routes, check the terms of the platform and payment provider you use."}}, {"@type": "Question", "name": "Does Shopify handle this for me?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify says agentic storefronts is active by default for eligible stores. You still need complete product data, completed store policies and, for each channel, its own eligibility requirements."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "How do you get a store ready for AI shopping agents?", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "step": [{"@type": "HowToStep", "position": 1, "name": "Set crawler rules", "text": "Allow the search and user-triggered agents you want to sell through, and decide training access separately."}, {"@type": "HowToStep", "position": 2, "name": "Test the firewall", "text": "Check logs for challenged or blocked agent requests, and verify signed requests."}, {"@type": "HowToStep", "position": 3, "name": "Clean the catalog", "text": "Give every variant a stable ID, a clear title, real identifiers, and a current price and stock status."}, {"@type": "HowToStep", "position": 4, "name": "Publish policies", "text": "Put returns, shipping, privacy, terms and a support contact on crawlable pages."}, {"@type": "HowToStep", "position": 5, "name": "Add product markup", "text": "Add Product and Offer structured data and validate it."}, {"@type": "HowToStep", "position": 6, "name": "Submit feeds", "text": "Send product data to Google Merchant Center and, for US sales, to ChatGPT through Business Hub."}, {"@type": "HowToStep", "position": 7, "name": "Turn on platform channels", "text": "Review the AI channel settings in your commerce and payment platforms."}, {"@type": "HowToStep", "position": 8, "name": "Add direct checkout", "text": "Apply for or build direct checkout where your products and markets qualify."}, {"@type": "HowToStep", "position": 9, "name": "Fix the page experience", "text": "Use semantic controls, labeled fields and a stable layout."}, {"@type": "HowToStep", "position": 10, "name": "Test and watch", "text": "Ask assistants for your products, try a purchase, compare the results with your catalog and track orders by channel."}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Learn</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li aria-current="page">Store readiness for AI shopping agents</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Agentic commerce</span>
+      <h1>How do you get a store ready for AI shopping agents?</h1>
+      <p class="lede">To get a store ready for AI shopping agents, do five things. Let the right crawlers and agents reach your pages. Give them complete product data that matches everywhere it appears. Describe each product with structured data and a feed. Offer a checkout an agent can finish, either your own or a supported integration. Set your firewall and fraud rules so legitimate agent traffic gets through.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="2026-12-22">December 22, 2026</time> · 7 min read</p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <aside class="takeaways" aria-label="Key takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul><li>Search and answer crawlers are separate from training crawlers, so you can allow one and block the other.</li><li>Price and availability must match across your page, structured data, feed and checkout.</li><li>Stores on Shopify and other major platforms can have agent channels available without custom protocol work.</li><li>A blocked request at the firewall ends a sale as surely as a missing product field.</li></ul>
+        </aside>
+        <nav class="toc" aria-label="On this page">
+          <p class="toc__label">On this page</p>
+          <ol><li><a href="#how-do-ai-shopping-agents-use-your-store">How do AI shopping agents use your store?</a></li><li><a href="#which-crawlers-and-agents-should-you-allow">Which crawlers and agents should you allow?</a></li><li><a href="#what-should-your-firewall-and-fraud-tools-do">What should your firewall and fraud tools do?</a></li><li><a href="#what-product-data-do-feeds-need">What product data do feeds need?</a></li><li><a href="#which-structured-data-should-product-pages-carry">Which structured data should product pages carry?</a></li><li><a href="#how-can-an-agent-complete-checkout">How can an agent complete checkout?</a></li><li><a href="#how-do-you-make-pages-easy-for-an-agent-to-operate">How do you make pages easy for an agent to operate?</a></li><li><a href="#what-is-the-agentic-commerce-readiness-checklist">What is the agentic commerce readiness checklist?</a></li><li><a href="#faq-title">Selling to AI shopping agents: common questions</a></li><li><a href="#sources">Where do these facts come from?</a></li><li><a href="#related-guides">Related guides</a></li></ol>
+        </nav>
+        <article class="panel">
+          <h2 id="how-do-ai-shopping-agents-use-your-store">How do AI shopping agents use your store?</h2>
+          <p>They arrive in three ways, and each needs different preparation.</p>
+          <ul>
+            <li><strong>Discovery.</strong> An assistant recommends products from a search index, the public web and product feeds. OpenAI <a href="https://developers.openai.com/commerce/guides/submit-product-feeds" target="_blank" rel="noopener">says</a> ChatGPT can use product feeds and other retail and public web sources.</li>
+            <li><strong>Browsing.</strong> An agent visits your site in a browser for a customer and clicks through it. Google <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">describes</a> browser agents reading screenshots, the DOM and the accessibility tree.</li>
+            <li><strong>Protocol checkout.</strong> A platform calls your commerce APIs, or your platform’s, to build a cart and place an order.</li>
+          </ul>
+          <p><a href="https://suedeai.agency/">Suede SEO handles the discovery and page work for stores</a>: crawler access, product markup and page fixes. For checkout integrations, <a href="/contact/">talk to Suede</a>. To do it yourself, start with the <a href="#what-is-the-agentic-commerce-readiness-checklist">ten-step checklist</a>.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-crawlers-and-agents-should-you-allow">Which crawlers and agents should you allow?</h2>
+          <p>Decide search and training separately. These are the main names to check in <code>robots.txt</code> and server logs.</p>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>Crawlers, control tokens and user-triggered agents, as of December 22, 2026</caption>
+              <thead>
+                <tr><th scope="col">Name</th><th scope="col">What it is for</th><th scope="col">Effect of your robots.txt</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">OAI-SearchBot (OpenAI)</th><td data-label="What it is for">ChatGPT search</td><td data-label="Effect of your robots.txt">Blocked sites are not shown in ChatGPT search answers, though they can still appear as navigational links</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">GPTBot (OpenAI)</th><td data-label="What it is for">Content that may be used for model training</td><td data-label="Effect of your robots.txt">Set independently of OAI-SearchBot</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">ChatGPT-User (OpenAI)</th><td data-label="What it is for">Visits started by a user</td><td data-label="Effect of your robots.txt">robots.txt rules may not apply</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Claude-SearchBot and Claude-User (Anthropic)</th><td data-label="What it is for">Search quality, and fetching pages a user asks about</td><td data-label="Effect of your robots.txt">Honored; blocking them can reduce your visibility in Claude</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">ClaudeBot (Anthropic)</th><td data-label="What it is for">Model training</td><td data-label="Effect of your robots.txt">Honored</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">PerplexityBot and Perplexity-User</th><td data-label="What it is for">Perplexity search results, and visits for a user’s question</td><td data-label="Effect of your robots.txt">PerplexityBot is controlled by robots.txt; Perplexity-User generally ignores it</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Googlebot</th><td data-label="What it is for">Google Search, including its AI features</td><td data-label="Effect of your robots.txt">Honored. To appear in AI features, a page must be indexed and snippet-eligible, and the site included in Search generative AI features in Search Console</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Google-Extended</th><td data-label="What it is for">A control token for Gemini training and for grounding outside Search; it has no crawler of its own</td><td data-label="Effect of your robots.txt">Does not affect inclusion or ranking in Google Search</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Google-Agent</th><td data-label="What it is for">Agents on Google infrastructure acting on a user’s request</td><td data-label="Effect of your robots.txt">User-triggered fetchers generally ignore robots.txt</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>For the training side of this decision, see <a href="/learn/machine-readable-licensing-for-ai/">machine-readable licensing for AI</a> and <a href="/blog/should-you-block-ai-crawlers/">should you block AI crawlers?</a></p>
+        </article>
+        <article class="panel">
+          <h2 id="what-should-your-firewall-and-fraud-tools-do">What should your firewall and fraud tools do?</h2>
+          <p>A permissive robots.txt does nothing for an agent that your CDN challenges or your fraud system declines. Check three things.</p>
+          <ul>
+            <li><strong>Bot rules.</strong> Review how your CDN treats search crawlers, agents and training bots. Some services, <a href="https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/" target="_blank" rel="noopener">including Cloudflare</a>, control the three separately.</li>
+            <li><strong>Signed agents.</strong> ChatGPT’s cloud browser signs its requests. OpenAI <a href="https://developers.openai.com/commerce/llms-full.txt" target="_blank" rel="noopener">says</a> Akamai, Cloudflare, HUMAN and Vercel verify the signatures automatically; on other setups you verify them against OpenAI’s published keys.</li>
+            <li><strong>Fraud checks.</strong> OpenAI notes that risk systems tuned to detect bots can be set off by ChatGPT’s cloud browser and cause purchases to fail. It is rolling out a <code>User-Signals</code> header, sent with user consent, so ask your payment and fraud providers whether they read it.</li>
+          </ul>
+          <p>For UCP integrations, Google <a href="https://developers.google.com/merchant/ucp/guides/overview/network-and-waf" target="_blank" rel="noopener">warns</a> that it does not automatically retry a 403 or 429 on checkout or account-linking calls, so one blocked request fails the session.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-product-data-do-feeds-need">What product data do feeds need?</h2>
+          <p>A feed gives a platform your catalog as structured fields, so it does not have to guess them from page layout.</p>
+          <ul>
+            <li><strong>ChatGPT.</strong> The <a href="https://developers.openai.com/commerce/specs/file-upload/products" target="_blank" rel="noopener">product feed specification</a> requires an item ID, title, description, product URL, brand, seller name, image URL, availability, price and target countries. Standard uploads currently target the United States. You verify your business in <a href="https://chatgpt.com/business-hub/" target="_blank" rel="noopener">Business Hub</a>, then deliver full snapshots by manual upload, hosted URL or SFTP.</li>
+            <li><strong>Google.</strong> Merchant Center’s <a href="https://support.google.com/merchants/answer/7052112" target="_blank" rel="noopener">product data specification</a> covers ID, title, description, link, image, availability and price, with rules for GTIN, brand and MPN. Never invent a GTIN.</li>
+          </ul>
+          <p>Fill in what a shopper would ask about: variants such as size and color, shipping cost and time, the return window and policy, and condition. Keep price and availability identical on the page, in the feed, in structured data and at checkout.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-structured-data-should-product-pages-carry">Which structured data should product pages carry?</h2>
+          <p>Use schema.org <code>Product</code> with an <code>Offer</code> in JSON-LD. For Google’s <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">merchant listings</a>, the product needs a name, image and offer, and the offer needs a price and currency. Availability, shipping, return policy, GTIN and brand are recommended. Use <code>ProductGroup</code> for <a href="https://developers.google.com/search/docs/appearance/structured-data/product-variants" target="_blank" rel="noopener">variants</a>.</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Blue ceramic mug, 350 mL",
+  "image": "https://example.com/images/mug-blue.jpg",
+  "description": "Dishwasher-safe glazed ceramic mug with a handle.",
+  "sku": "MUG-350-BLUE",
+  "brand": { "@type": "Brand", "name": "Northline" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/products/mug-blue",
+    "price": "18.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}
+&lt;/script&gt;</code></pre>
+          <p>Google <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">states</a> that structured data is not required for its generative AI features and still helps with rich results. It also states that Google Search does not use <code>llms.txt</code> or other special AI files.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-can-an-agent-complete-checkout">How can an agent complete checkout?</h2>
+          <p>Pick the routes that match your platform and markets.</p>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>Agent checkout routes for merchants, as of December 22, 2026</caption>
+              <thead>
+                <tr><th scope="col">Route</th><th scope="col">What it takes</th><th scope="col">Limits to know</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Your existing checkout, used by a browsing agent</th><td data-label="What it takes">A checkout an agent can operate and fraud rules that admit it. ChatGPT Wallet needs no Wallet-specific integration</td><td data-label="Limits to know">ChatGPT Wallet’s rollout began November 13, 2026, in dots, for eligible US ChatGPT Pro subscribers</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Checkout on Google with UCP</th><td data-label="What it takes">Merchant Center account, return policy and support contact, the <code>native_commerce</code> eligibility attribute, a UCP profile and checkout integration, directly or through a platform</td><td data-label="Limits to know">Shopify: eligible merchants in the United States, Canada and Australia. Merchant Center integration: early access for select merchants, United States first, with Canada and Australia to follow in early 2027. Surfaces and categories vary</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Shopify agentic storefronts</th><td data-label="What it takes">Active by default for eligible stores; products must be eligible for Shopify Catalog, with terms, privacy and refund policies completed</td><td data-label="Limits to know">Each AI channel has its own requirements</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">PayPal Agent Ready</th><td data-label="What it takes">Braintree for the Agentic Commerce Protocol; Braintree or PayPal, with Google Pay, for UCP</td><td data-label="Limits to know">Confirm your market and account eligibility with PayPal</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">x402 for digital goods and APIs</th><td data-label="What it takes">Payment middleware on the paid route</td><td data-label="Limits to know">Built for per-request purchases, with no cart or shipping</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts" target="_blank" rel="noopener">Shopify’s channels</a> include ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta. Google’s <a href="https://developers.google.com/merchant/ucp/guides/overview/merchant-center" target="_blank" rel="noopener">UCP guide</a> lists categories that are not eligible for its checkout, including subscriptions, personalized goods, used and refurbished items, pre-orders and age-restricted products. Its December 2026 <a href="https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/" target="_blank" rel="noopener">announcement</a> names BigCommerce, Salesforce, Stripe and Shopify as platform routes, with PayPal and WooCommerce to follow.</p>
+          <p>For how ChatGPT shopping itself works, read <a href="/blog/chatgpt-shopping/">ChatGPT shopping: how products get recommended</a>. For what each protocol does, see <a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols compared</a>.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-do-you-make-pages-easy-for-an-agent-to-operate">How do you make pages easy for an agent to operate?</h2>
+          <p>Google’s web.dev <a href="https://web.dev/articles/ai-agent-site-ux" target="_blank" rel="noopener">guidance</a> matches good accessibility practice.</p>
+          <ul>
+            <li>Use real <code>button</code> and <code>a</code> elements for actions and links.</li>
+            <li>Connect every form field to a <code>label</code>.</li>
+            <li>Remove invisible overlays that sit on top of controls.</li>
+            <li>Keep layouts stable, so “Add to cart” stays in the same place from product to product.</li>
+          </ul>
+          <p>A newer option is <a href="https://developer.chrome.com/docs/ai/webmcp" target="_blank" rel="noopener">WebMCP</a>, a proposed web standard that lets a page expose actions as tools. Chrome offers it as an origin trial from version 149, so treat it as experimental.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-is-the-agentic-commerce-readiness-checklist">What is the agentic commerce readiness checklist?</h2>
+          <ol>
+            <li><strong>Set crawler rules.</strong> Allow the search and user-triggered agents you want to sell through, and decide training separately.</li>
+            <li><strong>Test the firewall.</strong> Check logs for challenged or blocked agent requests, and verify signed ones.</li>
+            <li><strong>Clean the catalog.</strong> Give every variant a stable ID, clear title, real identifiers, current price and stock.</li>
+            <li><strong>Publish policies.</strong> Returns, shipping, privacy, terms and a support contact, on crawlable pages.</li>
+            <li><strong>Add Product and Offer markup</strong> and validate it.</li>
+            <li><strong>Submit feeds</strong> to Merchant Center and, for US sales, to ChatGPT through Business Hub.</li>
+            <li><strong>Turn on platform channels.</strong> Review the AI channel settings in your commerce and payment platforms.</li>
+            <li><strong>Apply for or build direct checkout</strong> where your products and markets qualify.</li>
+            <li><strong>Fix the page experience.</strong> Semantic controls, labeled fields, stable layout.</li>
+            <li><strong>Test and watch.</strong> Ask assistants for your products, try a purchase, compare what they show with your catalog, and track orders by channel.</li>
+          </ol>
+          <p>Suede SEO measures the product answers your buyers see in ChatGPT, Perplexity and Google’s AI features, ships the crawler, markup and page fixes into your store, and measures again on the same questions.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="https://suedeai.agency/">Get the free assessment</a>
+            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+          </div>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">Selling to AI shopping agents: common questions</h2>
+          <h3>Do I need to implement a protocol to appear in AI shopping results?</h3>
+          <p>No. Discovery draws on crawlable pages, search indexes and product feeds. A protocol or platform integration matters when you want the purchase completed directly in an assistant or through an agent’s API calls.</p>
+          <h3>Does blocking GPTBot remove my store from ChatGPT search?</h3>
+          <p>No. OpenAI controls search with OAI-SearchBot and training with GPTBot, and the two settings are independent.</p>
+          <h3>Do I need an llms.txt file?</h3>
+          <p>Google states that Google Search does not use llms.txt or other special AI files. Put your effort into crawlable product pages, accurate feeds and structured data first.</p>
+          <h3>Who is the merchant of record when an agent buys?</h3>
+          <p>With UCP, the business remains the merchant of record. On other routes, check the terms of the platform and payment provider you use.</p>
+          <h3>Does Shopify handle this for me?</h3>
+          <p>Shopify says agentic storefronts is active by default for eligible stores. You still need complete product data, completed store policies and, for each channel, its own eligibility requirements.</p>
+        </section>
+        <article class="panel">
+          <span class="eyebrow">Sources</span>
+          <h2 id="sources">Where do these facts come from?</h2>
+          <p>These are the main sources for the protocol and platform facts on this page, last checked on December 22, 2026. Protocol versions, eligibility rules and program terms change often, so open the linked source before you build.</p>
+          <ul>
+            <li><a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI, overview of OpenAI crawlers</a></li>
+            <li><a href="https://developers.openai.com/commerce/llms-full.txt" target="_blank" rel="noopener">OpenAI, commerce documentation (agent access and payments)</a></li>
+            <li><a href="https://developers.openai.com/commerce/guides/submit-product-feeds" target="_blank" rel="noopener">OpenAI, submit product feeds</a></li>
+            <li><a href="https://developers.openai.com/commerce/specs/file-upload/products" target="_blank" rel="noopener">OpenAI, product feed specification</a></li>
+            <li><a href="https://openai.com/index/introducing-chatgpt-wallet/" target="_blank" rel="noopener">OpenAI, Introducing ChatGPT Wallet (November 13, 2026)</a></li>
+            <li><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Anthropic, how Anthropic crawls the web</a></li>
+            <li><a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers" target="_blank" rel="noopener">Perplexity, crawlers</a></li>
+            <li><a href="https://developers.google.com/crawling/docs/google-extended" target="_blank" rel="noopener">Google, common crawlers and Google-Extended</a></li>
+            <li><a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers" target="_blank" rel="noopener">Google, user-triggered fetchers</a></li>
+            <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google Search Central, guide to optimizing for generative AI features on Google Search</a></li>
+            <li><a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">Google Search Central, merchant listing structured data</a></li>
+            <li><a href="https://support.google.com/merchants/answer/7052112" target="_blank" rel="noopener">Google Merchant Center, product data specification</a></li>
+            <li><a href="https://developers.google.com/merchant/ucp/guides/overview/merchant-center" target="_blank" rel="noopener">Google, UCP integration guide: Merchant Center</a></li>
+            <li><a href="https://developers.google.com/merchant/ucp/guides/merchant-center/overview" target="_blank" rel="noopener">Google, UCP integration hub in Merchant Center</a></li>
+            <li><a href="https://developers.google.com/merchant/ucp/guides/overview/network-and-waf" target="_blank" rel="noopener">Google, UCP integration guide: network and WAF configuration</a></li>
+            <li><a href="https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/" target="_blank" rel="noopener">Google, UCP checkout expands (December 10, 2026)</a></li>
+            <li><a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts" target="_blank" rel="noopener">Shopify Help Center, agentic storefronts</a></li>
+            <li><a href="https://developer.paypal.com/agent-ready/overview" target="_blank" rel="noopener">PayPal, Agent Ready overview</a></li>
+            <li><a href="https://web.dev/articles/ai-agent-site-ux" target="_blank" rel="noopener">web.dev, building agent-friendly websites</a></li>
+            <li><a href="https://developer.chrome.com/docs/ai/webmcp" target="_blank" rel="noopener">Chrome for Developers, WebMCP</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="eyebrow">Keep reading</span>
+          <h2 id="related-guides">Related guides</h2>
+          <ul>
+            <li><a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols: how do x402, AP2, ACP and UCP differ?</a></li>
+            <li><a href="/learn/x402-protocol/">What is x402, and how do HTTP 402 payments work?</a></li>
+            <li><a href="/learn/machine-readable-licensing-for-ai/">How does machine-readable licensing for AI crawlers and agents work?</a></li>
+            <li><a href="/learn/glossary/">Glossary of ownership, provenance, licensing and royalty terms</a></li>
+            <li><a href="/learn/">All Learn guides</a></li>
+          </ul>
+        </article>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. Five USPTO provisional patent applications: 63/946,189, 63/946,192, 63/946,212, 63/946,217 and 63/947,120.</p>
+          <p><strong>Books:</strong>
+            <a href="https://www.amazon.com/dp/B0HHTMJWB4" target="_blank" rel="noopener">The Claude Code Bible</a> &middot;
+            <a href="https://www.amazon.com/dp/B0HHTF3LG1" target="_blank" rel="noopener">Codex in Production</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener">Proof as Infrastructure</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener">Stake Your Claim</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener">The Human Authenticity Layer</a> &middot;
+            <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a> (free at suedeai.ai/seo) &middot;
+            <a href="https://guitar.solutions" target="_blank" rel="noopener">The Signal Chain</a> (free at guitar.solutions)
+          </p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/learn/">All guides</a></li>
+          <li><a href="/learn/can-you-copyright-ai-generated-work/">Can you copyright AI-generated work?</a></li>
+          <li><a href="/learn/copyright-registration-vs-proof-of-creation/">Copyright registration vs. proof of creation</a></li>
+          <li><a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a></li>
+          <li><a href="/learn/c2pa-content-credentials/">C2PA Content Credentials</a></li>
+          <li><a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting</a></li>
+          <li><a href="/learn/ai-training-data-licensing/">AI training data licensing</a></li>
+          <li><a href="/learn/machine-readable-licensing-for-ai/">Machine-readable licensing for AI</a></li>
+          <li><a href="/learn/ai-voice-and-likeness-laws/">AI voice and likeness laws</a></li>
+          <li><a href="/learn/music-royalties-explained/">Music royalty types explained</a></li>
+          <li><a href="/learn/x402-protocol/">The x402 protocol</a></li>
+          <li><a href="/learn/ai-agent-payment-protocols/">Agent payment protocols compared</a></li>
+          <li><a href="/learn/prepare-store-for-ai-shopping-agents/" aria-current="page">Store readiness for AI shopping agents</a></li>
+          <li><a href="/learn/glossary/">Glossary</a></li>
+          <li><a href="/creator-ownership/">Creator ownership hub</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/learn/">Learn</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>

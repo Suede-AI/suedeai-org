@@ -61,7 +61,7 @@ P1 = {
             <li><strong>Agentic Commerce Protocol (ACP)</strong>, from OpenAI and Stripe: product feeds and checkout between ChatGPT and merchants.</li>
             <li><strong>Agent Commerce Protocol (ACP)</strong>, on Virtuals: registers hireable AI agents that other agents can find and pay. Suede’s Producer agent is registered there for music and video generation, and Suede runs paid x402 endpoints so agents can pay per call. See {a("/agentic-commerce/", "Suede’s agentic commerce page", False)}.</li>
           </ul>
-          <p>For a retailer, the practical point is the same: the systems that pick products read structured, current, machine-readable data.</p>
+          <p>For a retailer, the practical point is the same: the systems that pick products read structured, current, machine-readable data. For where each protocol stands, read {a("/learn/ai-agent-payment-protocols/", "AI agent payment protocols compared", False)}.</p>
         </article>
         <article class="panel">
           <h2>A catalog checklist for AI shopping</h2>
@@ -74,6 +74,7 @@ P1 = {
             <li><strong>Earn the reviews and roundups.</strong> AI answers lean on reviews, comparison articles and “best of” lists. See {a("/blog/digital-pr-for-geo/", "digital PR for GEO", False)}.</li>
             <li><strong>Measure with shopping questions.</strong> Run ten real product questions monthly in ChatGPT, Perplexity and AI Mode, and record which products and sellers appear.</li>
           </ol>
+          <p>For crawler names, firewall rules, feed fields and checkout routes, use the {a("/learn/prepare-store-for-ai-shopping-agents/", "store readiness checklist for AI shopping agents", False)}.</p>
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
