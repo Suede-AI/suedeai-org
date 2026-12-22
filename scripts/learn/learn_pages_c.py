@@ -371,7 +371,7 @@ app.listen(4021);</code></pre>
             <li><strong>Browsing.</strong> An agent visits your site in a browser for a customer and clicks through it. Google <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">describes</a> browser agents reading screenshots, the DOM and the accessibility tree.</li>
             <li><strong>Protocol checkout.</strong> A platform calls your commerce APIs, or your platform’s, to build a cart and place an order.</li>
           </ul>
-          <p><a href="https://suedeai.agency/">Suede SEO does this work for stores</a>. To do it yourself, start with the <a href="#what-is-the-agentic-commerce-readiness-checklist">ten-step checklist</a>.</p>
+          <p><a href="https://suedeai.agency/">Suede SEO handles the discovery and page work for stores</a>: crawler access, product markup and page fixes. For checkout integrations, <a href="/contact/">talk to Suede</a>. To do it yourself, start with the <a href="#what-is-the-agentic-commerce-readiness-checklist">ten-step checklist</a>.</p>
         </article>
         <article class="panel">
           <h2>Which crawlers and agents should you allow?</h2>
@@ -521,7 +521,7 @@ app.listen(4021);</code></pre>
             ("Perplexity, crawlers", "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"),
             ("Google, common crawlers and Google-Extended", "https://developers.google.com/crawling/docs/google-extended"),
             ("Google, user-triggered fetchers", "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers"),
-            ("Google Search Central, AI features and your website", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"),
+            ("Google Search Central, guide to optimizing for generative AI features on Google Search", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"),
             ("Google Search Central, merchant listing structured data", "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"),
             ("Google Merchant Center, product data specification", "https://support.google.com/merchants/answer/7052112"),
             ("Google, UCP integration guide: Merchant Center", "https://developers.google.com/merchant/ucp/guides/overview/merchant-center"),
