@@ -10,6 +10,11 @@ DATE = "2026-12-10"       # first published
 MODIFIED = "2026-12-11"   # visuals and depth added
 CSSV = "20261211"
 DEFAULT_OG = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
+DEFAULT_OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+# Posts edited after MODIFIED (#195 changed their links on 2026-12-13). scripts/sync-lastmod.mjs
+# owns a page's metadata dates (its last commit); this keeps a rebuild writing the dates it wrote,
+# so rebuilding leaves those pages unchanged. Bylines and cards keep MODIFIED.
+POST_MODIFIED = {"what-is-suede-seo": "2026-12-13", "generative-engine-optimization-tools": "2026-12-13"}
 from blog_posts3 import NEW_POSTS, NEW_EXTRAS, RETUNE
 for _p in POSTS:
     _r = RETUNE.get(_p["slug"])
@@ -47,6 +52,9 @@ LATEST = sorted(POSTS, key=lambda p: p.get("published", DATE), reverse=True)
 def pub(p):
     return p.get("published", DATE)
 
+def modified(p):
+    return POST_MODIFIED.get(p["slug"], MODIFIED)
+
 def human(d, short=False):
     import datetime
     dt = datetime.date.fromisoformat(d)
@@ -68,13 +76,13 @@ def cover_url(slug, ext="png", w=None):
 def cover_alt(p):
     return f"Cover image for “{p['h1']}”, a Suede blog guide"
 
-def head(title, desc, url, keywords, og_type, ld_blocks, og_image, og_alt, published=None, preload=None):
+def head(title, desc, url, keywords, og_type, ld_blocks, og_image, og_alt, published=None, preload=None, modified_on=MODIFIED):
     article_meta = ""
     if published:
         article_meta = f'''
   <meta property="article:author" content="Jason Colapietro">
   <meta property="article:published_time" content="{published}T00:00:00Z">
-  <meta property="article:modified_time" content="{MODIFIED}T00:00:00Z">
+  <meta property="article:modified_time" content="{modified_on}T00:00:00Z">
   <meta property="article:section" content="AI search">'''
     pl = f'\n  <link rel="preload" as="image" href="{preload[0]}" imagesrcset="{preload[1]}" imagesizes="{preload[2]}" fetchpriority="high">' if preload else ""
     lds = "\n".join(f'  <script type="application/ld+json">\n  {json.dumps(b, ensure_ascii=False)}\n  </script>' for b in ld_blocks)
@@ -282,7 +290,7 @@ def build_post(p):
     ]
     posting = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["h1"], "description": p["description"],
                "mainEntityOfPage": url, "url": url, "image": img, "author": AUTHOR, "publisher": PUBLISHER,
-               "datePublished": pub(p), "dateModified": MODIFIED, "inLanguage": "en-US", "wordCount": wc,
+               "datePublished": pub(p), "dateModified": modified(p), "inLanguage": "en-US", "wordCount": wc,
                "timeRequired": f"PT{minutes}M",
                "keywords": p["keywords"], "isPartOf": {"@type": "Blog", "@id": SITE + "/blog/#blog", "name": "Suede blog", "url": SITE + "/blog/"}}
     blocks = [{"@context": "https://schema.org", "@graph": graph}, posting]
@@ -295,7 +303,7 @@ def build_post(p):
     s = p["slug"]
     sizes = "(max-width: 700px) 92vw, 760px"
     preload = (f"/assets/img/blog/{s}-1200.webp", f"/assets/img/blog/{s}-600.webp 600w, /assets/img/blog/{s}-1200.webp 1200w", sizes)
-    out = head(p["title"], p["description"], url, p["keywords"], "article", blocks, cover_url(s), cover_alt(p), published=pub(p), preload=preload)
+    out = head(p["title"], p["description"], url, p["keywords"], "article", blocks, cover_url(s), cover_alt(p), published=pub(p), preload=preload, modified_on=modified(p))
     out += f'''  <main id="main-content" class="site-shell">
     <section class="page-hero">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -331,20 +339,26 @@ INDEX_DESC = "The Suede blog: guides to SEO, GEO and AEO, AI crawlers, schema, l
 
 def build_index():
     url = SITE + "/blog/"
+    # Listing items carry no dateModified: sync-lastmod stamps every "dateModified" on a page with
+    # that page's own last commit, so an item could only repeat /blog/'s date, never its post's.
+    # Each post's own page carries its date.
     graph = [
         {"@type": ["CollectionPage"], "@id": url + "#webpage", "name": INDEX_TITLE, "url": url, "description": INDEX_DESC,
          "isPartOf": {"@type": "WebSite", "name": "Suede", "url": SITE + "/"},
          "primaryImageOfPage": {"@type": "ImageObject", "url": DEFAULT_OG}},
+        # The author is defined here, nested as on each post, and every listed post names it by @id.
+        # Not a top-level node: tests/discovery_entities.test.js holds top-level founder Person nodes
+        # to the full canonical record.
         {"@type": "Blog", "@id": url + "#blog", "name": "Suede blog", "url": url, "publisher": PUBLISHER,
-         "author": {"@id": AUTHOR["@id"]},
+         "author": AUTHOR,
          "blogPost": [{"@type": "BlogPosting", "headline": p["h1"], "url": f"{SITE}/blog/{p['slug']}/", "datePublished": pub(p),
-                       "dateModified": MODIFIED, "image": cover_url(p["slug"])} for p in LATEST]},
+                       "author": {"@id": AUTHOR["@id"]}, "image": cover_url(p["slug"])} for p in LATEST]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Suede", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": url}]},
     ]
     out = head(INDEX_TITLE, INDEX_DESC, url, "Suede blog, Suede SEO, SEO, GEO, AEO, AI search, AI crawlers, llms.txt, schema markup, entity SEO",
-               "website", [{"@context": "https://schema.org", "@graph": graph}], DEFAULT_OG, "Suede")
+               "website", [{"@context": "https://schema.org", "@graph": graph}], DEFAULT_OG, DEFAULT_OG_ALT)
     cards = []
     for i, p in enumerate(LATEST):
         cards.append(f'''          <li class="post-card">

@@ -25,7 +25,7 @@ from learn_glossary import GLOSSARY, GLOSSARY_META
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://suedeai.org"
 PUBLISHED = "2026-12-21"
-MODIFIED = "2026-12-21"
+MODIFIED = "2026-12-22"
 CHECKED = "2026-12-21"
 OG_IMAGE = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
 OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
