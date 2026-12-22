@@ -39,8 +39,8 @@ OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments 
 AUTHOR = {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}
 PUBLISHER = {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}
 HUB_URL = SITE + "/learn/"
-HUB_TITLE = "AI Copyright, Licensing and Agent Commerce Guides | Suede"
-HUB_H1 = "Reference guides to ownership, licensing, royalties and agentic commerce"
+HUB_TITLE = "AI Copyright, Provenance and Agentic Commerce Guides | Suede"
+HUB_H1 = "Reference guides to ownership, provenance, royalties and agentic commerce"
 HUB_DESC = "Sourced guides from Suede on copyright and AI, C2PA, watermarking, AI training licenses, voice and likeness law, music royalties and AI agent payments."
 HUB_KEYWORDS = "AI copyright, ownership guides, content provenance guides, AI copyright explainers, AI licensing reference, music royalty reference, voice and likeness law reference, agentic commerce guides"
 

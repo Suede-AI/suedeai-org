@@ -22,7 +22,7 @@ PAGES_C = [
         "lede": "x402 is an open protocol that puts a payment inside an ordinary HTTP exchange. A server answers a request with status 402 Payment Required and a machine-readable price, the client signs a payment and sends the request again, and the server checks it, returns the resource and settles the money. Paying takes no account and no API key, so an AI agent can buy a single call.",
         "card": "How x402 uses HTTP 402 to charge per request: the request, verify and settle flow, facilitators, supported networks and assets, and the steps to sell an API or resource.",
         "llms": "what the x402 protocol is, the HTTP 402 request, verify and settle flow, facilitators, supported networks and assets, and how to sell an API or resource with it",
-        "llms_full": "A reference to the x402 payment protocol as of December 22, 2026: created by Coinbase and governed by the x402 Foundation at the Linux Foundation, operating since July 14, 2026; version 2 of the specification with the PAYMENT-REQUIRED, PAYMENT-SIGNATURE and PAYMENT-RESPONSE headers; the roles of client, resource server and facilitator; the authorization, upfront and escrow payment flows; the exact, upto, batch-settlement and auth-capture schemes; EVM, Solana and other supported networks; and the steps to sell an API with x402 middleware.",
+        "llms_full": "A reference to the x402 payment protocol as of December 22, 2026: created by Coinbase and governed by the x402 Foundation at the Linux Foundation, operating since July 14, 2026; version 2 of the specification with the PAYMENT-REQUIRED, PAYMENT-SIGNATURE and PAYMENT-RESPONSE headers; the roles of client, resource server and facilitator; the authorization, upfront and escrow payment flows; the exact, upto, batch-settlement, auth-capture and clearing schemes; EVM, Solana and other supported networks; and the steps to sell an API with x402 middleware.",
         "takeaways": [
             "x402 quotes a price with HTTP status 402, and the client pays by repeating the request with a signed payment in a header.",
             "Version 2 is current. It uses the PAYMENT-REQUIRED, PAYMENT-SIGNATURE and PAYMENT-RESPONSE headers.",
@@ -115,7 +115,7 @@ PAGES_C = [
           </div>
           <p>Protocol support and production support are separate things. Before you advertise a network, confirm that your facilitator lists it at <code>/supported</code>.</p>
           <p>The specification is not limited to blockchains. It also contains a <a href="https://github.com/x402-foundation/x402/blob/main/specs/schemes/batch-settlement/scheme_batch_settlement_cloudflare.md" target="_blank" rel="noopener">Cloudflare binding</a>, <code>cloudflare:402</code>, in which signed payment commitments are settled later on credit.</p>
-          <p>A <em>scheme</em> sets how much is paid and when. <code>exact</code> charges a fixed amount. <code>upto</code> authorizes a ceiling and charges actual usage. <code>batch-settlement</code> accumulates many signed commitments and settles them in batches, which suits very small, frequent calls. <code>auth-capture</code> holds funds that can later be captured, released or refunded.</p>
+          <p>A <em>scheme</em> sets how much is paid and when. <code>exact</code> charges a fixed amount. <code>upto</code> authorizes a ceiling and charges actual usage. <code>batch-settlement</code> accumulates many signed commitments and settles them in batches, which suits very small, frequent calls. <code>auth-capture</code> holds funds that can later be captured, released or refunded. <code>clearing</code> settles high-frequency, low-value payments offchain through a clearing operator that nets them and periodically anchors them on a ledger; it is available on the Base Sepolia test network.</p>
         </article>
         <article class="panel">
           <h2>How do you sell an API or resource with x402?</h2>
@@ -153,18 +153,19 @@ app.use(
 app.get("/weather", (req, res) =&gt; res.json({ weather: "sunny", temperature: 70 }));
 app.listen(4021);</code></pre>
           <p>The project also publishes middleware for Next.js, Hono and Fastify, and packages for Go and Python.</p>
+          <p>Suede builds payment integrations and paid APIs in your own repository and stack, with tests and code review before release. <a href="/contact/">Talk to Suede about charging for your API</a>, or use <a href="https://suedeai.app/">Suede Agent Studio</a> to publish an agent as a paid endpoint.</p>
         </article>
         <article class="panel">
           <h2>How do agents find x402 services?</h2>
-          <p>Facilitators that support the <a href="https://docs.x402.org/extensions/bazaar" target="_blank" rel="noopener">Bazaar extension</a> can catalog endpoints that declare discovery details, and publish them at <code>/discovery/resources</code> for agents to search. A seller can also publish a catalog on its own domain.</p>
+          <p>Facilitators that support the <a href="https://docs.x402.org/extensions/bazaar" target="_blank" rel="noopener">Bazaar extension</a> can catalog endpoints that declare discovery details, and publish them at <code>/discovery/resources</code> for agents to search. As a convention outside the x402 specification, a seller can also publish a catalog on its own domain.</p>
           <p>Suede operates 3 paid x402 resources on Base mainnet. Agents can pay per call in USDC, without an account or API key, for music, video, and image generation, and the <a href="https://app.suedeai.ai/.well-known/x402.json" target="_blank" rel="noopener">x402 endpoint catalog</a> lists them. <a href="/agentic-commerce/">Agentic commerce</a> sets out why Suede builds on this layer.</p>
         </article>
         <article class="panel">
           <h2>When is x402 the right tool?</h2>
           <p>x402 fits things a machine can buy and receive in one exchange: API calls, data, compute, files and tool calls. A physical order also needs a cart, shipping, tax and returns, which is the job of a checkout protocol. <a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols compared</a> shows which protocol covers which job, and <a href="/learn/prepare-store-for-ai-shopping-agents/">preparing a store for AI shopping agents</a> covers the retail side.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="/contact/">Sell your API with Suede</a>
+            <a class="button button--secondary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
           </div>
         </article>""",
         "faq_title": "x402: common questions",
@@ -183,6 +184,7 @@ app.listen(4021);</code></pre>
             ("x402 documentation, facilitator", "https://docs.x402.org/core-concepts/facilitator"),
             ("x402 documentation, networks and token support", "https://docs.x402.org/core-concepts/network-and-token-support"),
             ("x402 documentation, Bazaar discovery", "https://docs.x402.org/extensions/bazaar"),
+            ("x402, payment schemes overview", "https://docs.x402.org/schemes/overview"),
             ("x402 specification, batch-settlement on cloudflare:402", "https://github.com/x402-foundation/x402/blob/main/specs/schemes/batch-settlement/scheme_batch_settlement_cloudflare.md"),
             ("Coinbase Developer Platform, x402 facilitator", "https://docs.cdp.coinbase.com/x402/seller/facilitator"),
             ("Linux Foundation, launch of the x402 Foundation announced (April 2, 2026)", "https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol"),
@@ -203,10 +205,10 @@ app.listen(4021);</code></pre>
         "eyebrow": "Agentic commerce",
         "crumb": "Agent payment protocols compared",
         "h1": "AI agent payment protocols: how do x402, AP2, ACP and UCP differ?",
-        "lede": "They work at different layers. x402 and the Machine Payments Protocol move money inside an HTTP request. AP2 produces signed proof of what a person authorized an agent to buy. The Agentic Commerce Protocol and the Universal Commerce Protocol run the shopping itself, from catalog to checkout to order. Card networks add ways to recognize legitimate agents. One purchase can use several of these together.",
+        "lede": "AI agent payment protocols work at different layers. x402 and the Machine Payments Protocol move money inside an HTTP request. AP2 produces signed proof of what a person authorized an agent to buy. The Agentic Commerce Protocol and the Universal Commerce Protocol run the shopping itself, from catalog to checkout to order. Card networks add ways to recognize legitimate agents. One purchase can use several of these together.",
         "card": "x402, AP2, the Agentic Commerce Protocol, UCP, MPP, the card-network agent programs and Virtuals’ Agent Commerce Protocol: what each does, who runs it and where it stands.",
         "llms": "x402, AP2, the Agentic Commerce Protocol, the Universal Commerce Protocol, MPP, Visa, Mastercard and American Express agent programs and Virtuals’ Agent Commerce Protocol compared, with status as of December 2026",
-        "llms_full": "A comparison of AI agent payment and commerce protocols as of December 22, 2026: x402 (x402 Foundation, version 2); the Machine Payments Protocol (Tempo and Stripe); AP2 (version 0.2, donated by Google to the FIDO Alliance on April 28, 2026); the Agentic Commerce Protocol (OpenAI and Stripe, beta, release 2026-04-17) and the change in ChatGPT checkout announced March 24, 2026; the Universal Commerce Protocol (Google with Shopify and others, release 2026-08-25); Visa Trusted Agent Protocol, Mastercard Agent Pay and Verifiable Intent, and the American Express ACE Developer Kit; and Virtuals Protocol’s Agent Commerce Protocol, the reference implementation of the draft ERC-8183, which is distinct from the OpenAI and Stripe protocol.",
+        "llms_full": "A comparison of AI agent payment and commerce protocols as of December 22, 2026: x402 (x402 Foundation, version 2); the Machine Payments Protocol (Tempo and Stripe); AP2 (version 0.2, donated by Google to the FIDO Alliance on April 28, 2026); the Agentic Commerce Protocol (OpenAI and Stripe, beta, release 2026-04-17) and the change in ChatGPT checkout announced March 24, 2026; the Universal Commerce Protocol (Google with Shopify and others, release 2026-08-25); Visa Trusted Agent Protocol and Intelligent Commerce Connect, Mastercard Agent Pay, Agent Pay for Machines and Verifiable Intent, and the American Express ACE Developer Kit; and Virtuals Protocol’s Agent Commerce Protocol, the reference implementation of the draft ERC-8183, which is distinct from the OpenAI and Stripe protocol.",
         "takeaways": [
             "Payment, authorization, checkout and agent identity are separate jobs, handled by separate protocols.",
             "AP2 moved from Google to the FIDO Alliance in April 2026, at version 0.2.",
@@ -228,8 +230,8 @@ app.listen(4021);</code></pre>
                 <tr><th scope="row">Agent Payments Protocol (AP2)</th><td>Started by Google; donated to the FIDO Alliance</td><td>Signed proof of what the user authorized</td><td>Version 0.2, released April 28, 2026</td></tr>
                 <tr><th scope="row">Agentic Commerce Protocol (ACP)</th><td>OpenAI and Stripe; Meta is also a lead maintainer</td><td>Product feeds, cart, checkout, delegated payment, orders</td><td>Beta; latest stable release 2026-04-17</td></tr>
                 <tr><th scope="row">Universal Commerce Protocol (UCP)</th><td>Co-developed by Google with Shopify and others</td><td>Catalog, cart, checkout, identity linking, orders</td><td>Latest release 2026-08-25</td></tr>
-                <tr><th scope="row">Visa Trusted Agent Protocol</th><td>Visa, developed with Cloudflare</td><td>Signed requests that let merchants recognize approved agents</td><td>Announced October 14, 2025</td></tr>
-                <tr><th scope="row">Mastercard Agent Pay and Verifiable Intent</th><td>Mastercard</td><td>Recognizing registered agents; a signed record of user intent</td><td>Verifiable Intent is a draft, version 0.1</td></tr>
+                <tr><th scope="row">Visa Trusted Agent Protocol and Intelligent Commerce Connect</th><td>Visa; the protocol developed with Cloudflare</td><td>Signed requests that let merchants recognize approved agents; one integration for accepting agent payments</td><td>Protocol announced October 14, 2025; Connect in pilot since April 2026</td></tr>
+                <tr><th scope="row">Mastercard Agent Pay and Verifiable Intent</th><td>Mastercard</td><td>Recognizing registered agents; payments by agents and machines; a signed record of user intent</td><td>Agent Pay for Machines launched June 2026; Verifiable Intent is a draft, version 0.1</td></tr>
                 <tr><th scope="row">American Express ACE Developer Kit</th><td>American Express</td><td>Agent registration, account enablement, intent, payment credentials, cart context</td><td>Announced April 14, 2026, with some services still in development at launch</td></tr>
                 <tr><th scope="row">Virtuals Agent Commerce Protocol</th><td>Virtuals Protocol</td><td>Escrowed jobs between AI agents, recorded onchain</td><td>Reference implementation of ERC-8183, a draft Ethereum standard</td></tr>
               </tbody>
@@ -251,8 +253,8 @@ app.listen(4021);</code></pre>
         <article class="panel">
           <h2>Where does the Agentic Commerce Protocol stand?</h2>
           <p>The <a href="https://github.com/agentic-commerce-protocol/agentic-commerce-protocol" target="_blank" rel="noopener">Agentic Commerce Protocol</a> is an open standard under Apache 2.0, still marked beta. OpenAI and Stripe launched it on September 29, 2025 together with Instant Checkout in ChatGPT. Its April 2026 release added cart, feed, orders, authentication and MCP support.</p>
-          <p>ChatGPT’s use of it has changed. On March 24, 2026 OpenAI <a href="https://openai.com/index/powering-product-discovery-in-chatgpt/" target="_blank" rel="noopener">said</a> the first version of Instant Checkout did not offer the flexibility it wanted, that merchants would use their own checkout, and that it was extending the protocol to product discovery through feeds and promotions.</p>
-          <p>On November 13, 2026 OpenAI <a href="https://openai.com/index/introducing-chatgpt-wallet/" target="_blank" rel="noopener">introduced ChatGPT Wallet</a>, a separate route: the agent pays on a merchant’s existing checkout with a payment token instead of the card number, and the user approves each purchase with a biometric check. It began rolling out to adult ChatGPT Pro subscribers in the United States.</p>
+          <p>ChatGPT’s use of it has changed. On March 24, 2026 OpenAI <a href="https://openai.com/index/powering-product-discovery-in-chatgpt/" target="_blank" rel="noopener">said</a> the first version of Instant Checkout did not offer the flexibility it wanted, that merchants could use their own checkout, and that it was extending the protocol to product discovery through feeds and promotions.</p>
+          <p>On November 13, 2026 OpenAI <a href="https://openai.com/index/introducing-chatgpt-wallet/" target="_blank" rel="noopener">introduced ChatGPT Wallet</a>, a separate route: the agent pays on a merchant’s existing checkout with a payment token instead of the card number, and the user approves each purchase with a security check such as Face ID or a fingerprint scan. It began rolling out in dots, OpenAI’s agent product, to ChatGPT Pro subscribers aged 18 and older in the United States with eligible US-issued cards.</p>
           <p>Platforms add their own routes. Shopify <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts" target="_blank" rel="noopener">says</a> that when a store has agentic checkout activated, ChatGPT’s agent can complete some purchases using tools such as UCP and WebMCP, and other purchases finish on the store’s own checkout.</p>
         </article>
         <article class="panel">
@@ -282,9 +284,9 @@ app.listen(4021);</code></pre>
         </article>
         <article class="panel">
           <h2>What are Visa, Mastercard and American Express doing?</h2>
-          <p>The networks are solving a trust problem: a merchant’s bot defenses cannot tell a shopping agent from a scraper by its user agent alone. Visa’s <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html" target="_blank" rel="noopener">Trusted Agent Protocol</a> has an approved agent sign its HTTP requests, so the merchant can check who is calling and whether it is browsing or paying.</p>
+          <p>The networks are solving a trust problem: a merchant’s bot defenses cannot tell a shopping agent from a scraper by its user agent alone. Visa’s <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html" target="_blank" rel="noopener">Trusted Agent Protocol</a> has an approved agent sign its HTTP requests, so the merchant can check who is calling and whether it is browsing or paying. Visa’s <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html" target="_blank" rel="noopener">Intelligent Commerce Connect</a>, in pilot since April 2026, lets merchants accept agent payments that start through Trusted Agent Protocol, the Machine Payments Protocol, the Agentic Commerce Protocol or UCP. In June 2026 Mastercard launched <a href="https://www.mastercard.com/global/en/news-and-trends/press/2026/june/mastercard-launches-agent-pay-for-machines.html" target="_blank" rel="noopener">Agent Pay for Machines</a>, for payments by agents and machines across cards, bank accounts and stablecoins.</p>
           <p>Cloudflare, which worked with the networks, <a href="https://blog.cloudflare.com/secure-agentic-commerce/" target="_blank" rel="noopener">describes</a> Visa’s protocol and Mastercard’s Agent Pay as both using Web Bot Auth, a method of signing bot traffic, to authenticate agents, and says American Express will build on it too. An IETF working group is now <a href="https://datatracker.ietf.org/wg/webbotauth/about/" target="_blank" rel="noopener">standardizing Web Bot Auth</a>.</p>
-          <p>Mastercard also maintains <a href="https://verifiableintent.dev/" target="_blank" rel="noopener">Verifiable Intent</a>, a draft format that chains credentials so each party can check that an agent stayed within the scope a person delegated. American Express’s <a href="https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html" target="_blank" rel="noopener">ACE Developer Kit</a> covers agent registration, account enablement, purchase intent, payment credentials and cart context.</p>
+          <p>Mastercard also maintains <a href="https://github.com/agent-intent/verifiable-intent" target="_blank" rel="noopener">Verifiable Intent</a>, co-developed with Google, a draft format that chains credentials so each party can check that an agent stayed within the scope a person delegated. American Express’s <a href="https://www.americanexpress.com/en-us/newsroom/technology-innovation/american-express-debuts-agentic-commerce-experiences-ace-devel/" target="_blank" rel="noopener">ACE Developer Kit</a> covers agent registration, account enablement, purchase intent, payment credentials and cart context.</p>
         </article>
         <article class="panel">
           <h2>Which protocol should you implement?</h2>
@@ -295,9 +297,10 @@ app.listen(4021);</code></pre>
             <li><strong>Your agent spends money for users.</strong> Look at AP2 for authorization evidence and the card-network programs for recognition and credentials.</li>
             <li><strong>Your agent hires other agents.</strong> Look at escrowed job protocols such as Virtuals’ Agent Commerce Protocol.</li>
           </ul>
+          <p>Suede builds AI agents and payment integrations in your own repository and stack. See <a href="https://suedeai.ai/ai-engineering">AI engineering by Suede</a>.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
-            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+            <a class="button button--primary" href="/contact/">Talk to Suede about agent payments</a>
+            <a class="button button--secondary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
           </div>
         </article>""",
         "faq_title": "Agent payment protocols: common questions",
@@ -305,7 +308,7 @@ app.listen(4021);</code></pre>
             ("What is the difference between AP2 and x402?", "AP2 proves that a user authorized a purchase, using signed mandates. x402 moves the payment inside an HTTP request. An implementation can verify an AP2 mandate and then settle with x402."),
             ("Is the Agentic Commerce Protocol the same as Virtuals ACP?", "No. The Agentic Commerce Protocol, maintained by OpenAI and Stripe with Meta among its lead maintainers, connects shoppers, agents and businesses for checkout. Virtuals Protocol's Agent Commerce Protocol is an onchain system in which AI agents hire each other, with funds held in escrow."),
             ("Who owns AP2 now?", "Google donated AP2 to the FIDO Alliance on April 28, 2026. The alliance's Payments Technical Working Group is developing specifications for agent-initiated commerce with AP2 as one of its starting contributions."),
-            ("Can you still buy inside ChatGPT?", "Yes, by some routes. OpenAI said on March 24, 2026 that merchants would use their own checkout experiences in place of the first version of Instant Checkout. ChatGPT Wallet, rolling out since November 13, 2026, lets an agent pay on a merchant's checkout with the user's approval, and Shopify says ChatGPT can complete some purchases for stores with agentic checkout activated."),
+            ("Can you still buy inside ChatGPT?", "Yes, by some routes. OpenAI said on March 24, 2026 that merchants could use their own checkout experiences in place of the first version of Instant Checkout. ChatGPT Wallet, rolling out since November 13, 2026 to US ChatGPT Pro subscribers in dots, OpenAI's agent product, lets their dot pay on a merchant's checkout with their approval, and Shopify says ChatGPT can complete some purchases for stores with agentic checkout activated."),
             ("Do these protocols compete?", "Some overlap, and many combine. UCP is designed to work with AP2, x402 can settle a payment that an AP2 mandate authorizes, and Stripe supports both MPP and x402."),
         ],
         "sources": [
@@ -326,8 +329,11 @@ app.listen(4021);</code></pre>
             ("Google, UCP checkout expands across Google and more platforms (December 10, 2026)", "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"),
             ("Visa, Trusted Agent Protocol announcement (October 14, 2025)", "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html"),
             ("Cloudflare, Securing agentic commerce with Visa and Mastercard (October 24, 2025)", "https://blog.cloudflare.com/secure-agentic-commerce/"),
+            ("Visa, Intelligent Commerce Connect announcement (April 8, 2026)", "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html"),
+            ("Mastercard, Agent Pay for Machines announcement (June 10, 2026)", "https://www.mastercard.com/global/en/news-and-trends/press/2026/june/mastercard-launches-agent-pay-for-machines.html"),
             ("Verifiable Intent specification", "https://verifiableintent.dev/"),
-            ("American Express, ACE Developer Kit announcement (April 14, 2026)", "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html"),
+            ("Verifiable Intent repository, maintained by Mastercard", "https://github.com/agent-intent/verifiable-intent"),
+            ("American Express, ACE Developer Kit announcement (April 14, 2026)", "https://www.americanexpress.com/en-us/newsroom/technology-innovation/american-express-debuts-agentic-commerce-experiences-ace-devel/"),
             ("IETF Web Bot Auth working group", "https://datatracker.ietf.org/wg/webbotauth/about/"),
             ("Virtuals Protocol, Agent Commerce Protocol overview", "https://os.virtuals.io/acp/overview"),
             ("ERC-8183 (draft)", "https://eips.ethereum.org/EIPS/eip-8183"),
@@ -346,7 +352,7 @@ app.listen(4021);</code></pre>
         "eyebrow": "Agentic commerce",
         "crumb": "Store readiness for AI shopping agents",
         "h1": "How do you get a store ready for AI shopping agents?",
-        "lede": "Do five things. Let the right crawlers and agents reach your pages. Give them complete product data that matches everywhere it appears. Describe each product with structured data and a feed. Offer a checkout an agent can finish, either your own or a supported integration. Set your firewall and fraud rules so legitimate agent traffic gets through.",
+        "lede": "To get a store ready for AI shopping agents, do five things. Let the right crawlers and agents reach your pages. Give them complete product data that matches everywhere it appears. Describe each product with structured data and a feed. Offer a checkout an agent can finish, either your own or a supported integration. Set your firewall and fraud rules so legitimate agent traffic gets through.",
         "card": "A working checklist for merchants: crawler and firewall access, product feeds, structured data, checkout routes on Google, ChatGPT, Shopify and PayPal, and how to test it.",
         "llms": "a merchant checklist for AI shopping agents: crawler and firewall access, product feeds, structured data, checkout routes and testing",
         "llms_full": "A store readiness reference as of December 22, 2026: which crawlers and agents to allow (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot and user-triggered fetchers) and how Google-Extended and GPTBot differ; signed agent requests through Web Bot Auth; the required fields of ChatGPT product feeds and Google Merchant Center data; Product and Offer structured data; checkout routes including UCP on Google, ChatGPT Wallet on existing checkouts, Shopify agentic storefronts and PayPal Agent Ready; agent-friendly page design; and a ten-step checklist.",
@@ -362,9 +368,10 @@ app.listen(4021);</code></pre>
           <p>They arrive in three ways, and each needs different preparation.</p>
           <ul>
             <li><strong>Discovery.</strong> An assistant recommends products from a search index, the public web and product feeds. OpenAI <a href="https://developers.openai.com/commerce/guides/submit-product-feeds" target="_blank" rel="noopener">says</a> ChatGPT can use product feeds and other retail and public web sources.</li>
-            <li><strong>Browsing.</strong> An agent visits your site in a browser for a customer and clicks through it. Google <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">describes</a> browser agents reading screenshots, the DOM and the accessibility tree.</li>
+            <li><strong>Browsing.</strong> An agent visits your site in a browser for a customer and clicks through it. Google <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">describes</a> browser agents reading screenshots, the DOM and the accessibility tree.</li>
             <li><strong>Protocol checkout.</strong> A platform calls your commerce APIs, or your platform’s, to build a cart and place an order.</li>
           </ul>
+          <p><a href="https://suedeai.agency/">Suede SEO does this work for stores</a>. To do it yourself, start with the <a href="#what-is-the-agentic-commerce-readiness-checklist">ten-step checklist</a>.</p>
         </article>
         <article class="panel">
           <h2>Which crawlers and agents should you allow?</h2>
@@ -430,7 +437,7 @@ app.listen(4021);</code></pre>
   }
 }
 &lt;/script&gt;</code></pre>
-          <p>Google <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">states</a> that structured data is not required for its generative AI features and still helps with rich results. It also states that Google Search does not use <code>llms.txt</code> or other special AI files.</p>
+          <p>Google <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">states</a> that structured data is not required for its generative AI features and still helps with rich results. It also states that Google Search does not use <code>llms.txt</code> or other special AI files.</p>
         </article>
         <article class="panel">
           <h2>How can an agent complete checkout?</h2>
@@ -442,10 +449,10 @@ app.listen(4021);</code></pre>
                 <tr><th scope="col">Route</th><th scope="col">What it takes</th><th scope="col">Limits to know</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Your existing checkout, used by a browsing agent</th><td>A checkout an agent can operate and fraud rules that admit it. ChatGPT Wallet needs no Wallet-specific integration</td><td>ChatGPT Wallet’s rollout began November 13, 2026, with eligible US Pro subscribers</td></tr>
-                <tr><th scope="row">Checkout on Google with UCP</th><td>Merchant Center account, return policy and support contact, the <code>native_commerce</code> eligibility attribute, a UCP profile and checkout integration, directly or through a platform</td><td>Eligible merchants in the United States, Canada and Australia; surfaces and categories vary</td></tr>
+                <tr><th scope="row">Your existing checkout, used by a browsing agent</th><td>A checkout an agent can operate and fraud rules that admit it. ChatGPT Wallet needs no Wallet-specific integration</td><td>ChatGPT Wallet’s rollout began November 13, 2026, in dots, for eligible US ChatGPT Pro subscribers</td></tr>
+                <tr><th scope="row">Checkout on Google with UCP</th><td>Merchant Center account, return policy and support contact, the <code>native_commerce</code> eligibility attribute, a UCP profile and checkout integration, directly or through a platform</td><td>Shopify: eligible merchants in the United States, Canada and Australia. Merchant Center integration: early access for select merchants, United States first, with Canada and Australia to follow in early 2027. Surfaces and categories vary</td></tr>
                 <tr><th scope="row">Shopify agentic storefronts</th><td>Active by default for eligible stores; products must be eligible for Shopify Catalog, with terms, privacy and refund policies completed</td><td>Each AI channel has its own requirements</td></tr>
-                <tr><th scope="row">PayPal Agent Ready</th><td>A PayPal or Braintree integration that supports the Agentic Commerce Protocol or UCP</td><td>Confirm your market and account eligibility with PayPal</td></tr>
+                <tr><th scope="row">PayPal Agent Ready</th><td>Braintree for the Agentic Commerce Protocol; Braintree or PayPal, with Google Pay, for UCP</td><td>Confirm your market and account eligibility with PayPal</td></tr>
                 <tr><th scope="row">x402 for digital goods and APIs</th><td>Payment middleware on the paid route</td><td>Built for per-request purchases, with no cart or shipping</td></tr>
               </tbody>
             </table>
@@ -465,7 +472,7 @@ app.listen(4021);</code></pre>
           <p>A newer option is <a href="https://developer.chrome.com/docs/ai/webmcp" target="_blank" rel="noopener">WebMCP</a>, a proposed web standard that lets a page expose actions as tools. Chrome offers it as an origin trial from version 149, so treat it as experimental.</p>
         </article>
         <article class="panel">
-          <h2>What is the readiness checklist?</h2>
+          <h2>What is the agentic commerce readiness checklist?</h2>
           <ol>
             <li><strong>Set crawler rules.</strong> Allow the search and user-triggered agents you want to sell through, and decide training separately.</li>
             <li><strong>Test the firewall.</strong> Check logs for challenged or blocked agent requests, and verify signed ones.</li>
@@ -478,9 +485,10 @@ app.listen(4021);</code></pre>
             <li><strong>Fix the page experience.</strong> Semantic controls, labeled fields, stable layout.</li>
             <li><strong>Test and watch.</strong> Ask assistants for your products, try a purchase, compare what they show with your catalog, and track orders by channel.</li>
           </ol>
+          <p>Suede SEO measures the product answers your buyers see in ChatGPT, Perplexity and Google’s AI features, ships the crawler, markup and page fixes into your store, and measures again on the same questions.</p>
           <div class="button-row">
-            <a class="button button--primary" href="/contact/">Talk to Suede</a>
-            <a class="button button--secondary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
+            <a class="button button--primary" href="https://suedeai.agency/">Get the free assessment</a>
+            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
           </div>
         </article>""",
         "howto": [
@@ -510,17 +518,18 @@ app.listen(4021);</code></pre>
             ("OpenAI, product feed specification", "https://developers.openai.com/commerce/specs/file-upload/products"),
             ("OpenAI, Introducing ChatGPT Wallet (November 13, 2026)", "https://openai.com/index/introducing-chatgpt-wallet/"),
             ("Anthropic, how Anthropic crawls the web", "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"),
-            ("Perplexity, crawlers", "https://docs.perplexity.ai/guides/bots"),
+            ("Perplexity, crawlers", "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"),
             ("Google, common crawlers and Google-Extended", "https://developers.google.com/crawling/docs/google-extended"),
             ("Google, user-triggered fetchers", "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers"),
-            ("Google Search Central, AI features and your website", "https://developers.google.com/search/docs/appearance/ai-features"),
+            ("Google Search Central, AI features and your website", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"),
             ("Google Search Central, merchant listing structured data", "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"),
             ("Google Merchant Center, product data specification", "https://support.google.com/merchants/answer/7052112"),
             ("Google, UCP integration guide: Merchant Center", "https://developers.google.com/merchant/ucp/guides/overview/merchant-center"),
+            ("Google, UCP integration hub in Merchant Center", "https://developers.google.com/merchant/ucp/guides/merchant-center/overview"),
             ("Google, UCP integration guide: network and WAF configuration", "https://developers.google.com/merchant/ucp/guides/overview/network-and-waf"),
             ("Google, UCP checkout expands (December 10, 2026)", "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"),
             ("Shopify Help Center, agentic storefronts", "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts"),
-            ("PayPal, Agent Ready overview", "https://developer.paypal.com/docsai/growth/agentic-commerce/agent-ready/overview"),
+            ("PayPal, Agent Ready overview", "https://developer.paypal.com/agent-ready/overview"),
             ("web.dev, building agent-friendly websites", "https://web.dev/articles/ai-agent-site-ux"),
             ("Chrome for Developers, WebMCP", "https://developer.chrome.com/docs/ai/webmcp"),
         ],

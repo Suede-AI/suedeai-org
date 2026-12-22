@@ -74,6 +74,7 @@ P1 = {
             <li><strong>Earn the reviews and roundups.</strong> AI answers lean on reviews, comparison articles and “best of” lists. See {a("/blog/digital-pr-for-geo/", "digital PR for GEO", False)}.</li>
             <li><strong>Measure with shopping questions.</strong> Run ten real product questions monthly in ChatGPT, Perplexity and AI Mode, and record which products and sellers appear.</li>
           </ol>
+          <p>For crawler names, firewall rules, feed fields and checkout routes, use the {a("/learn/prepare-store-for-ai-shopping-agents/", "store readiness checklist for AI shopping agents", False)}.</p>
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
