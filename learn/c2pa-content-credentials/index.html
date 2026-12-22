@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>What Is C2PA? Content Credentials Explained | Suede</title>
+  <meta name="description" content="C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.">
+  <link rel="canonical" href="https://suedeai.org/learn/c2pa-content-credentials/">
+  <meta property="og:title" content="What Is C2PA? Content Credentials Explained | Suede">
+  <meta property="og:description" content="C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:url" content="https://suedeai.org/learn/c2pa-content-credentials/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-21T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:section" content="Learn">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is C2PA? Content Credentials Explained | Suede">
+  <meta name="twitter:description" content="C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="C2PA Content Credentials, what is C2PA, C2PA manifest, C2PA specification 2.5, durable Content Credentials, C2PA trust list, AI content labeling standard">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/learn/c2pa-content-credentials/#webpage", "name": "What Is C2PA? Content Credentials Explained | Suede", "url": "https://suedeai.org/learn/c2pa-content-credentials/", "description": "C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://suedeai.org/learn/"}, {"@type": "ListItem", "position": 3, "name": "C2PA Content Credentials", "item": "https://suedeai.org/learn/c2pa-content-credentials/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "What are C2PA Content Credentials, and how do they work?", "description": "C2PA Content Credentials are signed, tamper-evident metadata showing where media came from and how it was edited. How they work, as of December 2026.", "mainEntityOfPage": "https://suedeai.org/learn/c2pa-content-credentials/", "url": "https://suedeai.org/learn/c2pa-content-credentials/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}, "datePublished": "2026-12-21", "dateModified": "2026-12-22", "inLanguage": "en-US", "wordCount": 1646, "timeRequired": "PT7M", "keywords": "C2PA Content Credentials, what is C2PA, C2PA manifest, C2PA specification 2.5, durable Content Credentials, C2PA trust list, AI content labeling standard", "citation": ["https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html", "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html", "https://c2pa.org/", "https://contentauthenticity.org/blog/the-state-of-content-authenticity-in-2026", "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942", "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements", "https://contentcredentials.org/verify", "https://github.com/contentauth/c2pa-rs"], "isPartOf": {"@type": "CollectionPage", "@id": "https://suedeai.org/learn/#webpage", "name": "Suede Learn", "url": "https://suedeai.org/learn/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is C2PA the same thing as Content Credentials?", "acceptedAnswer": {"@type": "Answer", "text": "C2PA is the coalition and the technical specification. Content Credentials is the public-facing name for what the specification produces: the C2PA explainer describes a Content Credential as the preferred non-technical term for a C2PA manifest."}}, {"@type": "Question", "name": "Are Content Credentials a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "No. A Content Credential is signed metadata attached to a file or stored in a repository. A watermark is a signal hidden inside the content itself. The C2PA specification lets the two work together: a watermark can act as a soft binding that helps recover the credential when the metadata has been removed."}}, {"@type": "Question", "name": "Can Content Credentials be removed or faked?", "acceptedAnswer": {"@type": "Answer", "text": "They can be removed, because embedded metadata is lost in screenshots and many uploads. Altering a signed credential is detectable: any change to the content or the manifest breaks the signature check. A validator also shows who signed, so a credential from an unknown signer can be told apart from one on a recognized trust list."}}, {"@type": "Question", "name": "Do Content Credentials show whether an image is AI-generated?", "acceptedAnswer": {"@type": "Answer", "text": "They show it when the generating tool declares it. AI services that support C2PA record a digital source type such as trainedAlgorithmicMedia in the credential. A file with no credential carries no information either way, so the absence of a credential says nothing about how the file was made."}}, {"@type": "Question", "name": "Does a Content Credential show who owns the copyright?", "acceptedAnswer": {"@type": "Answer", "text": "No. A credential records who signed statements about a file’s origin and edits. Copyright ownership is decided by copyright law, and is evidenced by registration, contracts and creation records. A creator can add an identity assertion to a credential, which is a signed statement of association with the work."}}, {"@type": "Question", "name": "Is C2PA free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The specification is published openly at spec.c2pa.org, and open-source software development kits and command-line tools are available for reading and writing manifests. Appearing on the C2PA Trust List requires going through the C2PA Conformance Program."}}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Learn</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li aria-current="page">C2PA Content Credentials</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Provenance</span>
+      <h1>What are C2PA Content Credentials, and how do they work?</h1>
+      <p class="lede">C2PA Content Credentials are tamper-evident metadata that record where a piece of media came from and what was done to it. They follow the open specification published by the Coalition for Content Provenance and Authenticity (C2PA): a digitally signed manifest, bound to the file by a cryptographic hash, that lists statements such as the capture device, the edits made, and whether generative AI was used. A Content Credential tells you who signed those statements and whether the file has changed since. Judging the statements themselves is left to you, based on who signed them.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="2026-12-22">December 22, 2026</time> · 7 min read</p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <aside class="takeaways" aria-label="Key takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul><li>“Content Credential” is the plain-language name for a C2PA manifest: signed statements about a file, bound to it by a hash.</li><li>A credential shows who signed the statements and whether the file changed afterward. It makes no judgment about whether the statements are true.</li><li>Metadata can be stripped. Durable Content Credentials add a watermark or fingerprint so the manifest can be recovered.</li><li>The specification is at version 2.5 (October 2026). EU and California marking duties for AI output began applying in August 2026.</li></ul>
+        </aside>
+        <div class="button-row"><a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a></div>
+        <nav class="toc" aria-label="On this page">
+          <p class="toc__label">On this page</p>
+          <ol><li><a href="#what-is-a-content-credential-made-of">What is a Content Credential made of?</a></li><li><a href="#how-do-signing-and-validation-work">How do signing and validation work?</a></li><li><a href="#what-happens-when-the-metadata-is-stripped">What happens when the metadata is stripped?</a></li><li><a href="#what-does-a-content-credential-tell-you-and-what-does-it-lea">What does a Content Credential tell you, and what does it leave to other records?</a></li><li><a href="#who-supports-content-credentials-in-2026">Who supports Content Credentials in 2026?</a></li><li><a href="#how-has-the-specification-changed">How has the specification changed?</a></li><li><a href="#does-the-law-require-content-credentials">Does the law require Content Credentials?</a></li><li><a href="#where-do-content-credentials-fit-in-an-ownership-record">Where do Content Credentials fit in an ownership record?</a></li><li><a href="#faq-title">C2PA and Content Credentials: common questions</a></li><li><a href="#sources">Where do these facts come from?</a></li><li><a href="#related-guides">Related guides</a></li></ol>
+        </nav>
+        <article class="panel">
+          <h2 id="what-is-a-content-credential-made-of">What is a Content Credential made of?</h2>
+          <p>The C2PA explainer calls a Content Credential “the preferred non-technical term for a C2PA Manifest.” A manifest is a small, structured package that travels with a file, or sits in a repository the file points to. It has a fixed anatomy.</p>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>The parts of a C2PA manifest</caption>
+              <thead>
+                <tr><th scope="col">Part</th><th scope="col">What it is</th><th scope="col">Example</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Assertion</th><td data-label="What it is">A statement about the asset</td><td data-label="Example">“Captured by this camera model,” “cropped,” “created by a trained algorithmic model”</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Claim</th><td data-label="What it is">The list of assertions the signer is making, with a hash of each</td><td data-label="Example">One claim per manifest, produced by the “claim generator” software</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Claim signature</th><td data-label="What it is">A digital signature over the claim, made with the signer’s certificate</td><td data-label="Example">A camera maker, an editing application or an AI service signs</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Hard binding</th><td data-label="What it is">A cryptographic hash that ties the manifest to the exact content</td><td data-label="Example">Any change to the pixels or samples breaks the match</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Ingredient</th><td data-label="What it is">A reference to a source asset used to make this one, with its own manifest</td><td data-label="Example">The original photo inside an edited composite</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Manifest store</th><td data-label="What it is">The full chain of manifests for the asset and its ingredients</td><td data-label="Example">Capture, then edit, then export</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Because each edit adds a new manifest that references the previous one as an ingredient, the store reads as a history: what the file started as and what each tool did to it.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-do-signing-and-validation-work">How do signing and validation work?</h2>
+          <p>Signing uses the same public-key cryptography that secures websites. The software or device that creates the manifest signs the claim with a private key, and an X.509 certificate identifies the signer. A trusted timestamp can be added so the signature can still be checked after the certificate expires.</p>
+          <p>When a validator reads the file, it reports one of three states defined by the specification:</p>
+          <ul>
+            <li><strong>Well-formed.</strong> The manifest is structured correctly.</li>
+            <li><strong>Valid.</strong> The signature checks out and the content matches the hard binding, so nothing has changed since signing.</li>
+            <li><strong>Trusted.</strong> The manifest is valid and the signer’s certificate chains to an entry on a trust list the validator accepts, such as the C2PA Trust List.</li>
+          </ul>
+          <p>The C2PA Conformance Program, launched in 2025, certifies products that generate and validate credentials and governs which signers appear on the C2PA Trust List. The specification is deliberate about the limit of all this. In the explainer’s words, Content Credentials “do not provide value judgments about whether a given set of provenance data is ‘true’.” They establish who is vouching for it.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-happens-when-the-metadata-is-stripped">What happens when the metadata is stripped?</h2>
+          <p>A manifest embedded in a file is metadata, and metadata is removed all the time: by screenshots, by messaging apps, and by platforms that re-encode uploads. A missing credential therefore tells you nothing about a file. Plenty of authentic media has none.</p>
+          <p>The answer in the specification is the <strong>soft binding</strong>. Alongside the hash, a signer can add an invisible watermark or compute a perceptual fingerprint. If the embedded manifest is lost, the watermark or fingerprint can be used to look up a copy of the manifest in a repository. The C2PA calls the combination of hard binding, soft binding and a stored manifest “durable Content Credentials.” <a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting</a> explains why the layers are combined.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-does-a-content-credential-tell-you-and-what-does-it-lea">What does a Content Credential tell you, and what does it leave to other records?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>Reading a Content Credential</caption>
+              <thead>
+                <tr><th scope="col">Question</th><th scope="col">Answered by the credential?</th><th scope="col">Where the answer comes from</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Who signed these statements?</th><td data-label="Answered by the credential?">Yes</td><td data-label="Where the answer comes from">The signer’s certificate</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Has the file changed since signing?</th><td data-label="Answered by the credential?">Yes</td><td data-label="Where the answer comes from">The hard binding</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Which tools and edits were recorded?</th><td data-label="Answered by the credential?">Yes, as far as the tools recorded them</td><td data-label="Where the answer comes from">Action assertions and ingredients</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Was generative AI used?</th><td data-label="Answered by the credential?">Yes, when the generator declares it</td><td data-label="Where the answer comes from">The digital source type, for example “trainedAlgorithmicMedia”</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Is what the image shows true?</th><td data-label="Answered by the credential?">Left to the reader</td><td data-label="Where the answer comes from">Your judgment of the signer and the context</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Who owns the copyright?</th><td data-label="Answered by the credential?">Left to other records</td><td data-label="Where the answer comes from">Copyright law, registration, contracts</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">What may I do with this file?</th><td data-label="Answered by the credential?">Left to other records</td><td data-label="Where the answer comes from">A license from the rights holder</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Identity is handled outside the core specification. Since version 2.0, statements about the person or organization behind a work are made through the identity assertion maintained by the Creator Assertions Working Group, which a creator can sign with their own credential.</p>
+        </article>
+        <article class="panel">
+          <h2 id="who-supports-content-credentials-in-2026">Who supports Content Credentials in 2026?</h2>
+          <p>Support now runs from capture to distribution. Leica shipped the first camera with built-in Content Credentials, the M11-P, in 2023. The Content Authenticity Initiative’s January 2026 review of the field names the Google Pixel 10 phone and Sony’s PXW-Z300 camcorder among devices that sign at capture, and reports more than 6,000 members in the initiative. Generative AI services attach credentials that declare AI origin; OpenAI began adding them to DALL·E 3 images in February 2024.</p>
+          <p>Detection is converging too. On December 10, 2026, Google announced that its SynthID Detector checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks. Anyone can inspect a file with the Content Authenticity Initiative’s public Verify tool, and developers can read and write manifests with the open-source C2PA SDKs.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-has-the-specification-changed">How has the specification changed?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>C2PA technical specification releases</caption>
+              <thead>
+                <tr><th scope="col">Version</th><th scope="col">Released</th><th scope="col">Notable change</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">1.0</th><td data-label="Released">December 2021</td><td data-label="Notable change">First release of the specification</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">1.1 to 1.4</th><td data-label="Released">September 2022 to November 2023</td><td data-label="Notable change">Incremental updates</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.0</th><td data-label="Released">January 2024</td><td data-label="Notable change">Reworked trust model with trust lists; identity of people and organizations moved out of the core specification</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.1</th><td data-label="Released">September 2024</td><td data-label="Notable change">Strengthened support for durable credentials using watermarks and fingerprints</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.2</th><td data-label="Released">May 2025</td><td data-label="Notable change">Update to the 2.x line</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.3</th><td data-label="Released">December 2025</td><td data-label="Notable change">Live video, plain text and further audio and video formats</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.4</th><td data-label="Released">April 2026</td><td data-label="Notable change">Update to the 2.x line</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">2.5</th><td data-label="Released">October 2026</td><td data-label="Notable change">Current version when this page was last checked</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <h2 id="does-the-law-require-content-credentials">Does the law require Content Credentials?</h2>
+          <p>No law names C2PA as the required method. Two laws that began applying in August 2026 require the kind of marking it provides:</p>
+          <ul>
+            <li><strong>EU AI Act, Article 50(2).</strong> Providers of AI systems that generate synthetic audio, image, video or text must ensure the outputs are “marked in a machine-readable format and detectable as artificially generated or manipulated.” The transparency duties in Article 50 apply from August 2, 2026, and generative systems already on the market before that date had until December 2, 2026 to meet the marking duty.</li>
+            <li><strong>California AI Transparency Act.</strong> Operative August 2, 2026, it requires covered generative AI providers to include a latent disclosure in AI-generated image, video and audio content and to offer a free disclosure verification tool.</li>
+          </ul>
+          <p>Signed metadata and watermarks are the usual ways providers meet those duties, which is one reason the two are increasingly shipped together.</p>
+        </article>
+        <article class="panel">
+          <h2 id="where-do-content-credentials-fit-in-an-ownership-record">Where do Content Credentials fit in an ownership record?</h2>
+          <p>A Content Credential documents the history of a file: which device or tool produced it and what happened next. An ownership record documents a claim: who says they made the work, with whom, and when. A license documents permission. Each answers a different question, and a serious record keeps all three.</p>
+          <p>Suede IP Registry covers the claim layer. It records a file fingerprint, a wallet-signed creator claim, contributor metadata and a timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. For the full picture of how provenance supports ownership, continue to <a href="/content-provenance/">content provenance</a> and <a href="/proof-of-creation/">proof of creation</a>.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="https://registry.suedeai.ai/" rel="noopener">Register a work</a>
+            <a class="button button--secondary" href="/content-provenance/">Read the provenance pillar</a>
+          </div>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">C2PA and Content Credentials: common questions</h2>
+          <h3>Is C2PA the same thing as Content Credentials?</h3>
+          <p>C2PA is the coalition and the technical specification. Content Credentials is the public-facing name for what the specification produces: the C2PA explainer describes a Content Credential as the preferred non-technical term for a C2PA manifest.</p>
+          <h3>Are Content Credentials a watermark?</h3>
+          <p>No. A Content Credential is signed metadata attached to a file or stored in a repository. A watermark is a signal hidden inside the content itself. The C2PA specification lets the two work together: a watermark can act as a soft binding that helps recover the credential when the metadata has been removed.</p>
+          <h3>Can Content Credentials be removed or faked?</h3>
+          <p>They can be removed, because embedded metadata is lost in screenshots and many uploads. Altering a signed credential is detectable: any change to the content or the manifest breaks the signature check. A validator also shows who signed, so a credential from an unknown signer can be told apart from one on a recognized trust list.</p>
+          <h3>Do Content Credentials show whether an image is AI-generated?</h3>
+          <p>They show it when the generating tool declares it. AI services that support C2PA record a digital source type such as trainedAlgorithmicMedia in the credential. A file with no credential carries no information either way, so the absence of a credential says nothing about how the file was made.</p>
+          <h3>Does a Content Credential show who owns the copyright?</h3>
+          <p>No. A credential records who signed statements about a file’s origin and edits. Copyright ownership is decided by copyright law, and is evidenced by registration, contracts and creation records. A creator can add an identity assertion to a credential, which is a signed statement of association with the work.</p>
+          <h3>Is C2PA free to use?</h3>
+          <p>Yes. The specification is published openly at spec.c2pa.org, and open-source software development kits and command-line tools are available for reading and writing manifests. Appearing on the C2PA Trust List requires going through the C2PA Conformance Program.</p>
+        </section>
+        <article class="panel">
+          <span class="eyebrow">Sources</span>
+          <h2 id="sources">Where do these facts come from?</h2>
+          <p>These are the main sources for the legal and standards facts on this page, last checked on December 21, 2026. This page is general information, not legal advice.</p>
+          <ul>
+            <li><a href="https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html" target="_blank" rel="noopener">C2PA Technical Specification, version 2.5 (October 2026)</a></li>
+            <li><a href="https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html" target="_blank" rel="noopener">C2PA Explainer, version 2.4</a></li>
+            <li><a href="https://c2pa.org/" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity (C2PA)</a></li>
+            <li><a href="https://contentauthenticity.org/blog/the-state-of-content-authenticity-in-2026" target="_blank" rel="noopener">Content Authenticity Initiative, The state of content authenticity in 2026 (January 18, 2026)</a></li>
+            <li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector" target="_blank" rel="noopener">Google, New updates to SynthID Detector (December 10, 2026)</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Regulation (EU) 2024/1689 (AI Act), Article 50</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Regulation (EU) 2026/1744 (transitional period for the Article 50(2) marking duty)</a></li>
+            <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942" target="_blank" rel="noopener">California Business and Professions Code § 22757 et seq. (California AI Transparency Act, SB 942)</a></li>
+            <li><a href="https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements" target="_blank" rel="noopener">Morrison Foerster, California revamps AI transparency requirements (SB 1000, October 2026)</a></li>
+            <li><a href="https://contentcredentials.org/verify" target="_blank" rel="noopener">Content Authenticity Initiative, Verify tool</a></li>
+            <li><a href="https://github.com/contentauth/c2pa-rs" target="_blank" rel="noopener">Content Authenticity Initiative, open-source C2PA SDK (c2pa-rs)</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="eyebrow">Keep reading</span>
+          <h2 id="related-guides">Related guides</h2>
+          <ul>
+            <li><a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting: what is the difference?</a></li>
+            <li><a href="/learn/how-to-document-your-creative-process/">How do you document your creative process so you can show what you made?</a></li>
+            <li><a href="/learn/machine-readable-licensing-for-ai/">How does machine-readable licensing for AI crawlers and agents work?</a></li>
+            <li><a href="/learn/glossary/">Glossary of ownership, provenance, licensing and royalty terms</a></li>
+            <li><a href="/learn/">All Learn guides</a></li>
+          </ul>
+        </article>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. Five USPTO provisional patent applications: 63/946,189, 63/946,192, 63/946,212, 63/946,217 and 63/947,120.</p>
+          <p><strong>Books:</strong>
+            <a href="https://www.amazon.com/dp/B0HHTMJWB4" target="_blank" rel="noopener">The Claude Code Bible</a> &middot;
+            <a href="https://www.amazon.com/dp/B0HHTF3LG1" target="_blank" rel="noopener">Codex in Production</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener">Proof as Infrastructure</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener">Stake Your Claim</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener">The Human Authenticity Layer</a> &middot;
+            <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a> (free at suedeai.ai/seo) &middot;
+            <a href="https://guitar.solutions" target="_blank" rel="noopener">The Signal Chain</a> (free at guitar.solutions)
+          </p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/learn/">All guides</a></li>
+          <li><a href="/learn/can-you-copyright-ai-generated-work/">Can you copyright AI-generated work?</a></li>
+          <li><a href="/learn/copyright-registration-vs-proof-of-creation/">Copyright registration vs. proof of creation</a></li>
+          <li><a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a></li>
+          <li><a href="/learn/c2pa-content-credentials/" aria-current="page">C2PA Content Credentials</a></li>
+          <li><a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting</a></li>
+          <li><a href="/learn/ai-training-data-licensing/">AI training data licensing</a></li>
+          <li><a href="/learn/machine-readable-licensing-for-ai/">Machine-readable licensing for AI</a></li>
+          <li><a href="/learn/ai-voice-and-likeness-laws/">AI voice and likeness laws</a></li>
+          <li><a href="/learn/music-royalties-explained/">Music royalty types explained</a></li>
+          <li><a href="/learn/glossary/">Glossary</a></li>
+          <li><a href="/creator-ownership/">Creator ownership hub</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/learn/">Learn</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>

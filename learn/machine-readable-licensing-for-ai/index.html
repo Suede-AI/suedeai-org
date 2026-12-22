@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Machine-Readable Licensing for AI Crawlers | Suede</title>
+  <meta name="description" content="How to publish license terms AI crawlers and agents can read: robots.txt, Content Signals, IETF AIPREF, TDMRep, RSL 1.0 and HTTP 402 payments.">
+  <link rel="canonical" href="https://suedeai.org/learn/machine-readable-licensing-for-ai/">
+  <meta property="og:title" content="Machine-Readable Licensing for AI Crawlers | Suede">
+  <meta property="og:description" content="How to publish license terms AI crawlers and agents can read: robots.txt, Content Signals, IETF AIPREF, TDMRep, RSL 1.0 and HTTP 402 payments.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:url" content="https://suedeai.org/learn/machine-readable-licensing-for-ai/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-21T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:section" content="Learn">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Machine-Readable Licensing for AI Crawlers | Suede">
+  <meta name="twitter:description" content="How to publish license terms AI crawlers and agents can read: robots.txt, Content Signals, IETF AIPREF, TDMRep, RSL 1.0 and HTTP 402 payments.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="machine-readable licensing, AI crawlers licensing, Content Signals, RSL 1.0, TDMRep, IETF AIPREF, HTTP 402, AI usage preferences">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/learn/machine-readable-licensing-for-ai/#webpage", "name": "Machine-Readable Licensing for AI Crawlers | Suede", "url": "https://suedeai.org/learn/machine-readable-licensing-for-ai/", "description": "How to publish license terms AI crawlers and agents can read: robots.txt, Content Signals, IETF AIPREF, TDMRep, RSL 1.0 and HTTP 402 payments.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://suedeai.org/learn/"}, {"@type": "ListItem", "position": 3, "name": "Machine-readable licensing for AI", "item": "https://suedeai.org/learn/machine-readable-licensing-for-ai/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "How does machine-readable licensing for AI crawlers and agents work?", "description": "How to publish license terms AI crawlers and agents can read: robots.txt, Content Signals, IETF AIPREF, TDMRep, RSL 1.0 and HTTP 402 payments.", "mainEntityOfPage": "https://suedeai.org/learn/machine-readable-licensing-for-ai/", "url": "https://suedeai.org/learn/machine-readable-licensing-for-ai/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}, "datePublished": "2026-12-21", "dateModified": "2026-12-22", "inLanguage": "en-US", "wordCount": 1858, "timeRequired": "PT8M", "keywords": "machine-readable licensing, AI crawlers licensing, Content Signals, RSL 1.0, TDMRep, IETF AIPREF, HTTP 402, AI usage preferences", "citation": ["https://www.rfc-editor.org/rfc/rfc9309", "https://blog.cloudflare.com/content-signals-policy/", "https://contentsignals.org/", "https://datatracker.ietf.org/wg/aipref/about/", "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/", "https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/", "https://rslstandard.org/rsl", "https://www.rfc-editor.org/rfc/rfc9110#section-15.5.3", "https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications", "https://blog.cloudflare.com/introducing-pay-per-crawl/", "https://blog.cloudflare.com/pay-per-use/", "https://eur-lex.europa.eu/eli/dir/2019/790/oj", "https://llmstxt.org/"], "isPartOf": {"@type": "CollectionPage", "@id": "https://suedeai.org/learn/#webpage", "name": "Suede Learn", "url": "https://suedeai.org/learn/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is robots.txt a license?", "acceptedAnswer": {"@type": "Answer", "text": "No. robots.txt tells crawlers which paths they may fetch. It says nothing about what fetched content may be used for, and RFC 9309 states that its rules are not a form of access authorization. Usage preferences and license terms are expressed with additional signals such as Content Signals, TDMRep and RSL."}}, {"@type": "Question", "name": "What is the difference between Content Signals and RSL?", "acceptedAnswer": {"@type": "Answer", "text": "Content Signals state yes-or-no preferences for three uses, search, AI input and AI training, in a single robots.txt line. RSL is a fuller license format: an XML file that lists permitted and prohibited uses, names a payment type such as subscription, per-crawl or attribution, and points to a server where a license can be obtained."}}, {"@type": "Question", "name": "Do AI companies have to obey these signals?", "acceptedAnswer": {"@type": "Answer", "text": "In the EU, a machine-readable rights reservation takes a work out of the commercial text-and-data-mining exception, and the AI Act requires general-purpose model providers to respect it. In the United States the signals act as notice of your terms, and compliance with robots.txt is voluntary. Server-side enforcement makes any signal more effective."}}, {"@type": "Question", "name": "Does llms.txt control AI training?", "acceptedAnswer": {"@type": "Answer", "text": "No. llms.txt is a guide that points language models to a site’s most useful pages in a clean format. It grants and reserves nothing. Use Content Signals, TDMRep or RSL to state what AI systems may do with your content."}}, {"@type": "Question", "name": "What is HTTP 402 used for?", "acceptedAnswer": {"@type": "Answer", "text": "402 Payment Required is an HTTP status code reserved for payment. Protocols such as x402 and Cloudflare’s pay per crawl use it so a server can quote a price for a request and a crawler or agent can pay and retry automatically, with no account setup or negotiation."}}, {"@type": "Question", "name": "Can I use these standards if I do not run my own website?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. The signals described here are published at the site level, so they apply where you control the domain. On platforms you rely on the platform’s own AI settings. For individual files, provenance metadata and registry records can carry a rights statement with the work itself."}}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Learn</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li aria-current="page">Machine-readable licensing for AI</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Licensing and AI use</span>
+      <h1>How does machine-readable licensing for AI crawlers and agents work?</h1>
+      <p class="lede">Machine-readable licensing means publishing your usage terms in a format software can read, so an AI crawler or agent learns what it may do with your content, and on what terms, before it takes anything. In 2026 the working toolkit has five parts: robots.txt for crawl access, Content Signals and the IETF’s AI Preferences drafts for stating which AI uses you allow, TDMRep for rights reservations under EU law, RSL 1.0 for license and payment terms, and HTTP 402 payment protocols such as x402 for charging per request.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="2026-12-22">December 22, 2026</time> · 8 min read</p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <aside class="takeaways" aria-label="Key takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul><li>robots.txt controls whether a crawler may fetch. It says nothing about what the content may be used for afterward.</li><li>Content Signals and the IETF AIPREF drafts add usage preferences: search, AI input and AI training.</li><li>RSL 1.0 adds actual license terms and payment types, and TDMRep carries EU rights reservations.</li><li>HTTP 402 protocols such as x402 let a crawler or agent pay per request with no account or contract negotiation.</li></ul>
+        </aside>
+        <nav class="toc" aria-label="On this page">
+          <p class="toc__label">On this page</p>
+          <ol><li><a href="#what-problem-does-machine-readable-licensing-solve">What problem does machine-readable licensing solve?</a></li><li><a href="#which-standards-exist-in-2026">Which standards exist in 2026?</a></li><li><a href="#how-do-you-state-ai-usage-preferences-in-robots-txt">How do you state AI usage preferences in robots.txt?</a></li><li><a href="#how-does-rsl-add-license-and-payment-terms">How does RSL add license and payment terms?</a></li><li><a href="#how-does-tdmrep-reserve-rights-under-eu-law">How does TDMRep reserve rights under EU law?</a></li><li><a href="#how-does-a-crawler-or-agent-actually-pay">How does a crawler or agent actually pay?</a></li><li><a href="#are-these-signals-legally-binding">Are these signals legally binding?</a></li><li><a href="#what-should-a-creator-or-publisher-publish-first">What should a creator or publisher publish first?</a></li><li><a href="#faq-title">Machine-readable licensing: common questions</a></li><li><a href="#sources">Where do these facts come from?</a></li><li><a href="#related-guides">Related guides</a></li></ol>
+        </nav>
+        <article class="panel">
+          <h2 id="what-problem-does-machine-readable-licensing-solve">What problem does machine-readable licensing solve?</h2>
+          <p>A human licensee reads your terms page, emails you and signs an agreement. A crawler or an AI agent does none of that. It makes an HTTP request, and whatever it can parse in the response is all it knows about your terms. If your terms exist only as prose, software treats the content as having none.</p>
+          <p>Machine-readable licensing closes that gap in three steps: say who may fetch, say what uses are allowed, and say what a permitted use costs and how to pay. Different standards handle each step, and they are designed to be used together.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-standards-exist-in-2026">Which standards exist in 2026?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>Machine-readable access, usage and licensing signals, as of December 21, 2026</caption>
+              <thead>
+                <tr><th scope="col">Mechanism</th><th scope="col">What it expresses</th><th scope="col">Where it lives</th><th scope="col">Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">robots.txt (Robots Exclusion Protocol)</th><td data-label="What it expresses">Which user agents may crawl which paths</td><td data-label="Where it lives"><code>/robots.txt</code></td><td data-label="Status">IETF Proposed Standard, RFC 9309 (2022)</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Content Signals</th><td data-label="What it expresses">Whether content may be used for search, AI input and AI training</td><td data-label="Where it lives">A <code>Content-Signal</code> line in robots.txt</td><td data-label="Status">Policy published by Cloudflare on September 24, 2025, released under CC0</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">IETF AI Preferences (AIPREF)</th><td data-label="What it expresses">A shared vocabulary of AI usage preferences and a way to attach it to content</td><td data-label="Where it lives">HTTP headers and robots.txt</td><td data-label="Status">Internet-Drafts in progress; not yet RFCs</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">TDM Reservation Protocol (TDMRep)</th><td data-label="What it expresses">Whether text-and-data-mining rights are reserved, and where the policy is</td><td data-label="Where it lives"><code>/.well-known/tdmrep.json</code>, HTTP headers or HTML meta tags</td><td data-label="Status">W3C Community Group Final Report, May 10, 2024</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">RSL (Really Simple Licensing)</th><td data-label="What it expresses">License terms: permitted and prohibited uses, payment type, where to obtain a license</td><td data-label="Where it lives">An XML file referenced from robots.txt, HTTP headers, HTML or RSS</td><td data-label="Status">Version 1.0 published December 10, 2025</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">HTTP 402 and x402</th><td data-label="What it expresses">That payment is required for this request, and how to pay</td><td data-label="Where it lives">The HTTP response itself</td><td data-label="Status">402 is reserved in RFC 9110; x402 is an open protocol stewarded by the x402 Foundation</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>One more file is often mentioned alongside these. <a href="/blog/what-is-llms-txt/">llms.txt</a> is a guide that helps language models find and read your key pages. It expresses no permissions and no license.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-do-you-state-ai-usage-preferences-in-robots-txt">How do you state AI usage preferences in robots.txt?</h2>
+          <p>Classic robots.txt rules answer one question per crawler: may you fetch this path? The Content Signals Policy adds a second line that states what the fetched content may be used for. It defines three signals: <code>search</code> (building a search index and showing links and snippets), <code>ai-input</code> (feeding content into a model at answer time, as in retrieval-augmented generation) and <code>ai-train</code> (training or fine-tuning models). Each is set to <code>yes</code> or <code>no</code>, and leaving one out neither grants nor restricts permission for that use through the signal.</p>
+<pre><code>User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /</code></pre>
+          <p>This example invites search engines and answer engines and declines training. The choice is yours to make in either direction. This site, for example, publishes <code>search=yes, ai-input=yes, ai-train=yes</code>. Whether to block specific crawlers at all is a separate decision, covered in <a href="/blog/should-you-block-ai-crawlers/">should you block AI crawlers?</a></p>
+          <p>The IETF’s AI Preferences working group is standardizing the same idea. Its two working drafts define a vocabulary of usage categories and a method for attaching preferences to content through HTTP and robots.txt. Both were still Internet-Drafts when this page was last checked, with the vocabulary draft updated on December 14, 2026.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-does-rsl-add-license-and-payment-terms">How does RSL add license and payment terms?</h2>
+          <p>Usage preferences say yes or no. RSL, the Really Simple Licensing standard, says on what terms. An RSL file is XML that scopes a license to some or all of a site’s content, lists the uses it permits or prohibits, and names a payment type. The usage values in version 1.0 are <code>all</code>, <code>ai-all</code>, <code>ai-train</code>, <code>ai-input</code>, <code>ai-index</code> and <code>search</code>. The payment types are <code>purchase</code>, <code>subscription</code>, <code>training</code>, <code>crawl</code>, <code>use</code>, <code>contribution</code>, <code>attribution</code> and <code>free</code>.</p>
+<pre><code>&lt;rsl xmlns="https://rslstandard.org/rsl"&gt;
+  &lt;content url="/"&gt;
+    &lt;license&gt;
+      &lt;permits type="usage"&gt;search&lt;/permits&gt;
+      &lt;prohibits type="usage"&gt;ai-train&lt;/prohibits&gt;
+    &lt;/license&gt;
+  &lt;/content&gt;
+&lt;/rsl&gt;</code></pre>
+          <p>You point crawlers to the file with one line in robots.txt:</p>
+<pre><code>License: https://example.com/license.xml</code></pre>
+          <p>The same reference can be sent as an HTTP <code>Link</code> header with <code>rel="license"</code>, placed in a page’s HTML, or attached to items in an RSS feed. RSL 1.0 also defines the Open License Protocol, built on OAuth 2.0, through which a crawler obtains a license token from a license server, and a way to present that token when it requests content.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-does-tdmrep-reserve-rights-under-eu-law">How does TDMRep reserve rights under EU law?</h2>
+          <p>Article 4(3) of the EU’s Copyright in the Digital Single Market Directive lets rights holders take their works out of the commercial text-and-data-mining exception by reserving their rights “in an appropriate manner, such as machine-readable means.” TDMRep is a protocol built for that purpose. A site declares the reservation in a well-known file, an HTTP header or an HTML meta tag, and can link to a policy that says how to obtain a license.</p>
+<pre><code>[
+  {
+    "location": "/",
+    "tdm-reservation": 1,
+    "tdm-policy": "https://example.com/policies/tdm-policy.json"
+  }
+]</code></pre>
+          <p>The file above, served at <code>/.well-known/tdmrep.json</code>, reserves text-and-data-mining rights for the whole site. The HTTP equivalent is a <code>tdm-reservation: 1</code> response header. The Content Signals Policy takes the same legal position: it states that its restrictions are express reservations of rights under Article 4 of the directive.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-does-a-crawler-or-agent-actually-pay">How does a crawler or agent actually pay?</h2>
+          <p>HTTP has had a status code for this since the 1990s. <code>402 Payment Required</code> is reserved in the HTTP specification for future use, and several protocols now put it to work. The pattern is the same in each: the client requests a resource, the server answers 402 with a price and payment instructions, the client pays and repeats the request with proof of payment, and the server returns the content.</p>
+          <ul>
+            <li><strong>x402</strong> is an open protocol for payments over HTTP. The Linux Foundation announced the x402 Foundation in April 2026, and it began operating on July 14, 2026 with 40 member organizations, including payment networks, cloud providers and commerce platforms.</li>
+            <li><strong>Pay per crawl</strong>, introduced by Cloudflare on July 1, 2025, lets a site set a price that participating AI crawlers pay per request, using 402 responses. On September 30, 2026 Cloudflare added Pay Per Use, a beta that pays publishers when AI uses their work.</li>
+            <li><strong>RSL license servers</strong> issue tokens for paid licenses under the Open License Protocol.</li>
+          </ul>
+          <p>Suede works on this layer. It runs paid x402 resources on Base mainnet, where agents pay per call in USDC for music, video and image generation. <a href="/agentic-commerce/">Agentic commerce</a> explains how agents discover, authorize and settle those payments.</p>
+        </article>
+        <article class="panel">
+          <h2 id="are-these-signals-legally-binding">Are these signals legally binding?</h2>
+          <p>They are technical conventions, and their legal weight depends on where you are.</p>
+          <ul>
+            <li><strong>In the EU</strong>, a machine-readable rights reservation has direct legal effect. It removes the work from the Article 4 exception, and Article 53 of the AI Act requires providers of general-purpose AI models to identify and comply with such reservations.</li>
+            <li><strong>In the United States</strong>, the signals work as notice. They make your terms known, support contract and copyright arguments, and inform how a court views a crawler’s conduct. Compliance with robots.txt itself is voluntary, as RFC 9309 states: the rules are not a form of access authorization.</li>
+            <li><strong>Everywhere</strong>, signals are strongest when paired with enforcement at the server: bot management that blocks crawlers which ignore the stated terms, and payment or license checks before content is returned.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2 id="what-should-a-creator-or-publisher-publish-first">What should a creator or publisher publish first?</h2>
+          <ol>
+            <li><strong>Decide your position.</strong> Choose yes or no for search, AI input and AI training. Visibility in AI answers and compensation for training are different goals, and the signals let you treat them differently.</li>
+            <li><strong>Add Content Signals to robots.txt.</strong> One line states all three preferences.</li>
+            <li><strong>Add a TDM reservation if you reserve rights in the EU.</strong> Publish <code>tdmrep.json</code> or the header.</li>
+            <li><strong>Publish an RSL file when you have terms to offer.</strong> Start with permitted and prohibited uses, and add payment when you are ready to license.</li>
+            <li><strong>Enforce at the edge.</strong> Configure your host or CDN to act on crawlers that ignore your terms.</li>
+            <li><strong>Keep ownership records behind the terms.</strong> A license offer is only as good as your ability to show the work is yours to license.</li>
+          </ol>
+          <p>If you publish through platforms, your own site may not be where your work lives. Use each platform’s AI settings, and keep a record of the choices you made. For how terms, ownership data and payment combine into one system, read <a href="/programmable-ip/">programmable IP</a>. For the law behind training permissions, see <a href="/learn/ai-training-data-licensing/">AI training data licensing</a>.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="/programmable-ip/">Read the licensing pillar</a>
+            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+          </div>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">Machine-readable licensing: common questions</h2>
+          <h3>Is robots.txt a license?</h3>
+          <p>No. robots.txt tells crawlers which paths they may fetch. It says nothing about what fetched content may be used for, and RFC 9309 states that its rules are not a form of access authorization. Usage preferences and license terms are expressed with additional signals such as Content Signals, TDMRep and RSL.</p>
+          <h3>What is the difference between Content Signals and RSL?</h3>
+          <p>Content Signals state yes-or-no preferences for three uses, search, AI input and AI training, in a single robots.txt line. RSL is a fuller license format: an XML file that lists permitted and prohibited uses, names a payment type such as subscription, per-crawl or attribution, and points to a server where a license can be obtained.</p>
+          <h3>Do AI companies have to obey these signals?</h3>
+          <p>In the EU, a machine-readable rights reservation takes a work out of the commercial text-and-data-mining exception, and the AI Act requires general-purpose model providers to respect it. In the United States the signals act as notice of your terms, and compliance with robots.txt is voluntary. Server-side enforcement makes any signal more effective.</p>
+          <h3>Does llms.txt control AI training?</h3>
+          <p>No. llms.txt is a guide that points language models to a site’s most useful pages in a clean format. It grants and reserves nothing. Use Content Signals, TDMRep or RSL to state what AI systems may do with your content.</p>
+          <h3>What is HTTP 402 used for?</h3>
+          <p>402 Payment Required is an HTTP status code reserved for payment. Protocols such as x402 and Cloudflare’s pay per crawl use it so a server can quote a price for a request and a crawler or agent can pay and retry automatically, with no account setup or negotiation.</p>
+          <h3>Can I use these standards if I do not run my own website?</h3>
+          <p>Partly. The signals described here are published at the site level, so they apply where you control the domain. On platforms you rely on the platform’s own AI settings. For individual files, provenance metadata and registry records can carry a rights statement with the work itself.</p>
+        </section>
+        <article class="panel">
+          <span class="eyebrow">Sources</span>
+          <h2 id="sources">Where do these facts come from?</h2>
+          <p>These are the main sources for the legal and standards facts on this page, last checked on December 21, 2026. This page is general information, not legal advice.</p>
+          <ul>
+            <li><a href="https://www.rfc-editor.org/rfc/rfc9309" target="_blank" rel="noopener">IETF, RFC 9309: Robots Exclusion Protocol</a></li>
+            <li><a href="https://blog.cloudflare.com/content-signals-policy/" target="_blank" rel="noopener">Cloudflare, Giving users choice with Cloudflare’s new Content Signals Policy (September 24, 2025)</a></li>
+            <li><a href="https://contentsignals.org/" target="_blank" rel="noopener">Content Signals</a></li>
+            <li><a href="https://datatracker.ietf.org/wg/aipref/about/" target="_blank" rel="noopener">IETF AI Preferences (aipref) working group</a></li>
+            <li><a href="https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/" target="_blank" rel="noopener">IETF Internet-Draft, A Vocabulary For Expressing AI Usage Preferences (draft-ietf-aipref-vocab)</a></li>
+            <li><a href="https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/" target="_blank" rel="noopener">W3C Community Group Final Report, TDM Reservation Protocol (May 10, 2024)</a></li>
+            <li><a href="https://rslstandard.org/rsl" target="_blank" rel="noopener">RSL 1.0 specification (December 10, 2025)</a></li>
+            <li><a href="https://www.rfc-editor.org/rfc/rfc9110#section-15.5.3" target="_blank" rel="noopener">IETF, RFC 9110: HTTP Semantics, section 15.5.3 (402 Payment Required)</a></li>
+            <li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications" target="_blank" rel="noopener">Linux Foundation, operational launch of the x402 Foundation (July 14, 2026)</a></li>
+            <li><a href="https://blog.cloudflare.com/introducing-pay-per-crawl/" target="_blank" rel="noopener">Cloudflare, Introducing pay per crawl (July 1, 2025)</a></li>
+            <li><a href="https://blog.cloudflare.com/pay-per-use/" target="_blank" rel="noopener">Cloudflare, Pay Per Use (September 30, 2026)</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/dir/2019/790/oj" target="_blank" rel="noopener">Directive (EU) 2019/790 on copyright in the Digital Single Market, Article 4</a></li>
+            <li><a href="https://llmstxt.org/" target="_blank" rel="noopener">llms.txt proposal</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="eyebrow">Keep reading</span>
+          <h2 id="related-guides">Related guides</h2>
+          <ul>
+            <li><a href="/learn/ai-training-data-licensing/">How does AI training data licensing work?</a></li>
+            <li><a href="/learn/c2pa-content-credentials/">What are C2PA Content Credentials, and how do they work?</a></li>
+            <li><a href="/learn/music-royalties-explained/">What are the types of music royalties, and who collects each one?</a></li>
+            <li><a href="/learn/glossary/">Glossary of ownership, provenance, licensing and royalty terms</a></li>
+            <li><a href="/learn/">All Learn guides</a></li>
+          </ul>
+        </article>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. Five USPTO provisional patent applications: 63/946,189, 63/946,192, 63/946,212, 63/946,217 and 63/947,120.</p>
+          <p><strong>Books:</strong>
+            <a href="https://www.amazon.com/dp/B0HHTMJWB4" target="_blank" rel="noopener">The Claude Code Bible</a> &middot;
+            <a href="https://www.amazon.com/dp/B0HHTF3LG1" target="_blank" rel="noopener">Codex in Production</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener">Proof as Infrastructure</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener">Stake Your Claim</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener">The Human Authenticity Layer</a> &middot;
+            <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a> (free at suedeai.ai/seo) &middot;
+            <a href="https://guitar.solutions" target="_blank" rel="noopener">The Signal Chain</a> (free at guitar.solutions)
+          </p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/learn/">All guides</a></li>
+          <li><a href="/learn/can-you-copyright-ai-generated-work/">Can you copyright AI-generated work?</a></li>
+          <li><a href="/learn/copyright-registration-vs-proof-of-creation/">Copyright registration vs. proof of creation</a></li>
+          <li><a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a></li>
+          <li><a href="/learn/c2pa-content-credentials/">C2PA Content Credentials</a></li>
+          <li><a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting</a></li>
+          <li><a href="/learn/ai-training-data-licensing/">AI training data licensing</a></li>
+          <li><a href="/learn/machine-readable-licensing-for-ai/" aria-current="page">Machine-readable licensing for AI</a></li>
+          <li><a href="/learn/ai-voice-and-likeness-laws/">AI voice and likeness laws</a></li>
+          <li><a href="/learn/music-royalties-explained/">Music royalty types explained</a></li>
+          <li><a href="/learn/glossary/">Glossary</a></li>
+          <li><a href="/creator-ownership/">Creator ownership hub</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/learn/">Learn</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>
