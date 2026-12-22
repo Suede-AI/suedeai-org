@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>x402 Protocol: How HTTP 402 Payments Work | Suede</title>
+  <meta name="description" content="x402 lets a server charge for an API call or a file with HTTP 402. The request, verify and settle flow, facilitators, networks, assets and how to sell.">
+  <link rel="canonical" href="https://suedeai.org/learn/x402-protocol/">
+  <meta property="og:title" content="x402 Protocol: How HTTP 402 Payments Work | Suede">
+  <meta property="og:description" content="x402 lets a server charge for an API call or a file with HTTP 402. The request, verify and settle flow, facilitators, networks, assets and how to sell.">
+  <meta property="og:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:url" content="https://suedeai.org/learn/x402-protocol/">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Jason Colapietro">
+  <meta property="article:published_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-22T00:00:00Z">
+  <meta property="article:section" content="Learn">
+  <meta property="og:site_name" content="Suede">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="x402 Protocol: How HTTP 402 Payments Work | Suede">
+  <meta name="twitter:description" content="x402 lets a server charge for an API call or a file with HTTP 402. The request, verify and settle flow, facilitators, networks, assets and how to sell.">
+  <meta name="twitter:image" content="https://suedeai.org/assets/img/og-suede.png?v=20261121">
+  <meta name="twitter:image:alt" content="Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators.">
+  <meta name="author" content="Jason Colapietro">
+  <meta name="keywords" content="x402 protocol, what is x402, HTTP 402 Payment Required, x402 facilitator, x402 seller quickstart, pay per API call, x402 networks">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:site" content="@AISUEDE">
+  <meta name="twitter:creator" content="@johnnysuede">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261017">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261210b">
+  <script defer src="/assets/js/site.js?v=20261121"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://suedeai.org/learn/x402-protocol/#webpage", "name": "x402 Protocol: How HTTP 402 Payments Work | Suede", "url": "https://suedeai.org/learn/x402-protocol/", "description": "x402 lets a server charge for an API call or a file with HTTP 402. The request, verify and settle flow, facilitators, networks, assets and how to sell.", "isPartOf": {"@type": "WebSite", "name": "Suede", "url": "https://suedeai.org/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://suedeai.org/assets/img/og-suede.png?v=20261121"}, "author": {"@id": "https://suedeai.ai/founder#person", "name": "Jason Colapietro"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Suede", "item": "https://suedeai.org/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://suedeai.org/learn/"}, {"@type": "ListItem", "position": 3, "name": "The x402 protocol", "item": "https://suedeai.org/learn/x402-protocol/"}]}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "What is x402, and how do HTTP 402 payments work?", "description": "x402 lets a server charge for an API call or a file with HTTP 402. The request, verify and settle flow, facilitators, networks, assets and how to sell.", "mainEntityOfPage": "https://suedeai.org/learn/x402-protocol/", "url": "https://suedeai.org/learn/x402-protocol/", "image": "https://suedeai.org/assets/img/og-suede.png?v=20261121", "author": {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}, "publisher": {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}, "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "en-US", "wordCount": 1537, "timeRequired": "PT7M", "keywords": "x402 protocol, what is x402, HTTP 402 Payment Required, x402 facilitator, x402 seller quickstart, pay per API call, x402 networks", "citation": ["https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md", "https://github.com/x402-foundation/x402/blob/main/specs/transports-v2/http.md", "https://docs.x402.org/getting-started/quickstart-for-sellers", "https://docs.x402.org/core-concepts/facilitator", "https://docs.x402.org/core-concepts/network-and-token-support", "https://docs.x402.org/extensions/bazaar", "https://github.com/x402-foundation/x402/blob/main/specs/schemes/batch-settlement/scheme_batch_settlement_cloudflare.md", "https://docs.cdp.coinbase.com/x402/seller/facilitator", "https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol", "https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications", "https://www.rfc-editor.org/rfc/rfc9110#section-15.5.3"], "isPartOf": {"@type": "CollectionPage", "@id": "https://suedeai.org/learn/#webpage", "name": "Suede Learn", "url": "https://suedeai.org/learn/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does HTTP 402 Payment Required mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is an HTTP status code that RFC 9110 reserves for future use. x402 uses it to tell a client that a request needs payment, and sends the price and payment options in a PAYMENT-REQUIRED header."}}, {"@type": "Question", "name": "Does x402 charge a fee?", "acceptedAnswer": {"@type": "Answer", "text": "The protocol itself has no fee. Networks have transaction costs, and each facilitator sets its own pricing for verifying and settling payments."}}, {"@type": "Question", "name": "Do buyers and sellers need a crypto wallet?", "acceptedAnswer": {"@type": "Answer", "text": "On the blockchain networks, yes. The buyer signs a token payment from a wallet, commonly in a stablecoin such as USDC, and the seller receives it at a wallet address. On EVM chains the exact scheme lets the facilitator sponsor the network gas. The specification also defines a credit-backed binding for Cloudflare, settled later through its billing."}}, {"@type": "Question", "name": "Is a buyer charged when the request fails?", "acceptedAnswer": {"@type": "Answer", "text": "In the default authorization flow, funds move only after the server completes the request successfully. The upfront and escrow flows commit funds before the work runs, and a server must say so in its price quote."}}, {"@type": "Question", "name": "Is x402 the same as AP2?", "acceptedAnswer": {"@type": "Answer", "text": "No. x402 moves a payment. The Agent Payments Protocol (AP2) produces signed proof that a user authorized what an agent buys. They can be used together."}}, {"@type": "Question", "name": "Who controls x402?", "acceptedAnswer": {"@type": "Answer", "text": "The x402 Foundation at the Linux Foundation stewards the protocol. Coinbase created it and contributed it to the foundation."}}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="sx-ann"><a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><b>#1 in Palm Beach County for AI deployment</b> <span>on The Manifest.</span><i aria-hidden="true">&#8599;</i></a></div><header class="sx-head" data-sx-head><div class="sx-nav"><a class="sx-wordmark" href="/" aria-label="Suede home"><img src="/assets/img/suede-mark-96.png" alt="" width="34" height="34"><strong>Suede</strong> <span>Learn</span></a><nav class="sx-wide" aria-label="Primary"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav><div class="sx-right"><a class="sx-app" href="https://suedeai.ai/" rel="noopener">Suede app <span aria-hidden="true">&#8599;</span></a><a class="sx-cta" href="/contact/">Talk to Suede</a><details class="sx-mobile"><summary>Menu</summary><nav aria-label="Primary, mobile"><details class="sx-menu"><summary>Company<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Company</b><a href="/#engineering">What Suede builds</a><a href="/#ecosystem">Everything shipped</a><a href="/#proof">Proof and receipts</a><a href="/about/">About Suede</a><a href="/jason-colapietro/">Jason Colapietro</a></div><div><b>Connect</b><a href="/investors/">Investors</a><a href="/contact/">Contact</a><a href="/book-a-call/">Book a call</a><a href="/#faq">FAQ</a></div><a class="sx-feature" href="/jason-colapietro/"><small>Founder</small><strong>Meet Jason Colapietro, founder and CEO of Suede.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Guides<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Ownership</b><a href="/proof-of-creation/">Proof of creation</a><a href="/why-copyright-fails/">Why copyright fails</a><a href="/creator-ownership/">Creator ownership</a><a href="/royalties/">Royalties</a><a href="/programmable-ip/">Programmable IP</a></div><div><b>Protection</b><a href="/content-provenance/">Content provenance</a><a href="/human-authenticity-layer/">Human authenticity layer</a><a href="/ai-voice-protection/">AI voice protection</a><a href="/ai-likeness-protection/">AI likeness protection</a><a href="/agentic-commerce/">Agentic commerce</a></div><a class="sx-feature" href="/proof-of-creation/"><small>Start here</small><strong>Read how proof of creation works.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Research<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Research</b><a href="/research/">Research hub</a><a href="/research/provenance/">Provenance</a><a href="/research/voiceprint/">VoicePrint</a><a href="/research/hardware/">Hardware</a><a href="/research/notes/">Research notes</a></div><div><b>Compare</b><a href="/compare/">All comparisons</a><a href="/compare/suede-ai-vs-story-protocol/">Suede vs. Story Protocol</a><a href="/compare/suede-ai-vs-safe-creative/">Suede vs. Safe Creative</a><a href="/compare/suede-ai-vs-numbers-protocol/">Suede vs. Numbers Protocol</a></div><a class="sx-feature" href="/research/"><small>Suede Research</small><strong>Read the applied AI research and prototypes.</strong><span>Explore &#8599;</span></a></div></details><details class="sx-menu"><summary>Books<span aria-hidden="true">&#8964;</span></summary><div class="sx-dropdown"><div><b>Stake Your Claim</b><a href="/book/">Get the book</a><a href="/sharp-excerpt/">Sharp excerpt</a><a href="/full-preview/">Condensed preview</a><a href="/#books">All books</a></div><a class="sx-feature" href="/book/"><small>Free preview</small><strong>Read Stake Your Claim, condensed.</strong><span>Explore &#8599;</span></a></div></details><a class="sx-link" href="/learn/">Learn</a><a class="sx-link" href="/blog/">Blog</a></nav></details></div></div></header>
+  <main id="main-content" class="site-shell">
+    <section class="page-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://suedeai.org/">Suede</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li aria-current="page">The x402 protocol</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Agentic commerce</span>
+      <h1>What is x402, and how do HTTP 402 payments work?</h1>
+      <p class="lede">x402 is an open protocol that puts a payment inside an ordinary HTTP exchange. A server answers a request with status 402 Payment Required and a machine-readable price, the client signs a payment and sends the request again, and the server checks it, returns the resource and settles the money. Paying takes no account and no API key, so an AI agent can buy a single call.</p>
+      <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="2026-12-22">December 22, 2026</time> · 7 min read</p>
+    </section>
+    <div class="page-layout">
+      <div class="content-stack">
+        <aside class="takeaways" aria-label="Key takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul><li>x402 quotes a price with HTTP status 402, and the client pays by repeating the request with a signed payment in a header.</li><li>Version 2 is current. It uses the PAYMENT-REQUIRED, PAYMENT-SIGNATURE and PAYMENT-RESPONSE headers.</li><li>A facilitator can verify and settle payments for a seller, and it does not hold the funds.</li><li>The x402 Foundation at the Linux Foundation has stewarded the protocol since it began operating on July 14, 2026.</li></ul>
+        </aside>
+        <nav class="toc" aria-label="On this page">
+          <p class="toc__label">On this page</p>
+          <ol><li><a href="#what-is-x402">What is x402?</a></li><li><a href="#who-takes-part-in-an-x402-payment">Who takes part in an x402 payment?</a></li><li><a href="#how-does-the-request-verify-and-settle-flow-work">How does the request, verify and settle flow work?</a></li><li><a href="#what-does-a-facilitator-do">What does a facilitator do?</a></li><li><a href="#which-networks-and-assets-does-x402-support">Which networks and assets does x402 support?</a></li><li><a href="#how-do-you-sell-an-api-or-resource-with-x402">How do you sell an API or resource with x402?</a></li><li><a href="#how-do-agents-find-x402-services">How do agents find x402 services?</a></li><li><a href="#when-is-x402-the-right-tool">When is x402 the right tool?</a></li><li><a href="#faq-title">x402: common questions</a></li><li><a href="#sources">Where do these facts come from?</a></li><li><a href="#related-guides">Related guides</a></li></ol>
+        </nav>
+        <article class="panel">
+          <h2 id="what-is-x402">What is x402?</h2>
+          <p>HTTP has long reserved the status code <code>402 Payment Required</code> for future use. x402 defines what goes with it: how a server states a price, how a client sends a payment with its request, and how the result comes back. Coinbase created the protocol, and it is open source under the Apache 2.0 license.</p>
+          <p>The protocol now has a neutral home. On April 2, 2026 the Linux Foundation announced that it was launching the x402 Foundation, with Coinbase contributing the protocol. The foundation <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications" target="_blank" rel="noopener">began operating on July 14, 2026</a> with 40 member organizations. Its premier members include Adyen, Amazon Web Services, American Express, Circle, Cloudflare, Coinbase, Google, Mastercard, Shopify, Stripe and Visa.</p>
+          <p>Version 2 of the specification, dated December 9, 2025, is current. It names networks with CAIP-2 identifiers, such as <code>eip155:8453</code> for Base, and uses the three headers described below. Version 1 used headers called <code>X-PAYMENT</code> and <code>X-PAYMENT-RESPONSE</code>.</p>
+        </article>
+        <article class="panel">
+          <h2 id="who-takes-part-in-an-x402-payment">Who takes part in an x402 payment?</h2>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>The three roles in the x402 specification</caption>
+              <thead>
+                <tr><th scope="col">Role</th><th scope="col">What it does</th><th scope="col">Typical example</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Client</th><td data-label="What it does">Requests a resource and signs the payment</td><td data-label="Typical example">An AI agent or application that controls a wallet</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Resource server</th><td data-label="What it does">States the price, checks the payment and delivers the resource</td><td data-label="Typical example">A paid API, data feed, file host or tool server</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Facilitator</th><td data-label="What it does">Verifies payments and settles them on the network for the server</td><td data-label="Typical example">A hosted service, or the seller’s own deployment</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <h2 id="how-does-the-request-verify-and-settle-flow-work">How does the request, verify and settle flow work?</h2>
+          <ol>
+            <li><strong>Request.</strong> The client asks for a resource, such as <code>GET /premium-data</code>, with no payment attached.</li>
+            <li><strong>402 response.</strong> The server answers <code>402 Payment Required</code>. A <code>PAYMENT-REQUIRED</code> header carries a base64-encoded JSON object that lists the payments the server accepts.</li>
+            <li><strong>Sign and retry.</strong> The client picks one option, signs a payment payload and repeats the request with it in a <code>PAYMENT-SIGNATURE</code> header.</li>
+            <li><strong>Verify.</strong> The server checks the payload itself or sends it to a facilitator’s <code>/verify</code> endpoint. Verification moves no money.</li>
+            <li><strong>Do the work.</strong> The server produces the response.</li>
+            <li><strong>Settle.</strong> The server calls the facilitator’s <code>/settle</code> endpoint, or submits the transaction itself.</li>
+            <li><strong>Deliver.</strong> The server returns the resource with a <code>PAYMENT-RESPONSE</code> header that reports the settlement, including the transaction identifier.</li>
+          </ol>
+          <p>Decoded, a price quote looks like this example, trimmed from the specification. The amount is in the token’s smallest unit, so <code>10000</code> of a six-decimal token such as USDC is 0.01. The network here is Base Sepolia, a test network.</p>
+<pre><code>{
+  "x402Version": 2,
+  "error": "PAYMENT-SIGNATURE header is required",
+  "resource": {
+    "url": "https://api.example.com/premium-data",
+    "description": "Access to premium market data",
+    "mimeType": "application/json"
+  },
+  "accepts": [
+    {
+      "scheme": "exact",
+      "network": "eip155:84532",
+      "amount": "10000",
+      "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+      "payTo": "0x209693Bc6afc0C5328bA36FaF03C514EF312287C",
+      "maxTimeoutSeconds": 60,
+      "extra": { "name": "USDC", "version": "2" }
+    }
+  ]
+}</code></pre>
+          <p>Steps 4 to 7 are the default <code>authorization</code> flow, in which funds move only after the server completes the request successfully. The specification also defines an <code>upfront</code> flow, which settles before the work runs, and an <code>escrow</code> flow, which commits a deposit or ceiling first and records the final charge afterward.</p>
+          <p>Handle one case with care. If a settlement was broadcast but its confirmation could not be established, a facilitator can report <code>settlement_pending</code> with the transaction hash. Check the chain before you retry or refuse.</p>
+        </article>
+        <article class="panel">
+          <h2 id="what-does-a-facilitator-do">What does a facilitator do?</h2>
+          <p>A facilitator saves a seller from running blockchain infrastructure. It exposes <code>POST /verify</code>, <code>POST /settle</code> and <code>GET /supported</code>, and it does not hold funds or act as a custodian. The role is optional: a server can verify and settle on its own.</p>
+          <ul>
+            <li><strong>For testing</strong>, the public facilitator at <code>x402.org/facilitator</code> works on test networks.</li>
+            <li><strong>For production</strong>, the <a href="https://docs.x402.org/core-concepts/facilitator" target="_blank" rel="noopener">x402 documentation</a> points to hosted providers, or you can run your own.</li>
+          </ul>
+          <p>Coinbase Developer Platform is one hosted option. As of December 22, 2026 it <a href="https://docs.cdp.coinbase.com/x402/seller/facilitator" target="_blank" rel="noopener">lists</a> free verification and, for standard payments, 1,000 free onchain transactions a month and $0.001 for each one after that, with sanctions and transaction screening built in. Other providers set their own terms.</p>
+        </article>
+        <article class="panel">
+          <h2 id="which-networks-and-assets-does-x402-support">Which networks and assets does x402 support?</h2>
+          <p>The protocol is written to be network-neutral. Each price quote names its own network and asset.</p>
+          <div class="cmp-scroll">
+            <table class="cmp cmp--stack">
+              <caption>x402 network support, from the project documentation, December 22, 2026</caption>
+              <thead>
+                <tr><th scope="col">Networks</th><th scope="col">Assets</th><th scope="col">Support</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">EVM chains, including Base</th><td data-label="Assets">ERC-20 tokens, using EIP-3009 (USDC and others) or Permit2</td><td data-label="Support">In the official SDKs</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Solana</th><td data-label="Assets">SPL and Token-2022 tokens</td><td data-label="Support">In the official SDKs</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">TON, Algorand, Stellar, Aptos, Hedera, Keeta, NEAR, Canton, Concordium, XRPL, Cardano, Casper</th><td data-label="Assets">Each network’s own token standards</td><td data-label="Support">Listed as supported; check your SDK language</td></tr>
+                <tr><th scope="row" style="white-space:normal;min-width:9.5rem">Sui, TRON, Bitcoin Lightning, Starknet, Atto</th><td data-label="Assets">As each specification defines</td><td data-label="Support">Specification only, with no reference implementation</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Protocol support and production support are separate things. Before you advertise a network, confirm that your facilitator lists it at <code>/supported</code>.</p>
+          <p>The specification is not limited to blockchains. It also contains a <a href="https://github.com/x402-foundation/x402/blob/main/specs/schemes/batch-settlement/scheme_batch_settlement_cloudflare.md" target="_blank" rel="noopener">Cloudflare binding</a>, <code>cloudflare:402</code>, in which signed payment commitments are settled later on credit.</p>
+          <p>A <em>scheme</em> sets how much is paid and when. <code>exact</code> charges a fixed amount. <code>upto</code> authorizes a ceiling and charges actual usage. <code>batch-settlement</code> accumulates many signed commitments and settles them in batches, which suits very small, frequent calls. <code>auth-capture</code> holds funds that can later be captured, released or refunded.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-do-you-sell-an-api-or-resource-with-x402">How do you sell an API or resource with x402?</h2>
+          <ol>
+            <li><strong>Choose what to charge for.</strong> A single route, such as one report or one generation, is the simplest start.</li>
+            <li><strong>Set up a receiving wallet</strong> on the network you will accept.</li>
+            <li><strong>Add the middleware</strong> to your server and give each paid route a price, a network and your address.</li>
+            <li><strong>Test on a test network</strong> with the public facilitator.</li>
+            <li><strong>Switch to mainnet</strong> by changing the network identifier and pointing to a production facilitator.</li>
+            <li><strong>Describe the endpoint</strong> so buyers can find it, with a clear description and input schema.</li>
+          </ol>
+          <p>For an Express server, install the packages with <code>npm install express @x402/express @x402/core @x402/evm</code>. This testnet example, adapted from the <a href="https://docs.x402.org/getting-started/quickstart-for-sellers" target="_blank" rel="noopener">seller quickstart</a>, charges $0.001 for one route:</p>
+<pre><code>import express from "express";
+import { paymentMiddleware, x402ResourceServer } from "@x402/express";
+import { ExactEvmScheme } from "@x402/evm/exact/server";
+import { HTTPFacilitatorClient } from "@x402/core/server";
+
+const app = express();
+const payTo = "0xYourAddress";
+const facilitator = new HTTPFacilitatorClient({ url: "https://x402.org/facilitator" });
+
+app.use(
+  paymentMiddleware(
+    {
+      "GET /weather": {
+        accepts: [{ scheme: "exact", price: "$0.001", network: "eip155:84532", payTo }],
+        description: "Weather data",
+        mimeType: "application/json",
+      },
+    },
+    new x402ResourceServer(facilitator).register("eip155:84532", new ExactEvmScheme()),
+  ),
+);
+
+app.get("/weather", (req, res) =&gt; res.json({ weather: "sunny", temperature: 70 }));
+app.listen(4021);</code></pre>
+          <p>The project also publishes middleware for Next.js, Hono and Fastify, and packages for Go and Python.</p>
+        </article>
+        <article class="panel">
+          <h2 id="how-do-agents-find-x402-services">How do agents find x402 services?</h2>
+          <p>Facilitators that support the <a href="https://docs.x402.org/extensions/bazaar" target="_blank" rel="noopener">Bazaar extension</a> can catalog endpoints that declare discovery details, and publish them at <code>/discovery/resources</code> for agents to search. A seller can also publish a catalog on its own domain.</p>
+          <p>Suede operates 3 paid x402 resources on Base mainnet. Agents can pay per call in USDC, without an account or API key, for music, video, and image generation, and the <a href="https://app.suedeai.ai/.well-known/x402.json" target="_blank" rel="noopener">x402 endpoint catalog</a> lists them. <a href="/agentic-commerce/">Agentic commerce</a> sets out why Suede builds on this layer.</p>
+        </article>
+        <article class="panel">
+          <h2 id="when-is-x402-the-right-tool">When is x402 the right tool?</h2>
+          <p>x402 fits things a machine can buy and receive in one exchange: API calls, data, compute, files and tool calls. A physical order also needs a cart, shipping, tax and returns, which is the job of a checkout protocol. <a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols compared</a> shows which protocol covers which job, and <a href="/learn/prepare-store-for-ai-shopping-agents/">preparing a store for AI shopping agents</a> covers the retail side.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="/agentic-commerce/">Read the agentic commerce thesis</a>
+            <a class="button button--secondary" href="/contact/">Talk to Suede</a>
+          </div>
+        </article>
+        <section class="panel faq-block" aria-labelledby="faq-title">
+          <h2 id="faq-title">x402: common questions</h2>
+          <h3>What does HTTP 402 Payment Required mean?</h3>
+          <p>It is an HTTP status code that RFC 9110 reserves for future use. x402 uses it to tell a client that a request needs payment, and sends the price and payment options in a PAYMENT-REQUIRED header.</p>
+          <h3>Does x402 charge a fee?</h3>
+          <p>The protocol itself has no fee. Networks have transaction costs, and each facilitator sets its own pricing for verifying and settling payments.</p>
+          <h3>Do buyers and sellers need a crypto wallet?</h3>
+          <p>On the blockchain networks, yes. The buyer signs a token payment from a wallet, commonly in a stablecoin such as USDC, and the seller receives it at a wallet address. On EVM chains the exact scheme lets the facilitator sponsor the network gas. The specification also defines a credit-backed binding for Cloudflare, settled later through its billing.</p>
+          <h3>Is a buyer charged when the request fails?</h3>
+          <p>In the default authorization flow, funds move only after the server completes the request successfully. The upfront and escrow flows commit funds before the work runs, and a server must say so in its price quote.</p>
+          <h3>Is x402 the same as AP2?</h3>
+          <p>No. x402 moves a payment. The Agent Payments Protocol (AP2) produces signed proof that a user authorized what an agent buys. They can be used together.</p>
+          <h3>Who controls x402?</h3>
+          <p>The x402 Foundation at the Linux Foundation stewards the protocol. Coinbase created it and contributed it to the foundation.</p>
+        </section>
+        <article class="panel">
+          <span class="eyebrow">Sources</span>
+          <h2 id="sources">Where do these facts come from?</h2>
+          <p>These are the main sources for the protocol and platform facts on this page, last checked on December 22, 2026. Protocol versions, eligibility rules and program terms change often, so open the linked source before you build.</p>
+          <ul>
+            <li><a href="https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md" target="_blank" rel="noopener">x402 specification, version 2</a></li>
+            <li><a href="https://github.com/x402-foundation/x402/blob/main/specs/transports-v2/http.md" target="_blank" rel="noopener">x402 HTTP transport specification</a></li>
+            <li><a href="https://docs.x402.org/getting-started/quickstart-for-sellers" target="_blank" rel="noopener">x402 documentation, quickstart for sellers</a></li>
+            <li><a href="https://docs.x402.org/core-concepts/facilitator" target="_blank" rel="noopener">x402 documentation, facilitator</a></li>
+            <li><a href="https://docs.x402.org/core-concepts/network-and-token-support" target="_blank" rel="noopener">x402 documentation, networks and token support</a></li>
+            <li><a href="https://docs.x402.org/extensions/bazaar" target="_blank" rel="noopener">x402 documentation, Bazaar discovery</a></li>
+            <li><a href="https://github.com/x402-foundation/x402/blob/main/specs/schemes/batch-settlement/scheme_batch_settlement_cloudflare.md" target="_blank" rel="noopener">x402 specification, batch-settlement on cloudflare:402</a></li>
+            <li><a href="https://docs.cdp.coinbase.com/x402/seller/facilitator" target="_blank" rel="noopener">Coinbase Developer Platform, x402 facilitator</a></li>
+            <li><a href="https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol" target="_blank" rel="noopener">Linux Foundation, launch of the x402 Foundation announced (April 2, 2026)</a></li>
+            <li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications" target="_blank" rel="noopener">Linux Foundation, operational launch of the x402 Foundation (July 14, 2026)</a></li>
+            <li><a href="https://www.rfc-editor.org/rfc/rfc9110#section-15.5.3" target="_blank" rel="noopener">IETF, RFC 9110: HTTP Semantics, section 15.5.3 (402 Payment Required)</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="eyebrow">Keep reading</span>
+          <h2 id="related-guides">Related guides</h2>
+          <ul>
+            <li><a href="/learn/ai-agent-payment-protocols/">AI agent payment protocols: how do x402, AP2, ACP and UCP differ?</a></li>
+            <li><a href="/learn/prepare-store-for-ai-shopping-agents/">How do you get a store ready for AI shopping agents?</a></li>
+            <li><a href="/learn/machine-readable-licensing-for-ai/">How does machine-readable licensing for AI crawlers and agents work?</a></li>
+            <li><a href="/learn/glossary/">Glossary of ownership, provenance, licensing and royalty terms</a></li>
+            <li><a href="/learn/">All Learn guides</a></li>
+          </ul>
+        </article>
+        <article class="panel panel--author">
+          <p class="eyebrow">About the author</p>
+          <p><strong><a href="/jason-colapietro/">Jason Colapietro</a></strong> is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. Five USPTO provisional patent applications: 63/946,189, 63/946,192, 63/946,212, 63/946,217 and 63/947,120.</p>
+          <p><strong>Books:</strong>
+            <a href="https://www.amazon.com/dp/B0HHTMJWB4" target="_blank" rel="noopener">The Claude Code Bible</a> &middot;
+            <a href="https://www.amazon.com/dp/B0HHTF3LG1" target="_blank" rel="noopener">Codex in Production</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener">Proof as Infrastructure</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener">Stake Your Claim</a> &middot;
+            <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener">The Human Authenticity Layer</a> &middot;
+            <a href="https://suedeai.ai/seo/book" target="_blank" rel="noopener">The Screenshot</a> (free at suedeai.ai/seo) &middot;
+            <a href="https://guitar.solutions" target="_blank" rel="noopener">The Signal Chain</a> (free at guitar.solutions)
+          </p>
+        </article>
+      </div>
+      <aside class="sidebar-nav">
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/learn/">All guides</a></li>
+          <li><a href="/learn/can-you-copyright-ai-generated-work/">Can you copyright AI-generated work?</a></li>
+          <li><a href="/learn/copyright-registration-vs-proof-of-creation/">Copyright registration vs. proof of creation</a></li>
+          <li><a href="/learn/how-to-document-your-creative-process/">How to document your creative process</a></li>
+          <li><a href="/learn/c2pa-content-credentials/">C2PA Content Credentials</a></li>
+          <li><a href="/learn/ai-watermarking-vs-provenance/">AI watermarking vs. provenance vs. fingerprinting</a></li>
+          <li><a href="/learn/ai-training-data-licensing/">AI training data licensing</a></li>
+          <li><a href="/learn/machine-readable-licensing-for-ai/">Machine-readable licensing for AI</a></li>
+          <li><a href="/learn/ai-voice-and-likeness-laws/">AI voice and likeness laws</a></li>
+          <li><a href="/learn/music-royalties-explained/">Music royalty types explained</a></li>
+          <li><a href="/learn/x402-protocol/" aria-current="page">The x402 protocol</a></li>
+          <li><a href="/learn/ai-agent-payment-protocols/">Agent payment protocols compared</a></li>
+          <li><a href="/learn/prepare-store-for-ai-shopping-agents/">Store readiness for AI shopping agents</a></li>
+          <li><a href="/learn/glossary/">Glossary</a></li>
+          <li><a href="/creator-ownership/">Creator ownership hub</a></li>
+          <li><a href="/contact/">Talk to Suede</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <p><a href="https://calendar.app.google/8FyvYAspZaQFFP5eA">Book a call with Jason</a></p>
+    <div class="site-footer__inner">
+      <p>Suede is proof-of-creation and ownership infrastructure for AI-era media.</p>
+      <a href="/contact/">Talk to Suede</a>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 JC Investment Group LLC. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund-policy/">Refund Policy</a>
+        <a href="/voice/support/">Suede Voice Support</a>
+      </nav>
+    </div>
+    <nav class="site-footer__explore" aria-label="Explore suedeai.org">
+    <a href="/about/">About</a>
+    <a href="/compare/">Compare</a>
+    <a href="/learn/">Learn</a>
+    <a href="/blog/">Blog</a>
+    <a href="/creator-ownership/">Creator Ownership</a>
+    <a href="/human-authenticity-layer/">Human Authenticity Layer</a>
+    <a href="/agentic-commerce/">Agentic Commerce</a>
+    <a href="/ai-voice-protection/">AI Voice Protection</a>
+    <a href="/ai-likeness-protection/">AI Likeness Protection</a>
+    <a href="/investors/">Investors</a>
+    <a href="/book-a-call/">Book a Call</a>
+    <a href="/sharp-excerpt/">Sharp Excerpt</a>
+    <a href="/full-preview/">Condensed Preview</a>
+    <a href="/voice/terms/">Suede Voice Terms</a>
+    <a href="/voice/privacy/">Suede Voice Privacy</a>
+    <a href="/ai-instructions/">AI Instructions</a>
+    </nav>
+    <nav class="site-footer__ecosystem" aria-label="Suede properties">
+    <a href="https://suedeai.ai/" target="_blank" rel="noopener">Suede</a>
+    <a href="https://suedeai.app/" target="_blank" rel="noopener">Agent Studio</a>
+    <a href="https://guitarhub.org/" target="_blank" rel="noopener">GuitarHub</a>
+    <a href="https://registry.suedeai.ai/" target="_blank" rel="noopener">IP Registry</a>
+    <a href="https://strumly.suedeai.ai/" target="_blank" rel="noopener">Strumly</a>
+    <a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">Suede Sing</a>
+    <a href="https://distro.suedeai.ai/" target="_blank" rel="noopener">Suede Distro</a>
+    <a href="https://muse.suedeai.ai/" target="_blank" rel="noopener">Muse</a>
+    <a href="https://suede.social/" target="_blank" rel="noopener">Suede Social</a>
+    <a href="https://hub.suedeai.ai/" target="_blank" rel="noopener">Suede Hub</a>
+    </nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede services"><span>Suede services:</span> <a href="https://suedeai.ai/geo" target="_blank" rel="noopener">Suede GEO</a> · <a href="https://suedeai.ai/aeo" target="_blank" rel="noopener">Suede AEO</a> · <a href="https://suedeai.ai/ai-visibility" target="_blank" rel="noopener">AI visibility by Suede</a> · <a href="https://suedeai.ai/ai-deployment" target="_blank" rel="noopener">AI deployment by Suede</a> · <a href="https://suedeai.ai/ai-engineering" target="_blank" rel="noopener">AI engineering by Suede</a> · <a href="https://suedeai.ai/ai-integration" target="_blank" rel="noopener">AI integration by Suede</a> · <a href="https://suedeai.ai/official" target="_blank" rel="noopener">Official Suede</a> · <a href="https://suedeai.agency/" target="_blank" rel="noopener">Suede SEO</a></nav>
+    <nav class="site-footer__ecosystem site-footer__services" aria-label="Suede Agent Studio products"><span><a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>:</span> <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a> · <a href="https://social.suedeai.app/" target="_blank" rel="noopener">Video clipping</a> · <a href="https://courses.suedeai.app/" target="_blank" rel="noopener">Online courses</a> · <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a></nav>
+    <div class="founder-signature">
+      <img src="/assets/img/founder-jason-colapietro.png" alt="Jason Colapietro" class="founder-signature__avatar" width="256" height="256" loading="lazy">
+      <span>Built by <a href="https://suedeai.ai/founder" target="_blank" rel="noopener">Jason Colapietro</a>, founder of Suede.</span>
+    </div>
+  </footer>
+  <script src="https://suedeai.ai/agent-view.js" defer></script>
+  <script defer src="/assets/js/masthead.js?v=20261210"></script>
+</body>
+</html>

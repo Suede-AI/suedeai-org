@@ -6,9 +6,10 @@
 
 The masthead, footer, author panel and asset tags are copied from
 proof-of-creation/index.html at build time, so the pages stay in step with the
-rest of the site. Page copy lives in learn_pages_a.py, learn_pages_b.py and
-learn_glossary.py. Every legal and standards fact in that copy was checked
-against the source it links on the CHECKED date below; recheck before editing.
+rest of the site. Page copy lives in learn_pages_a.py, learn_pages_b.py,
+learn_pages_c.py and learn_glossary.py. Every legal, standards and platform fact
+in that copy was checked against the source it links on the page's checked date
+(CHECKED below unless the page sets its own); recheck before editing.
 """
 import datetime
 import html as H
@@ -20,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from learn_pages_a import PAGES_A
 from learn_pages_b import PAGES_B
+from learn_pages_c import PAGES_C
 from learn_glossary import GLOSSARY, GLOSSARY_META
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,17 +29,22 @@ SITE = "https://suedeai.org"
 PUBLISHED = "2026-12-21"
 MODIFIED = "2026-12-22"
 CHECKED = "2026-12-21"
+AGENT_CHECKED = "2026-12-22"
+SOURCES_NOTE = (
+    "These are the main sources for the legal and standards facts on this page, last checked on {checked}. "
+    "This page is general information, not legal advice."
+)
 OG_IMAGE = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
 OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
 AUTHOR = {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}
 PUBLISHER = {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}
 HUB_URL = SITE + "/learn/"
-HUB_TITLE = "AI Copyright, Provenance and Licensing Guides | Suede"
-HUB_H1 = "Reference guides to ownership, provenance, licensing and royalties"
-HUB_DESC = "Sourced reference guides from Suede on copyright and AI, C2PA, watermarking, AI training licenses, voice and likeness law, and music royalties."
-HUB_KEYWORDS = "AI copyright, ownership guides, content provenance guides, AI copyright explainers, AI licensing reference, music royalty reference, voice and likeness law reference"
+HUB_TITLE = "AI Copyright, Licensing and Agent Commerce Guides | Suede"
+HUB_H1 = "Reference guides to ownership, licensing, royalties and agentic commerce"
+HUB_DESC = "Sourced guides from Suede on copyright and AI, C2PA, watermarking, AI training licenses, voice and likeness law, music royalties and AI agent payments."
+HUB_KEYWORDS = "AI copyright, ownership guides, content provenance guides, AI copyright explainers, AI licensing reference, music royalty reference, voice and likeness law reference, agentic commerce guides"
 
-PAGES = PAGES_A + PAGES_B
+PAGES = PAGES_A + PAGES_B + PAGES_C
 BYSLUG = {p["slug"]: p for p in PAGES}
 
 # Hub order and grouping. Every explainer appears exactly once.
@@ -46,6 +53,7 @@ GROUPS = [
     ("Provenance", ["c2pa-content-credentials", "ai-watermarking-vs-provenance"]),
     ("Licensing and AI use", ["ai-training-data-licensing", "machine-readable-licensing-for-ai"]),
     ("Identity and royalties", ["ai-voice-and-likeness-laws", "music-royalties-explained"]),
+    ("Agentic commerce", ["x402-protocol", "ai-agent-payment-protocols", "prepare-store-for-ai-shopping-agents"]),
 ]
 ORDER = [s for _, slugs in GROUPS for s in slugs]
 assert sorted(ORDER) == sorted(BYSLUG), "GROUPS must list every explainer once"
@@ -135,12 +143,12 @@ def stack_tables(body):
     return re.sub(r'<table class="cmp">.*?</table>', fix, body, flags=re.S)
 
 
-def head(title, desc, url, keywords, og_type, ld_blocks, article=False):
+def head(title, desc, url, keywords, og_type, ld_blocks, article=False, published=PUBLISHED):
     article_meta = ""
     if article:
         article_meta = f'''
   <meta property="article:author" content="Jason Colapietro">
-  <meta property="article:published_time" content="{PUBLISHED}T00:00:00Z">
+  <meta property="article:published_time" content="{published}T00:00:00Z">
   <meta property="article:modified_time" content="{MODIFIED}T00:00:00Z">
   <meta property="article:section" content="Learn">'''
     lds = "\n".join(f'  <script type="application/ld+json">\n  {json.dumps(b, ensure_ascii=False)}\n  </script>' for b in ld_blocks)
@@ -269,7 +277,7 @@ def sources_block(p):
         <article class="panel">
           <span class="eyebrow">Sources</span>
           <h2 id="sources">Where do these facts come from?</h2>
-          <p>These are the main sources for the legal and standards facts on this page, last checked on {human(CHECKED)}. This page is general information, not legal advice.</p>
+          <p>{p.get("sources_note", SOURCES_NOTE).format(checked=human(p.get("checked", CHECKED)))}</p>
           <ul>{items}
           </ul>
         </article>'''
@@ -321,7 +329,7 @@ def build_page(p):
     minutes = max(1, round(wc / 230))
     article = {"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["description"],
                "mainEntityOfPage": url, "url": url, "image": OG_IMAGE, "author": AUTHOR, "publisher": PUBLISHER,
-               "datePublished": PUBLISHED, "dateModified": MODIFIED, "inLanguage": "en-US", "wordCount": wc,
+               "datePublished": p.get("published", PUBLISHED), "dateModified": MODIFIED, "inLanguage": "en-US", "wordCount": wc,
                "timeRequired": f"PT{minutes}M", "keywords": p["keywords"],
                "citation": [u for _, u in p["sources"]],
                "isPartOf": {"@type": "CollectionPage", "@id": HUB_URL + "#webpage", "name": "Suede Learn", "url": HUB_URL}}
@@ -331,7 +339,8 @@ def build_page(p):
     if p.get("howto"):
         blocks.append({"@context": "https://schema.org", "@type": "HowTo", "name": p["h1"], "image": OG_IMAGE, "step": [
             {"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate(p["howto"])]})
-    out = head(p["title"], p["description"], url, p["keywords"], "article", blocks, article=True)
+    out = head(p["title"], p["description"], url, p["keywords"], "article", blocks, article=True,
+               published=p.get("published", PUBLISHED))
     out += hero(p, short(p), minutes)
     full_body = body + faq + sources_block(p) + related_block(p)
     out += f'''    <div class="page-layout">
@@ -396,7 +405,7 @@ def build_glossary():
         <article class="panel">
           <span class="eyebrow">Next step</span>
           <h2 id="next-step">Put the terms to work</h2>
-          <p>The <a href="/learn/">Learn guides</a> explain each topic in depth, with sources. For the system these terms describe, start at <a href="/creator-ownership/">creator ownership</a> and follow it through <a href="/proof-of-creation/">proof of creation</a>, <a href="/content-provenance/">content provenance</a>, <a href="/programmable-ip/">programmable IP</a> and <a href="/royalties/">AI royalties</a>. Definitions were last checked on {human(CHECKED)}. This page is general information, not legal advice.</p>
+          <p>The <a href="/learn/">Learn guides</a> explain each topic in depth, with sources. For the system these terms describe, start at <a href="/creator-ownership/">creator ownership</a> and follow it through <a href="/proof-of-creation/">proof of creation</a>, <a href="/content-provenance/">content provenance</a>, <a href="/programmable-ip/">programmable IP</a> and <a href="/royalties/">AI royalties</a>. Definitions were last checked on {human(CHECKED)}, and the agent payment and commerce terms added since on {human(AGENT_CHECKED)}. This page is general information, not legal advice.</p>
           <div class="button-row">
             <a class="button button--primary" href="/learn/">Browse the guides</a>
             <a class="button button--secondary" href="/contact/">Talk to Suede</a>
@@ -458,7 +467,7 @@ def build_hub():
       </nav>
       <span class="eyebrow">Suede Learn</span>
       <h1>{H.escape(HUB_H1)}</h1>
-      <p class="lede">Plain-language answers to the questions creators, publishers and their lawyers ask about owning creative work in the AI era. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked.</p>
+      <p class="lede">Plain-language answers to the questions creators, publishers and their lawyers ask about owning creative work in the AI era, and the questions sellers and developers ask about getting paid by AI agents. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked.</p>
       <p class="byline">By <a href="/jason-colapietro/">Jason Colapietro</a> · Founder &amp; CEO of Suede · Last updated <time datetime="{MODIFIED}">{human(MODIFIED)}</time></p>
     </section>
     <div class="page-layout">
@@ -469,7 +478,7 @@ def build_hub():
         </ul>
         <article class="panel">
           <h2>How are these guides written?</h2>
-          <p>Every guide opens with the direct answer, then shows the working. Each page links the main sources it relies on, such as the U.S. Copyright Office, statute or bill text, court rulings and published specifications. Each page lists its sources and the date they were checked, and is revised when the law or the standard changes. The guides are general information, not legal advice.</p>
+          <p>Every guide opens with the direct answer, then shows the working. Each page links the main sources it relies on, such as the U.S. Copyright Office, statute or bill text, court rulings, published specifications and official platform documentation. Each page lists its sources and the date they were checked, and is revised when the law or the standard changes. The guides are general information, not legal advice.</p>
         </article>
         <article class="panel">
           <h2>Where do the guides fit in Suede’s ownership system?</h2>
@@ -490,13 +499,13 @@ def build_hub():
 
 
 def llms_blocks():
-    lines = ["## Learn", "", f"- [Suede Learn]({HUB_URL}) — sourced reference guides to ownership, provenance, licensing and royalties, each with sources and a last-checked date"]
+    lines = ["## Learn", "", f"- [Suede Learn]({HUB_URL}) — sourced reference guides to ownership, provenance, licensing, royalties and agentic commerce, each with sources and a last-checked date"]
     for s in ORDER:
         p = BYSLUG[s]
         lines.append(f"- [{short(p)}]({SITE}/learn/{s}/) — {p['llms']}")
     lines.append(f"- [Glossary]({SITE}/learn/glossary/) — {GLOSSARY_META['llms']}")
     full = ["## Learn", "", f"SUEDE LEARN ({HUB_URL})",
-            "Sourced reference guides to ownership, provenance, licensing and royalties. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked (" + human(CHECKED) + "). The guides are general information, not legal advice.", ""]
+            "Sourced reference guides to ownership, provenance, licensing, royalties and agentic commerce. Each guide answers one question, links the main sources it relies on, and carries the date it was last checked. The guides are general information, not legal advice.", ""]
     for s in ORDER:
         p = BYSLUG[s]
         full += [f"{short(p).upper()} ({SITE}/learn/{s}/)", p["llms_full"], ""]
