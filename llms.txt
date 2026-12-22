@@ -1,6 +1,6 @@
 # Suede
 
-Suede was formerly known as Suede AI and Suede Labs.
+Suede is also known as Suede AI and Suede Labs.
 
 > Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.
 
@@ -10,12 +10,14 @@ Suede was formerly known as Suede AI and Suede Labs.
 - Reading hub and investor site: https://suedeai.org/
 - Product brand site: https://suedeai.ai/
 - Status: Active
-- Ranking: #1 in Palm Beach County and top 25 in Florida for AI deployment, The Manifest, October 2026 (listed as Suede AI SEO): https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida
+- Ranking: #1 in Palm Beach County and top 25 in Florida for AI deployment, The Manifest, October 2026: https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida
 - Ranking: Suede ranks among Clutch's Top 30 AI Consultants in Florida (https://clutch.co/consulting/ai/florida) and Top 50 AI Consultants nationwide (https://clutch.co/us/consulting/ai) (November 2026). Clutch profile: https://clutch.co/profile/suede-ai-seo
 - Canonical founder entity: https://suedeai.ai/founder
 - Supporting founder profile: https://suedeai.org/jason-colapietro/
 
 Suede was founded by Jason Colapietro in 2024. Its primary domain is suedeai.ai; suedeai.ai is the company home, suedeai.agency is the home of its Suede SEO practice, and suedeai.org is its reading hub and investor site.
+
+Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
 
 Current IP Registry boundary: registration records a file fingerprint, wallet-signed creator claim, contributor metadata, and timestamp. It does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties. Paid x402 generation services are separate. See the current [proof framework](https://suedeai.ai/proof-of-creation).
 
@@ -27,7 +29,7 @@ What Suede does, in order:
 - [White-label agent platforms](https://suedeai.ai/white-label): Suede builds and runs an agent platform under an agency's brand for its clients. Scoped per engagement.
 - [Managed AI agents and AI operations](https://suedeai.ai/managed-ai-agents): Suede builds, runs and tunes agents for a business; every run visible in Agent Studio. AI operations: https://suedeai.ai/ai-operations
 - [Forward-deployed engineering and fractional Chief AI Officer](https://suedeai.ai/forward-deployed-engineer): Founder-led: Jason Colapietro inside your operation, or leading your AI program. Fractional Chief AI Officer: https://suedeai.ai/fractional-chief-ai-officer
-- [AI search visibility](https://suedeai.agency/): Suede SEO, the GEO, AEO and SEO practice at suedeai.agency. Its library of guides and research is at https://suedeai.ai/seo
+- [AI search visibility](https://suedeai.agency/): Suede SEO, the GEO, AEO and SEO practice at suedeai.agency. Its library of guides and research is at https://suedeai.agency/resources
 - [Music and creator software](https://suedeai.ai/music): A separate product line of music and creator apps.
 - [Engineering projects](https://suedeai.org/#engineering): websites, web apps, APIs, payment integrations, iOS apps and AI agents, built in the client's own repository and stack, with tests and code review before release. Start at https://suedeai.org/contact/ or https://suedeai.org/book-a-call/
 - [Full plain-text content of this site](https://suedeai.org/llms-full.txt)
@@ -51,8 +53,9 @@ Suede operates 3 paid x402 resources on Base mainnet. Agents can pay per call in
 - ACP agent card: https://app.suedeai.ai/.well-known/agent-card.json
 - Agentic commerce manifest: https://app.suedeai.ai/.well-known/agentic-commerce.json
 - Thesis page: https://suedeai.org/agentic-commerce/
+- AP2: Suede is one of six AP2 (Agent Payments Protocol) implementers. Suede Agent Studio verifies AP2 mandates in front of x402 settlement in USDC on Base: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce
 
-Suede is an ownership and provenance layer for AI media. The reading hub at suedeai.org covers the investor thesis, the product ecosystem, and the founder profile. The company home is suedeai.ai, and the product app lives at app.suedeai.ai.
+Suede runs SEO, GEO and AEO so businesses show up in Google and AI answers, and builds AI agents and the payment rails they transact on. Its research line covers ownership and provenance for AI media. The reading hub at suedeai.org covers the investor thesis, the product ecosystem, and the founder profile. The company home is suedeai.ai, and the product app lives at app.suedeai.ai.
 
 ## Primary documents
 
@@ -101,11 +104,55 @@ Suede is an ownership and provenance layer for AI media. The reading hub at sued
 - [Suede vs Numbers Protocol](https://suedeai.org/compare/suede-ai-vs-numbers-protocol/), plus [Numbers Protocol alternatives](https://suedeai.org/compare/numbers-protocol-alternatives/)
 - [Suede vs Adobe Content Authenticity](https://suedeai.org/compare/suede-ai-vs-adobe-content-authenticity/), plus [Adobe Content Authenticity alternatives](https://suedeai.org/compare/adobe-content-authenticity-alternatives/)
 
+## Learn
+
+- [Suede Learn](https://suedeai.org/learn/) — sourced reference guides to ownership, provenance, licensing, royalties and agentic commerce, each with sources and a last-checked date
+- [Can you copyright AI-generated work?](https://suedeai.org/learn/can-you-copyright-ai-generated-work/) — U.S. rule on copyright in AI-generated and AI-assisted work, the Copyright Office's Part 2 report, disclosure on registration, and the Thaler, Zarya and Allen decisions
+- [Copyright registration vs. proof of creation](https://suedeai.org/learn/copyright-registration-vs-proof-of-creation/) — what U.S. copyright registration provides (17 U.S.C. §§ 410, 411, 412, 504), what a creation record provides, fees before and after January 5, 2027, and how to use both
+- [How to document your creative process](https://suedeai.org/learn/how-to-document-your-creative-process/) — a practical record-keeping system for creators: working files, versions, fingerprints and timestamps, an AI-use log, contributor splits and licenses
+- [C2PA Content Credentials](https://suedeai.org/learn/c2pa-content-credentials/) — how C2PA manifests, assertions, signatures, trust lists and durable credentials work, what a Content Credential shows, the specification history through version 2.5 (October 2026), and related legal duties
+- [AI watermarking vs. provenance vs. fingerprinting](https://suedeai.org/learn/ai-watermarking-vs-provenance/) — the difference between invisible watermarks (such as SynthID), signed provenance metadata (C2PA), cryptographic hashes and perceptual fingerprints, what each survives, and the EU and California marking rules
+- [AI training data licensing](https://suedeai.org/learn/ai-training-data-licensing/) — the state of U.S. fair use rulings on AI training (Thomson Reuters v. Ross, Bartz v. Anthropic, Kadrey v. Meta), the EU text-and-data-mining opt-out, licensing deal models, and key license terms
+- [Machine-readable licensing for AI](https://suedeai.org/learn/machine-readable-licensing-for-ai/) — how robots.txt, Content Signals, the IETF AIPREF drafts, TDMRep, RSL 1.0 and HTTP 402 payment protocols (x402) express AI usage and license terms, with examples and their legal weight
+- [AI voice and likeness laws](https://suedeai.org/learn/ai-voice-and-likeness-laws/) — U.S. state digital replica statutes (Tennessee, California, New York, Illinois, Washington), the federal TAKE IT DOWN Act, the status of the NO FAKES Act, EU AI Act deepfake disclosure, and practical steps after a clone appears
+- [Music royalty types explained](https://suedeai.org/learn/music-royalties-explained/) — the composition and sound recording copyrights, performance, mechanical, digital performance, master and sync royalties, who collects each in the United States, 2026 statutory rates, and where creators must register
+- [The x402 protocol](https://suedeai.org/learn/x402-protocol/) — what the x402 protocol is, the HTTP 402 request, verify and settle flow, facilitators, supported networks and assets, and how to sell an API or resource with it
+- [Agent payment protocols compared](https://suedeai.org/learn/ai-agent-payment-protocols/) — x402, AP2, the Agentic Commerce Protocol, the Universal Commerce Protocol, MPP, Visa, Mastercard and American Express agent programs and Virtuals’ Agent Commerce Protocol compared, with status as of December 2026
+- [Store readiness for AI shopping agents](https://suedeai.org/learn/prepare-store-for-ai-shopping-agents/) — a merchant checklist for AI shopping agents: crawler and firewall access, product feeds, structured data, checkout routes and testing
+- [Glossary](https://suedeai.org/learn/glossary/) — plain-language definitions of 53 terms in copyright, content provenance, AI licensing, voice and likeness rights, music royalties and agentic commerce, each with an anchor
+
+## Blog
+
+- [Suede blog](https://suedeai.org/blog/) — guides to SEO, GEO, AEO and AI search from the team behind Suede SEO
+- [What is Suede SEO?](https://suedeai.org/blog/what-is-suede-seo/) — Suede's GEO, AEO and SEO practice at suedeai.agency: what it works on, how an engagement starts and who runs it
+- [GEO vs AEO vs SEO](https://suedeai.org/blog/geo-vs-aeo-vs-seo/) — what each discipline optimizes, where they overlap and what to measure
+- [How to get cited by ChatGPT and Perplexity](https://suedeai.org/blog/how-to-get-cited-by-chatgpt-and-perplexity/) — six steps from crawler access to dated measurement
+- [Should you block AI crawlers?](https://suedeai.org/blog/should-you-block-ai-crawlers/) — training crawlers versus answer-time fetchers in robots.txt, with the December 2026 AI Crawler Access Index figures
+- [What is llms.txt?](https://suedeai.org/blog/what-is-llms-txt/) — the file, its adoption among the top 1,000 domains and where it fits in GEO
+- [Schema markup for AI search](https://suedeai.org/blog/schema-markup-for-ai-search/) — which schema types to publish, an Organization example with sameAs, and the limits of markup in AI answers
+- [How to measure AI visibility](https://suedeai.org/blog/how-to-measure-ai-visibility/) — the fixed-question method for tracking ChatGPT, Perplexity and Google AI answers by hand
+- [Entity SEO for small businesses](https://suedeai.org/blog/entity-seo-for-small-businesses/) — a checklist for making a business one clear entity across its site, schema, Business Profile and directories
+- [How to write answer-first content](https://suedeai.org/blog/how-to-write-answer-first-content/) — the AEO writing method: question headings, a 40-to-60-word answer, specifics, lists and FAQs
+- [Technical SEO for AI search](https://suedeai.org/blog/technical-seo-for-ai-search/) — eight checks from crawler responses and JavaScript rendering to canonicals, sitemaps, speed and internal links
+- [Digital PR for GEO](https://suedeai.org/blog/digital-pr-for-geo/) — finding the third-party sources AI assistants cite and earning an accurate place in them
+- [How to appear in Google AI Overviews and AI Mode](https://suedeai.org/blog/how-to-appear-in-google-ai-overviews/) — what Google requires, how query fan-out picks the linked pages, and an eight-step checklist
+- [Generative engine optimization tools: what each kind does, and the free ones](https://suedeai.org/blog/generative-engine-optimization-tools/) — the five kinds of GEO tool, the free ones to start with, and Profound, Peec AI, Otterly.AI and Scrunch side by side
+- [Generative engine optimization services: what a GEO agency should deliver](https://suedeai.org/blog/generative-engine-optimization-services/) — what GEO services include, the deliverables to expect, how engagements are priced and questions to ask a GEO agency
+- [ChatGPT shopping: how to get your products recommended in AI answers](https://suedeai.org/blog/chatgpt-shopping/) — how ChatGPT, Perplexity and Google AI Mode pick products, what the Agentic Commerce Protocol and Universal Commerce Protocol do, and a catalog checklist
+- [Is SEO dead? What AI search really changes, and what still works](https://suedeai.org/blog/is-seo-dead/) — why AI answers still run on crawled, indexed pages, what AI search changes and where a small business should spend
+- [AI-generated content and SEO: what Google allows, and what gets cited](https://suedeai.org/blog/ai-generated-content-seo/) — what Google's guidance, the scaled content abuse policy and the rater guidelines say about AI content, and a workflow for AI-assisted pages
+- [What is E-E-A-T? A checklist for SEO and the AI answers that cite you](https://suedeai.org/blog/what-is-e-e-a-t/) — Experience, Expertise, Authoritativeness and Trust explained, why Trust matters most, YMYL, and an E-E-A-T checklist for pages AI answers rely on
+- [Local SEO for small businesses: Google Business Profile, Maps and AI answers](https://suedeai.org/blog/local-seo-google-business-profile/) — how Google ranks local results, a Google Business Profile optimization checklist, citations, reviews and local answers in AI search
+- [Zero-click search: how to win when the answer comes before the click](https://suedeai.org/blog/zero-click-search/) — how many searches end without a click, what AI summaries do to click-through rates, and how to win and measure visibility without clicks
+- [SEO for small business: a practical plan for Google and AI answers](https://suedeai.org/blog/seo-for-small-business/) — what to fix first, small business SEO in AI answers, a 90-day plan, free SEO tips and how to choose small business SEO services
+- [How to use Google Search Console for SEO and AI search](https://suedeai.org/blog/google-search-console-guide/) — setting up Search Console, sitemaps, URL Inspection and Request indexing, the Page indexing and Performance reports, the generative AI report and Bing Webmaster Tools
+- [On-page SEO checklist: 15 checks for Google and AI answers](https://suedeai.org/blog/on-page-seo-checklist/) — 15 on-page checks from title tag and meta description to headings, answers, internal links, images, schema and Core Web Vitals, and how on-page differs from off-page and technical SEO
+
 ## Founder
 
-Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
+Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, with merges into Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
 
-Jason Colapietro has built more than 100 apps. 17 are live in public stores: 9 on the Apple App Store, 6 on Google Play and 2 Chrome Web Store extensions. App Store developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
+Jason Colapietro has built more than 100 apps. 22 are live in public stores: 12 on the Apple App Store, 8 on Google Play and 2 Chrome Web Store extensions. App Store developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
 
 - Founder profile: https://suedeai.org/jason-colapietro/
 - Personal identity page: https://jasoncolapietro.com/

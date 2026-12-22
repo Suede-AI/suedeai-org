@@ -9,3 +9,6 @@
 # belongs outside the working tree entirely; these patterns are a second line of defence.
 *service-account*.json
 gsc-*.json
+
+# Python bytecode from scripts/blog
+__pycache__/

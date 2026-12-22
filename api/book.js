@@ -10,9 +10,10 @@ const {
   redirect,
   sendEmail,
   sendJson,
+  sendLeadLost,
   wantsJson,
 } = require("./_shared");
-const { assessSubmission, logDrop } = require("./_spam-gate");
+const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
 
 const SHARP_EXCERPT_URL = "https://suedeai.org/sharp-excerpt/";
 const FULL_PREVIEW_URL = "https://suedeai.org/full-preview/";
@@ -246,14 +247,32 @@ module.exports = async (req, res) => {
     submitted_at: new Date().toISOString(),
   });
 
-  // The thanks page links the preview directly and the email below sends it,
-  // so a failed row is logged rather than shown to the reader as a dead end.
   if (!result.ok) {
     logInsertFailure("book", result);
   }
 
   const sender = getEnv("BOOK_EMAIL_FROM") || getEnv("CONTACT_EMAIL_FROM");
+  // A successful row or internal notification is the captured request. Do
+  // not send the reader into a success flow when neither copy exists.
+  const notifyTo = getEnv("BOOK_NOTIFY_TO") || getEnv("CONTACT_NOTIFY_TO");
+  let notified = false;
+  if (notifyTo && sender && getEnv("RESEND_API_KEY")) {
+    const notifyResult = await sendEmail({
+      from: sender,
+      to: [notifyTo],
+      subject: `${reviewPrefix(gate)}New book preview request${name ? `: ${name}` : ""}`,
+      text: `Name: ${name || "(none)"}\nEmail: ${email}\nContext: ${context || "(none)"}${!result.ok ? `\n\nStorage status: Supabase insert failed (HTTP ${result.status || "unknown"}); this email is the recovery copy.` : ""}${reviewNote(gate)}`,
+      reply_to: email,
+    });
+    notified = Boolean(notifyResult && notifyResult.ok);
+    if (!notified) {
+      console.error("[book] team notification failed", {
+        status: notifyResult && notifyResult.status,
+      });
+    }
+  }
 
+  let readerEmailSent = false;
   if (!sender || !getEnv("RESEND_API_KEY")) {
     console.error("[book] email delivery is not configured");
   } else {
@@ -267,16 +286,32 @@ module.exports = async (req, res) => {
       reply_to: getEnv("BOOK_REPLY_TO") || sender,
     });
 
+    readerEmailSent = Boolean(emailResult && emailResult.ok);
     if (!emailResult.ok) {
       console.error("[book] email delivery failed", {
         status: emailResult.status,
-        payload: emailResult.payload,
       });
     }
   }
 
+  if (!result.ok && !notified) {
+    if (readerEmailSent) {
+      const message = "We could not record your request. The preview is available at https://suedeai.org/full-preview/. Please retry if you want Suede to follow up.";
+      if (wantsJson(req)) {
+        sendJson(res, 503, { error: message, emailSent: true });
+        return;
+      }
+      res.statusCode = 503;
+      res.setHeader("Content-Type", "text/plain; charset=utf-8");
+      res.end(message);
+      return;
+    }
+    sendLeadLost(req, res);
+    return;
+  }
+
   if (wantsJson(req)) {
-    sendJson(res, 200, { ok: true, redirectTo: "/book/thanks/" });
+    sendJson(res, 200, { ok: true, redirectTo: "/book/thanks/", emailSent: readerEmailSent });
     return;
   }
 

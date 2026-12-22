@@ -174,6 +174,7 @@ FOOTER_LINKED_PAGES = [
     "/full-preview/",
     "/voice/terms/",
     "/voice/privacy/",
+    "/learn/",
 ]
 
 # Machine-readable feeds and records that answer 200 but are not pages. Left
@@ -223,6 +224,44 @@ PAGES = {
     "compare/numbers-protocol-alternatives/index.html": "/compare/numbers-protocol-alternatives/",
     "compare/suede-ai-vs-adobe-content-authenticity/index.html": "/compare/suede-ai-vs-adobe-content-authenticity/",
     "compare/adobe-content-authenticity-alternatives/index.html": "/compare/adobe-content-authenticity-alternatives/",
+    "blog/index.html": "/blog/",
+    "blog/what-is-suede-seo/index.html": "/blog/what-is-suede-seo/",
+    "blog/geo-vs-aeo-vs-seo/index.html": "/blog/geo-vs-aeo-vs-seo/",
+    "blog/how-to-get-cited-by-chatgpt-and-perplexity/index.html": "/blog/how-to-get-cited-by-chatgpt-and-perplexity/",
+    "blog/should-you-block-ai-crawlers/index.html": "/blog/should-you-block-ai-crawlers/",
+    "blog/what-is-llms-txt/index.html": "/blog/what-is-llms-txt/",
+    "blog/schema-markup-for-ai-search/index.html": "/blog/schema-markup-for-ai-search/",
+    "blog/how-to-measure-ai-visibility/index.html": "/blog/how-to-measure-ai-visibility/",
+    "blog/entity-seo-for-small-businesses/index.html": "/blog/entity-seo-for-small-businesses/",
+    "blog/how-to-write-answer-first-content/index.html": "/blog/how-to-write-answer-first-content/",
+    "blog/technical-seo-for-ai-search/index.html": "/blog/technical-seo-for-ai-search/",
+    "blog/digital-pr-for-geo/index.html": "/blog/digital-pr-for-geo/",
+    "blog/how-to-appear-in-google-ai-overviews/index.html": "/blog/how-to-appear-in-google-ai-overviews/",
+    "blog/generative-engine-optimization-tools/index.html": "/blog/generative-engine-optimization-tools/",
+    "blog/generative-engine-optimization-services/index.html": "/blog/generative-engine-optimization-services/",
+    "blog/chatgpt-shopping/index.html": "/blog/chatgpt-shopping/",
+    "blog/is-seo-dead/index.html": "/blog/is-seo-dead/",
+    "blog/ai-generated-content-seo/index.html": "/blog/ai-generated-content-seo/",
+    "blog/what-is-e-e-a-t/index.html": "/blog/what-is-e-e-a-t/",
+    "blog/local-seo-google-business-profile/index.html": "/blog/local-seo-google-business-profile/",
+    "blog/zero-click-search/index.html": "/blog/zero-click-search/",
+    "blog/seo-for-small-business/index.html": "/blog/seo-for-small-business/",
+    "blog/google-search-console-guide/index.html": "/blog/google-search-console-guide/",
+    "blog/on-page-seo-checklist/index.html": "/blog/on-page-seo-checklist/",
+    "learn/index.html": "/learn/",
+    "learn/can-you-copyright-ai-generated-work/index.html": "/learn/can-you-copyright-ai-generated-work/",
+    "learn/copyright-registration-vs-proof-of-creation/index.html": "/learn/copyright-registration-vs-proof-of-creation/",
+    "learn/how-to-document-your-creative-process/index.html": "/learn/how-to-document-your-creative-process/",
+    "learn/c2pa-content-credentials/index.html": "/learn/c2pa-content-credentials/",
+    "learn/ai-watermarking-vs-provenance/index.html": "/learn/ai-watermarking-vs-provenance/",
+    "learn/ai-training-data-licensing/index.html": "/learn/ai-training-data-licensing/",
+    "learn/machine-readable-licensing-for-ai/index.html": "/learn/machine-readable-licensing-for-ai/",
+    "learn/ai-voice-and-likeness-laws/index.html": "/learn/ai-voice-and-likeness-laws/",
+    "learn/music-royalties-explained/index.html": "/learn/music-royalties-explained/",
+    "learn/x402-protocol/index.html": "/learn/x402-protocol/",
+    "learn/ai-agent-payment-protocols/index.html": "/learn/ai-agent-payment-protocols/",
+    "learn/prepare-store-for-ai-shopping-agents/index.html": "/learn/prepare-store-for-ai-shopping-agents/",
+    "learn/glossary/index.html": "/learn/glossary/",
 }
 
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"
@@ -476,12 +515,13 @@ def main() -> int:
         home_html = read_text(home_path)
         # The homepage leads with what Suede is and builds (owner direction
         # 2026-11-30), not the creator-rights thesis. Since 2026-12-04 the H1
-        # names what suedeai.org covers beyond suedeai.ai: agents, agentic
-        # commerce and programmable IP. GEO and AI search belong to suedeai.agency.
-        assert_contains("index.html", home_html, "AI agents, agentic commerce and programmable IP.", failures)
+        # names what suedeai.org covers beyond suedeai.ai. Since 2026-12-21 it
+        # leads with SEO and GEO (owner direction 2026-12-01: "focus on geo",
+        # "yes seo geo"), then agents and agentic commerce.
+        assert_contains("index.html", home_html, "SEO, GEO, AI agents and agentic commerce.", failures)
         # The title names what suedeai.org covers beyond suedeai.ai's "AI
         # Engineering, GEO & AI Search Visibility" (owner direction 2026-12-04).
-        assert_contains("index.html", home_html, "<title>Suede: AI Agents, Agentic Commerce &amp; Programmable IP</title>", failures)
+        assert_contains("index.html", home_html, "<title>Suede: SEO, GEO, AI Agents &amp; Agentic Commerce</title>", failures)
         # The company is "Suede" (owner direction 2026-11-21); "Suede AI" and
         # "Suede Labs" are schema alternateName aliases only.
         assert_contains("index.html", home_html, "Talk to Suede", failures)
@@ -496,12 +536,11 @@ def main() -> int:
         # Compare the confirmed business fields as schema, independently of formatting.
         company = next((node for node in json_ld_nodes(home_html)
                         if node.get("@id") == CANONICAL_ORGANIZATION_ID), {})
-        expected_address = {"@type": "PostalAddress", "streetAddress": "138 Victorian Lane",
-                            "addressLocality": "Jupiter", "addressRegion": "FL",
-                            "postalCode": "33458", "addressCountry": "US"}
+        expected_address = {"@type": "PostalAddress", "addressLocality": "Jupiter",
+                            "addressRegion": "FL", "addressCountry": "US"}
         if company.get("address") != expected_address:
             failures.append("index.html: company business address differs from the confirmed Jupiter address")
-        if company.get("alternateName") != ["Suede AI", "Suede Labs AI", "Suede Labs"]:
+        if company.get("alternateName") != ["Suede AI", "Suede Labs"]:
             failures.append("index.html: company alternate names differ")
         if company.get("parentOrganization", {}).get("name") != "JC Investment Group LLC":
             failures.append("index.html: company parent is missing")
@@ -554,6 +593,35 @@ def main() -> int:
         assert_contains(file_name, html, 'property="og:title"', failures)
         assert_contains(file_name, html, 'property="og:description"', failures)
         assert_contains(file_name, html, 'property="og:image"', failures)
+        if 'property="og:image" content="https://suedeai.org/assets/img/og-suede.png' in html:
+            # These pages share one landscape illustration, even when the page titles differ.
+            alt = (
+                "Suede, the AI engineering and digital marketing company founded by Jason Colapietro. Creative rails for the AI era."
+                if route == "/"
+                else "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+            )
+            for attribute, key, value in (
+                ("property", "og:image:type", "image/png"),
+                ("property", "og:image:width", "1200"),
+                ("property", "og:image:height", "630"),
+                ("property", "og:image:alt", alt),
+                ("name", "twitter:image:alt", alt),
+            ):
+                assert_contains(file_name, html, f'<meta {attribute}="{key}" content="{value}">', failures)
+        if route in {"/book/", "/book-a-call/", "/sharp-excerpt/", "/full-preview/"}:
+            # These pages use the portrait cover, unlike the site's landscape cards.
+            cover = f"{SITE_URL}/assets/img/stake-your-claim-cover.jpg"
+            alt = "Stake Your Claim book cover by Jason Colapietro"
+            for attribute, key, value in (
+                ("property", "og:image", cover),
+                ("property", "og:image:width", "1600"),
+                ("property", "og:image:height", "2320"),
+                ("property", "og:image:type", "image/jpeg"),
+                ("property", "og:image:alt", alt),
+                ("name", "twitter:image", cover),
+                ("name", "twitter:image:alt", alt),
+            ):
+                assert_contains(file_name, html, f'<meta {attribute}="{key}" content="{value}">', failures)
         assert_contains(file_name, html, 'name="twitter:card"', failures)
         assert_regex(file_name, html, h1_pattern, failures, flags=h1_flags)
         assert_contains(file_name, html, 'type="application/ld+json"', failures)
@@ -650,8 +718,8 @@ def main() -> int:
             if organization.get("@id") == CANONICAL_ORGANIZATION_ID:
                 if organization.get("name") != "Suede":
                     failures.append(f"{relative_path}: canonical company name must be Suede")
-                if "Suede Labs AI" not in organization.get("alternateName", []):
-                    failures.append(f"{relative_path}: canonical company must list its former name Suede Labs AI as an alternateName alias")
+                if organization.get("alternateName") != ["Suede AI", "Suede Labs"]:
+                    failures.append(f"{relative_path}: canonical company alternateName must be exactly Suede AI and Suede Labs")
             organization_same_as = same_as_urls(organization)
             if UNRELATED_PERSON_WIKIDATA in organization_same_as:
                 failures.append(

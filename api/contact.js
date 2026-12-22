@@ -76,7 +76,7 @@ module.exports = async (req, res) => {
       from: sender,
       to: [notifyTo],
       subject: `${reviewPrefix(gate)}New suedeai.org contact${topic ? `: ${topic}` : ""}`,
-      text: `Name: ${name}\nEmail: ${email}\nTopic: ${topic || "(none)"}\n\n${message}${reviewNote(gate)}`,
+      text: `Name: ${name}\nEmail: ${email}\nTopic: ${topic || "(none)"}\n\n${message}${!result.ok ? `\n\nCapture status: Supabase storage failed (HTTP ${result.status || "unknown"}); this email is the recovery copy.` : ""}${reviewNote(gate)}`,
       reply_to: email,
     });
 
@@ -84,7 +84,6 @@ module.exports = async (req, res) => {
     if (!notified) {
       console.error("[contact] email notification failed", {
         status: emailResult && emailResult.status,
-        payload: emailResult && emailResult.payload,
       });
     }
   }

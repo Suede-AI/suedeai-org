@@ -134,12 +134,13 @@ test('every full company node shares one identity, logo and accurate company con
   for (const org of organizations) {
     assert.deepEqual(org, organizations[0]);
     assert.equal(org.name, 'Suede');
-    assert.ok(org.alternateName.includes('Suede Labs AI'));
+    assert.equal(org.disambiguatingDescription, "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.");
+    assert.deepEqual(org.alternateName, ['Suede AI', 'Suede Labs']);
     assert.equal(org.legalName, undefined);
     assert.equal(org.logo, 'https://suedeai.ai/suede-ai-logo-transparent.png');
     assert.equal(org.address.addressLocality, 'Jupiter');
-    assert.equal(org.address.streetAddress, '138 Victorian Lane');
-    assert.equal(org.address.postalCode, '33458');
+    assert.equal(org.address.streetAddress, undefined);
+    assert.equal(org.address.postalCode, undefined);
     assert.equal(org.parentOrganization.name, 'JC Investment Group LLC');
     assert.equal(org.hasMerchantReturnPolicy.merchantReturnDays, 90);
     assert.ok(org.sameAs.includes('https://www.wikidata.org/wiki/Q141169484'));
@@ -181,7 +182,7 @@ test('proof thesis links technical guide and consistently states evidentiary lim
 // the company and founder one-liners are quoted, never paraphrased, and the
 // founder's sameAs is the verified list only (no pages of his own sites).
 const COMPANY_ONE_LINER = 'Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.';
-const FOUNDER_ONE_LINER = 'Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.';
+const FOUNDER_ONE_LINER = 'Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.';
 const CANONICAL_PERSON_SAME_AS = [
   'https://www.wikidata.org/wiki/Q140235755',
   'https://www.crunchbase.com/person/jason-colapietro-d83e',
@@ -232,6 +233,6 @@ test('every patent mention on llms.txt lists all five provisional applications',
 test('llms files carry the estate-wide alias line from the rename brief', () => {
   for (const file of ['llms.txt', 'llms-full.txt']) {
     const text = fs.readFileSync(path.join(root, file), 'utf8');
-    assert.ok(text.includes('Suede was formerly known as Suede AI and Suede Labs.'), file);
+    assert.ok(text.includes('Suede is also known as Suede AI and Suede Labs.'), file);
   }
 });
