@@ -8,7 +8,11 @@
 //   - inside the exempt regions the hedging guard already skips (comments,
 //     inline scripts, styles, cited third-party quotes, status messages),
 //   - inside the verbatim strings in ALLOWED_LITERALS (press headlines, external
-//     listing names that cannot be changed from this repo, quoted third-party text).
+//     listing names that cannot be changed from this repo, quoted third-party text),
+//   - in the two exact forms of owner naming rule 2 (2026-12-21), used in the
+//     home title, the first company FAQ and the footer credit: the label form
+//     "Suede (Suede AI)" and the sentence form "Suede (also known as Suede AI)".
+//     Neither form may fill a schema name field; the company's name is "Suede".
 // tests/brand_name.test.js runs scanSite() under `node --test` in CI.
 
 const fs = require('node:fs');
@@ -42,6 +46,10 @@ const ALLOWED_LITERALS = [
   { text: 'names Suede Labs as an opt-out option', reason: 'the proposed Community Note names Suede Labs; the record states what it says' },
 ];
 
+// Owner naming rule 2: the only two ways "Suede AI" may name the company in copy.
+const RULE_TWO_FORMS = /\bSuede \((?:also known as )?Suede AI\)/g;
+const NAME_FIELD = /"(?:name|legalName|legal_name)"\s*:\s*"Suede \((?:also known as )?Suede AI\)"/g;
+
 // The one alias line allowed per discovery file.
 const ALIAS_FILES = /^(llms\.txt|llms-full\.txt|ai-instructions\/index\.html)$/;
 const ALIAS_LINE = /\b(also known as|alternate names?)\b/i;
@@ -58,13 +66,16 @@ function normalize(text) {
 }
 
 function scanText(text, rel = '<inline>') {
+  const findings = [];
+  for (const match of text.matchAll(NAME_FIELD)) {
+    findings.push({ file: rel, line: text.slice(0, match.index).split('\n').length, match: match[0] });
+  }
   let body = text.replace(/"alternateName"\s*:\s*(\[[^\]]*\]|"[^"]*")/g, blank);
   for (const region of EXEMPT_REGIONS) body = body.replace(region.pattern, blank);
   const allow = () => { for (const { text: literal } of ALLOWED_LITERALS) body = body.split(literal).join(blank(literal)); };
   allow();
-  body = normalize(body);
+  body = normalize(body).replace(RULE_TWO_FORMS, blank);
   allow();
-  const findings = [];
   let aliasUsed = false;
   body.split('\n').forEach((line, index) => {
     const hits = line.match(OLD_NAME);

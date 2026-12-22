@@ -7,7 +7,8 @@ const path = require('node:path');
 // fewer that names the company Suede, a meta description of 155 characters or
 // fewer, and exactly one H1. The company is named "Suede" (owner rulings
 // 2026-11-18 and 2026-11-21); "Suede AI" and "Suede Labs" are its other current
-// names (2026-12-21), kept to schema alternateName and one alias line, never in titles or H1s
+// names (2026-12-21), kept to schema alternateName and one alias line, never in H1s; owner
+// naming rule 2 puts "Suede (Suede AI)" in the home title only
 // (tests/brand_name.test.js guards the copy).
 const root = path.resolve(__dirname, '..');
 
