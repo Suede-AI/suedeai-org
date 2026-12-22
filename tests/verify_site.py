@@ -521,7 +521,8 @@ def main() -> int:
         assert_contains("index.html", home_html, "SEO, GEO, AI agents and agentic commerce.", failures)
         # The title names what suedeai.org covers beyond suedeai.ai's "AI
         # Engineering, GEO & AI Search Visibility" (owner direction 2026-12-04).
-        assert_contains("index.html", home_html, "<title>Suede: SEO, GEO, AI Agents &amp; Agentic Commerce</title>", failures)
+        # Owner naming rule 2 (2026-12-21): the home title carries the label form "Suede (Suede AI)".
+        assert_contains("index.html", home_html, "<title>Suede (Suede AI): SEO, GEO, AI Agents &amp; Agentic Commerce</title>", failures)
         # The company is "Suede" (owner direction 2026-11-21); "Suede AI" and
         # "Suede Labs" are schema alternateName aliases only.
         assert_contains("index.html", home_html, "Talk to Suede", failures)

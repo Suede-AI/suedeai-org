@@ -46,6 +46,40 @@ test('the alternate names are exactly Suede AI and Suede Labs, never called form
   assert.deepEqual(hits, []);
 });
 
+test('owner naming rule 2: only the two exact forms, never as a name field (2026-12-21)', () => {
+  assert.deepEqual(guard.scanText('<title>Suede (Suede AI): SEO, GEO, AI Agents &amp; Agentic Commerce</title>', 'index.html'), []);
+  assert.deepEqual(guard.scanText('<p>Suede (also known as Suede AI), founded in 2024, is an AI company.</p>', 'index.html'), []);
+  assert.deepEqual(guard.scanText('<span>Built by <a href="#">Jason Colapietro</a>, founder of Suede (Suede AI).</span>', 'about/index.html'), []);
+  for (const sample of ['<span>© Suede AI (Suede)</span>', '<span>Suede / Suede AI</span>', '<span>Suede, aka Suede AI</span>', '{"name": "Suede (Suede AI)"}', '{"legalName": "Suede (also known as Suede AI)"}', '<p>Suede (Suede AI) runs Suede AI SEO.</p>', '<p>Suede (Suede AI), formerly Suede Labs.</p>']) {
+    assert.ok(guard.scanText(`<p>Intro.</p>\n${sample}`, 'about/index.html').length >= 1, sample);
+  }
+});
+
+test('owner naming rule 2 placements: home title, first company FAQ and every footer credit', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const root = path.resolve(__dirname, '..');
+  const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const title = 'Suede (Suede AI): SEO, GEO, AI Agents &amp; Agentic Commerce';
+  assert.ok(home.includes(`<title>${title}</title>`));
+  assert.ok(home.includes(`<meta property="og:title" content="${title}">`));
+  assert.ok(home.includes(`<meta name="twitter:title" content="${title}">`));
+  const faq = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap(([, json]) => { const data = JSON.parse(json); return data['@graph'] || [data]; })
+    .find(node => node['@type'] === 'FAQPage');
+  const first = faq.mainEntity[0];
+  assert.equal(first.name, 'What is Suede?');
+  assert.ok(first.acceptedAnswer.text.startsWith('Suede (also known as Suede AI), founded in 2024 by Jason Colapietro'));
+  assert.ok(home.replace(/\s+/g, ' ').includes(`<h3>What is Suede?</h3> <p> ${first.acceptedAnswer.text} </p>`), 'visible FAQ answer matches its JSON-LD');
+  let credits = 0;
+  for (const rel of guard.publicFiles().filter(file => file.endsWith('.html'))) {
+    const footer = (fs.readFileSync(path.join(root, rel), 'utf8').match(/<footer[\s\S]*?<\/footer>/) || [''])[0];
+    assert.ok(!/founder of Suede\.</.test(footer), `${rel}: footer credit must read "founder of Suede (Suede AI)."`);
+    if (footer.includes('Jason Colapietro</a>, founder of Suede (Suede AI).</span>')) credits += 1;
+  }
+  assert.ok(credits >= 85, `footer credits in the label form: ${credits}`);
+});
+
 test('URLs, slugs and domains are not names', () => {
   assert.deepEqual(guard.scanText('<a href="/compare/suede-ai-vs-bernstein/">suedeai.ai</a>', 'index.html'), []);
 });
