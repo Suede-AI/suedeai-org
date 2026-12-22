@@ -1,7 +1,8 @@
 'use strict';
 // The company is "Suede" (owner direction 2026-11-21), also known as
-// "Suede AI" and "Suede Labs" (owner direction 2026-12-21). These names and
-// "Suede Labs AI" may appear in public copy only:
+// "Suede AI" and "Suede Labs" (owner naming rules 2026-12-21). These names may
+// appear in public copy only, and never with "formerly", "former name" or
+// "previously":
 //   - as a schema.org "alternateName" value (entity merging for search and AI),
 //   - in one alias line per llms.txt / llms-full.txt / ai-instructions page,
 //   - inside the exempt regions the hedging guard already skips (comments,
@@ -35,8 +36,6 @@ const ALLOWED_LITERALS = [
   { text: 'Suede AI Generator', reason: 'App Store app name' },
   { text: 'Suede AI Visibility', reason: 'Chrome Web Store extension name' },
   { text: '<strong>Facebook</strong><p>Suede Labs AI</p>', reason: 'Facebook page name' },
-  { text: 'Clutch: Suede AI SEO', reason: 'Clutch profile name' },
-  { text: 'listed as Suede AI SEO', reason: 'The Manifest listing name' },
   // Quoted third-party text.
   { text: 'Suede labs ai review', reason: 'Google search query shown in a screenshot' },
   { text: 'Suede Labs AI is highly rated', reason: "Google Web Guide's words, quoted" },
@@ -45,7 +44,7 @@ const ALLOWED_LITERALS = [
 
 // The one alias line allowed per discovery file.
 const ALIAS_FILES = /^(llms\.txt|llms-full\.txt|ai-instructions\/index\.html)$/;
-const ALIAS_LINE = /\b(also known as|alternate names?|formerly)\b/i;
+const ALIAS_LINE = /\b(also known as|alternate names?)\b/i;
 
 const blank = text => text.replace(/[^\n]/g, ' ');
 
@@ -85,4 +84,4 @@ function scanSite() {
 
 const format = finding => `${finding.file}:${finding.line}: "${finding.match}" (the company is "Suede")`;
 
-module.exports = { ALLOWED_LITERALS, scanText, scanSite, format };
+module.exports = { ALLOWED_LITERALS, publicFiles, scanText, scanSite, format };
