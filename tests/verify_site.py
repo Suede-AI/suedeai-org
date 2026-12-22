@@ -525,7 +525,7 @@ def main() -> int:
                             "addressRegion": "FL", "addressCountry": "US"}
         if company.get("address") != expected_address:
             failures.append("index.html: company business address differs from the confirmed Jupiter address")
-        if company.get("alternateName") != ["Suede AI", "Suede Labs AI", "Suede Labs"]:
+        if company.get("alternateName") != ["Suede AI", "Suede Labs"]:
             failures.append("index.html: company alternate names differ")
         if company.get("parentOrganization", {}).get("name") != "JC Investment Group LLC":
             failures.append("index.html: company parent is missing")
@@ -703,8 +703,8 @@ def main() -> int:
             if organization.get("@id") == CANONICAL_ORGANIZATION_ID:
                 if organization.get("name") != "Suede":
                     failures.append(f"{relative_path}: canonical company name must be Suede")
-                if "Suede Labs AI" not in organization.get("alternateName", []):
-                    failures.append(f"{relative_path}: canonical company must list its former name Suede Labs AI as an alternateName alias")
+                if organization.get("alternateName") != ["Suede AI", "Suede Labs"]:
+                    failures.append(f"{relative_path}: canonical company alternateName must be exactly Suede AI and Suede Labs")
             organization_same_as = same_as_urls(organization)
             if UNRELATED_PERSON_WIKIDATA in organization_same_as:
                 failures.append(
