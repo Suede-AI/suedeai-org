@@ -24,8 +24,8 @@ test('public copy, metadata and structured data exclude the unrelated guitar app
     assert.doesNotMatch(content, /FretPulse\s+LLC|6766649729|fretpulse\.io/i, path.relative(root, file));
   }
 });
-test('both app catalogs preserve the nine Suede apps and the correct tuner identity', () => {
-  const expectedIds = ['6765461286', '6767552764', '6767763231', '6779134962', '6778880737', '6778286160', '6770668793', '6785347610', '6806770875'].sort();
+test('both app catalogs list all twelve App Store apps and the correct tuner identity', () => {
+  const expectedIds = ['6765461286', '6767552764', '6767763231', '6779134962', '6778880737', '6778286160', '6770668793', '6785347610', '6806770875', '6843565611', '6836628571', '6841256133'].sort();
   for (const file of ['index.html', 'investors/index.html']) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');
     const appIds = [...new Set([...html.matchAll(/https:\/\/apps\.apple\.com\/[a-z]{2}\/app\/[^"\s]+\/id(\d+)/g)].map(match => match[1]))].sort();
