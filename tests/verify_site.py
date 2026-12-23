@@ -597,9 +597,9 @@ def main() -> int:
         if 'property="og:image" content="https://suedeai.org/assets/img/og-suede.png' in html:
             # These pages share one landscape illustration, even when the page titles differ.
             alt = (
-                "Suede, the AI engineering and digital marketing company founded by Jason Colapietro. Creative rails for the AI era."
+                "Suede, the AI engineering and digital marketing company founded by Jason Colapietro. AI agents, custom software and AI search visibility."
                 if route == "/"
-                else "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+                else "Suede, an AI engineering and digital marketing company. AI agents, custom software and AI search visibility."
             )
             for attribute, key, value in (
                 ("property", "og:image:type", "image/png"),
@@ -954,7 +954,7 @@ def main() -> int:
         "investors/index.html": [
             'action="/api/investors/"',
             'data-api-endpoint="/api/investors/"',
-            "who owns the rails",
+            "Get businesses found.",
         ],
         "investors/thanks/index.html": [
             "Your request is in.",

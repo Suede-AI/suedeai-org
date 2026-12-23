@@ -9,8 +9,8 @@ SITE = "https://suedeai.org"
 DATE = "2026-12-10"       # first published
 MODIFIED = "2026-12-11"   # visuals and depth added
 CSSV = "20261211"
-DEFAULT_OG = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
-DEFAULT_OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+DEFAULT_OG = "https://suedeai.org/assets/img/og-suede.png?v=20261223"
+DEFAULT_OG_ALT = "Suede, an AI engineering and digital marketing company. AI agents, custom software and AI search visibility."
 # Posts edited after MODIFIED (#195 changed their links on 2026-12-13). scripts/sync-lastmod.mjs
 # owns a page's metadata dates (its last commit); this keeps a rebuild writing the dates it wrote,
 # so rebuilding leaves those pages unchanged. Bylines and cards keep MODIFIED.
