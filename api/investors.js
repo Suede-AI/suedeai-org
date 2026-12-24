@@ -154,6 +154,7 @@ module.exports = async (req, res) => {
     website,
     attribution: { utm_source: utmSource, utm_campaign: utmCampaign },
     gate,
+    headers: req.headers,
   });
   let result = await insertRow(table, row);
   let storedSource = source;

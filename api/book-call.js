@@ -87,6 +87,7 @@ module.exports = async (req, res) => {
     message,
     facts: { Topic: topic, Company: company, Timeframe: timeframe },
     gate,
+    headers: req.headers,
   });
   const result = await insertRow(table, {
     name,
