@@ -128,7 +128,7 @@ POSTS = [
           <ul>
             <li><strong>Crawler access</strong> serves all three. A page blocked from the fetcher is out of every answer; {a("/blog/should-you-block-ai-crawlers/", "the robots.txt guide", False)} separates the crawlers that train models from the ones that fetch for answers.</li>
             <li><strong>Structured data</strong> helps when it matches the visible page. Google says new AI text files and special structured data are not required to appear in its AI Overviews or AI Mode, so schema supports a clear page and stands in for nothing.</li>
-            <li><strong>Answer-first writing</strong> serves AEO and GEO, and it reads better for people too.</li>
+            <li><a href="/blog/how-to-write-answer-first-content/"><strong>Answer-first writing</strong></a> serves AEO and GEO, and it reads better for people too.</li>
           </ul>
         </article>
         <article class="panel">

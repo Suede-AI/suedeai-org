@@ -60,6 +60,7 @@ EXTRAS = {
       "GEO and AEO stand on technical SEO: an engine can only quote a page it can reach and read.",
       "Measure each differently: rankings and clicks, answer ownership, and dated answers to fixed buyer questions.",
     ],
+    "takeaway_links": {"rankings and clicks": "/blog/zero-click-search/"},
     "cover": ["SEO   → the ranking and the click", "AEO   → the extracted answer", "GEO   → named in the AI answer", "base  → technical SEO"],
     "after": {
       "The short version": foundation("How the three stack", [
