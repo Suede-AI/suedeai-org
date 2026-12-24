@@ -27,15 +27,15 @@ from learn_glossary import GLOSSARY, GLOSSARY_META
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://suedeai.org"
 PUBLISHED = "2026-12-21"
-MODIFIED = "2026-12-22"
+MODIFIED = "2026-12-23"
 CHECKED = "2026-12-21"
 AGENT_CHECKED = "2026-12-22"
 SOURCES_NOTE = (
     "These are the main sources for the legal and standards facts on this page, last checked on {checked}. "
     "This page is general information, not legal advice."
 )
-OG_IMAGE = "https://suedeai.org/assets/img/og-suede.png?v=20261121"
-OG_ALT = "Suede. Creative rails for the AI era. Provenance, licensing, payments and distribution for creators."
+OG_IMAGE = "https://suedeai.org/assets/img/og-suede.png?v=20261223"
+OG_ALT = "Suede, an AI engineering and digital marketing company. AI agents, custom software and AI search visibility."
 AUTHOR = {"@id": "https://suedeai.ai/founder#person", "@type": "Person", "name": "Jason Colapietro", "url": "https://suedeai.ai/founder"}
 PUBLISHER = {"@type": "Organization", "@id": "https://suedeai.ai/#organization", "name": "Suede", "url": "https://suedeai.ai"}
 HUB_URL = SITE + "/learn/"

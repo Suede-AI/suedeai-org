@@ -590,7 +590,7 @@ The Signal Chain at guitar.solutions: https://guitar.solutions
 The Screenshot, source edition: https://github.com/JasonColapietro/suede-geo-book
 
 More than 30 sites, and a published app family
-Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Nine apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.
+Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Twelve apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.
 Explore the product estate: https://hub.suedeai.ai/
 Apple developer catalog: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
 Company portfolio: https://jcinvestmentgroup.ventures/portfolio
@@ -691,7 +691,7 @@ Archived directory record: https://suedeai.ai/seo/evidence#directory
 Live music category: https://aiagentsdirectory.com/category/music
 
 Wikidata and Crunchbase entries, plus an Apple-hosted developer page
-Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing nine shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.
+Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing twelve shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.
 Wikidata Q140235755: https://www.wikidata.org/wiki/Q140235755
 Crunchbase profile: https://www.crunchbase.com/person/jason-colapietro-d83e
 Apple developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699

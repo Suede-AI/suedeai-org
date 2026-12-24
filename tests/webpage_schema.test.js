@@ -5,8 +5,8 @@ const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
 const routes = [
-  ["index.html", "https://suedeai.org/", "https://suedeai.org/assets/img/og-suede.png?v=20261121"],
-  ["ai-instructions/index.html", "https://suedeai.org/ai-instructions/", "https://suedeai.org/assets/img/og-suede.png?v=20261121"],
+  ["index.html", "https://suedeai.org/", "https://suedeai.org/assets/img/og-suede.png?v=20261223"],
+  ["ai-instructions/index.html", "https://suedeai.org/ai-instructions/", "https://suedeai.org/assets/img/og-suede.png?v=20261223"],
   ["jason-colapietro/index.html", "https://suedeai.org/jason-colapietro/", "https://suedeai.org/assets/img/founder-jason.png"],
 ];
 
