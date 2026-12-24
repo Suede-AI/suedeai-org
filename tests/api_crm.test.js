@@ -20,7 +20,7 @@ const forms = {
   investors: { body: { name: "Pat Lee", email: "pat@acme.co", firm: "Acme Ventures", check_size: "$1M+", website: "https://acme.co/team?id=7", intent_deck: "yes", utm_source: "x" }, property: "suedeai.org/investors", service: "Investor inquiry", keeps: ["Firm: Acme Ventures", "Check size: $1M+", "Asked for: deck", "Okay to send updates: no"] },
 };
 
-async function submit(name, { body = {}, crm = [202], stored = true, mailed = true, secret = SECRET } = {}) {
+async function submit(name, { headers = {}, body = {}, crm = [202], stored = true, mailed = true, secret = SECRET } = {}) {
   if (secret) process.env.SUEDE_LEAD_INTAKE_SECRET = secret; else delete process.env.SUEDE_LEAD_INTAKE_SECRET;
   const answers = [...crm];
   const sent = [];
@@ -41,7 +41,7 @@ async function submit(name, { body = {}, crm = [202], stored = true, mailed = tr
   try {
     await require(`../api/${name}.js`)({
       method: "POST",
-      headers: { accept: "application/json", origin: "https://suedeai.org" },
+      headers: { accept: "application/json", origin: "https://suedeai.org", ...headers },
       body: { form_ts: (Date.now() - 30_000).toString(36), ...(forms[name] || {}).body, ...body },
     }, res);
   } finally {
@@ -66,6 +66,14 @@ for (const [name, { property, service, keeps }] of Object.entries(forms)) {
     const { headers, body } = sent[0];
     assert.equal(headers["x-suede-intake-source"], "seo-site");
     assert.equal(headers["x-suede-intake-signature"], `v1=${createHmac("sha256", SECRET).update(`${headers["x-suede-intake-timestamp"]}.${body}`).digest("hex")}`);
+  });
+
+  test(`${name}: a browser that asked not to be tracked is flagged, and only then`, async () => {
+    for (const [headers, flag] of [[{ "sec-gpc": "1" }, true], [{ dnt: "1" }, true], [{ dnt: "0" }, undefined]]) {
+      const { res, events } = await submit(name, { headers });
+      assert.equal(res.statusCode, 200);
+      assert.equal(events[0].trackingDisabled, flag);
+    }
   });
 
   test(`${name}: a CRM outage changes nothing for the visitor and is logged without their details`, async () => {

@@ -41,7 +41,15 @@ function siteOrigin(value) {
   }
 }
 
-function buildEvent({ property, service, name, email, message = "", facts = {}, website = "", attribution = {}, gate }, at = new Date()) {
+/**
+ * The browser asked not to be tracked (Global Privacy Control or Do Not
+ * Track). Studio keeps such a lead and never reports it to an ad platform.
+ */
+function trackingDisabled(headers) {
+  return ["sec-gpc", "dnt"].some((name) => String((headers && headers[name]) || "").trim() === "1");
+}
+
+function buildEvent({ property, service, name, email, message = "", facts = {}, website = "", attribution = {}, gate, headers }, at = new Date()) {
   const occurredAt = at.toISOString();
   const text = buildMessage(facts, message);
   const site = website ? siteOrigin(website) : "";
@@ -59,6 +67,7 @@ function buildEvent({ property, service, name, email, message = "", facts = {}, 
     person: { name, email },
     details: { service, ...(text ? { message: text } : {}), ...(site ? { website: site } : {}) },
     ...(utm.length ? { attribution: Object.fromEntries(utm) } : {}),
+    ...(trackingDisabled(headers) ? { trackingDisabled: true } : {}),
     // A borderline submission waits in Studio's daily digest for a person to
     // look at, instead of opening a contact and a call task.
     ...(gate && gate.verdict === "review" ? { suspectedSpam: { reason: gate.reasons.join(", ").slice(0, 120) || "review" } } : {}),
