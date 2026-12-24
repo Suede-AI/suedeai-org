@@ -282,7 +282,7 @@ P3 = {
     "eyebrow": "Content and AI",
     "card": "What Google’s guidance, spam policies and rater guidelines say about AI content, and a workflow for AI-assisted pages that rank.",
     "keywords": "AI-generated content, does Google penalize AI content, is AI-generated content good for SEO, what is AI-generated content, scaled content abuse, Google AI content policy, can Google detect AI content, E-E-A-T, Suede SEO",
-    "lede": "Google does not penalize AI-generated content for being AI-generated. Its guidance rewards helpful, original content however it is produced, and its spam policies target content made mainly to manipulate rankings, including pages mass-produced with AI. The pages that rank and get cited by AI answers add something the model couldn’t: first-hand experience, original data and a named expert who checked the facts.",
+    "lede": "Google does not penalize AI-generated content for being AI-generated. Its guidance rewards helpful, original content however it is produced, and its spam policies target content made mainly to manipulate rankings, including pages mass-produced with AI. The pages that rank and <a href=\"/blog/how-to-get-cited-by-chatgpt-and-perplexity/\">get cited by AI answers</a> add something the model couldn’t: first-hand experience, original data and a named expert who checked the facts.",
     "body": f"""
         <article class="panel">
           <h2>What Google says about AI-generated content</h2>

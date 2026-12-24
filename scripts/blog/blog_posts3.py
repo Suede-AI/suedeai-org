@@ -174,7 +174,7 @@ P2 = {
     "eyebrow": "GEO tools",
     "card": "The five kinds of GEO tool, the free ones to start with, four paid trackers side by side, and questions to ask before you buy.",
     "keywords": "generative engine optimization tools, AI search optimization tools, generative engine optimization software, best generative engine optimization tools, AI search visibility tool, free AI SEO tools, AI visibility tool free, Suede SEO",
-    "lede": "Generative engine optimization tools fall into five kinds: AI visibility trackers, crawler-access checks, structured data validators, webmaster consoles and content checks. Most of what a small business needs is free. A paid tracker earns its place once you have more buyer questions than you can run by hand, and none of them ships the fixes for you.",
+    "lede": "Generative engine optimization tools fall into five kinds: AI visibility trackers, crawler-access checks, structured data validators, webmaster consoles and content checks. Most of <a href=\"/blog/seo-for-small-business/\">what a small business needs</a> is free. A paid tracker earns its place once you have more buyer questions than you can run by hand, and none of them ships the fixes for you.",
     "body": f"""
         <article class="panel">
           <h2>The five kinds of GEO tool</h2>
@@ -319,7 +319,7 @@ P3 = {
             <li><strong>Crawler access.</strong> robots.txt, CDN and firewall rules that let the right crawlers in. See {a("/blog/should-you-block-ai-crawlers/", "should you block AI crawlers?", False)}</li>
             <li><strong>Technical SEO.</strong> Indexing, rendering, canonicals, sitemaps and speed.</li>
             <li><strong>Entity and schema.</strong> One consistent set of business facts, published as JSON-LD and matched across listings.</li>
-            <li><strong>Citable pages.</strong> Answer-first pages for the questions buyers ask.</li>
+            <li><strong>Citable pages.</strong> <a href="/blog/how-to-write-answer-first-content/">Answer-first pages for the questions buyers ask</a>.</li>
             <li><strong>Digital PR.</strong> Accurate entries in the directories, reviews and comparison articles engines cite.</li>
             <li><strong>Re-measurement.</strong> The same questions, after each release.</li>
           </ul>
