@@ -832,7 +832,7 @@ def main() -> int:
         "why-copyright-fails/index.html": "Copyright remains essential for eligible human-authored work.",
         "royalties/index.html": "AI royalties are payments tied to a licensed or otherwise compensated use",
         "programmable-ip/index.html": "Programmable IP is creative work paired with verifiable ownership data",
-        "agentic-commerce/index.html": "Rights need a payment layer. ACP and x402 are how agents pay for them.",
+        "agentic-commerce/index.html": "Agents need a payment layer. ACP and x402 are how they pay.",
         "content-provenance/index.html": "Content provenance records the source, authorship, and ownership context",
     }
 
