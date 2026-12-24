@@ -52,7 +52,7 @@ P1 = {
         </article>
         <article class="panel">
           <h2>What Google says it takes</h2>
-          <p>Google’s {a(GOOGLE_AI, "guidance on AI features and your website")} is short. A page needs to be indexed and eligible to appear in Google Search with a snippet. There are no additional requirements and no special optimizations for AI Overviews or AI Mode, and normal SEO best practices still apply. In practice that means:</p>
+          <p>Google’s {a(GOOGLE_AI, "guidance on AI features and your website")} is short. A page needs to be indexed and eligible to appear in Google Search with a snippet. There are no additional requirements and no special optimizations for AI Overviews or AI Mode, and <a href="/blog/is-seo-dead/">normal SEO best practices still apply</a>. In practice that means:</p>
           <ul>
             <li>Googlebot is allowed in robots.txt, and your CDN, firewall or host doesn’t block it.</li>
             <li>The page is linked from other pages on your site and listed in your sitemap.</li>

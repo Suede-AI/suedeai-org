@@ -269,7 +269,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
         </article>
         <article class="panel">
           <h2>When to open training crawlers too</h2>
-          <p>A company that wants its name, products and facts known to models before anyone searches can leave the training crawlers open. suedeai.org does: its <a href="/robots.txt">robots.txt</a> names GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, Google-Extended, Meta-ExternalAgent and CCBot and allows them, and it publishes an {a("/blog/what-is-llms-txt/", "llms.txt", False)} and {a("/ai-instructions/", "AI instructions", False)} page. A publisher selling its archive makes the opposite call. Either way, decide token by token and write the decision down. To state allowed uses alongside the blocks, add <a href="/learn/machine-readable-licensing-for-ai/">machine-readable licensing signals</a>.</p>
+          <p>A company that wants its name, products and facts known to models before anyone searches can leave the training crawlers open. suedeai.org does: its <a href="/robots.txt">robots.txt</a> names GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, Google-Extended, Meta-ExternalAgent and CCBot and allows them, and it publishes an {a("/blog/what-is-llms-txt/", "llms.txt", False)} and {a("/ai-instructions/", "AI instructions", False)} page. <a href="/learn/ai-training-data-licensing/">A publisher selling its archive</a> makes the opposite call. Either way, decide token by token and write the decision down. To state allowed uses alongside the blocks, add <a href="/learn/machine-readable-licensing-for-ai/">machine-readable licensing signals</a>.</p>
         </article>
         <article class="panel">
           <h2>Check it, then measure it</h2>
