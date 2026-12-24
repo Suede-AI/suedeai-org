@@ -12,6 +12,7 @@ const {
   sendLeadLost,
   wantsJson,
 } = require("./_shared");
+const { fileLead } = require("./_crm");
 const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
 
 const SOURCE = "suedeai.org/book-a-call";
@@ -78,6 +79,15 @@ module.exports = async (req, res) => {
   }
 
   const table = process.env.SUPABASE_CALL_TABLE || "call_requests";
+  const crm = fileLead({
+    property: SOURCE,
+    service: "Call request",
+    name,
+    email,
+    message,
+    facts: { Topic: topic, Company: company, Timeframe: timeframe },
+    gate,
+  });
   const result = await insertRow(table, {
     name,
     email,
@@ -92,6 +102,7 @@ module.exports = async (req, res) => {
   if (!result.ok) {
     logInsertFailure("book-call", result);
   }
+  const filed = await crm;
 
   const sender = getEnv("BOOK_EMAIL_FROM") || getEnv("CONTACT_EMAIL_FROM");
   const notifyTo = getEnv("CALL_NOTIFY_TO") || getEnv("CONTACT_NOTIFY_TO");
@@ -125,9 +136,10 @@ module.exports = async (req, res) => {
     }
   }
 
-  // The row and the notification are two copies of the lead. Fail only when
-  // neither landed, and then before the autoresponder promises a reply.
-  if (!result.ok && !notified) {
+  // The row, the notification and the CRM contact are three copies of the
+  // lead. Fail only when none landed, and then before the autoresponder
+  // promises a reply.
+  if (!result.ok && !notified && !filed) {
     sendLeadLost(req, res);
     return;
   }

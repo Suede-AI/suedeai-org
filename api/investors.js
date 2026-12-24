@@ -12,6 +12,7 @@ const {
   sendLeadLost,
   wantsJson,
 } = require("./_shared");
+const { fileLead } = require("./_crm");
 const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
 const { applyCors, handlePreflight } = require("./_cors");
 
@@ -134,6 +135,26 @@ module.exports = async (req, res) => {
     utm_campaign: utmCampaign,
     submitted_at: new Date().toISOString(),
   };
+  const crm = fileLead({
+    property: source,
+    service: "Investor inquiry",
+    name,
+    email,
+    message,
+    facts: {
+      Firm: firm,
+      Role: role,
+      "Investor type": investorType,
+      "Check size": checkSize,
+      Timeline: timeline,
+      "Asked for": intent,
+      Website: website,
+      "Okay to send updates": consentMarketing ? "yes" : "no",
+    },
+    website,
+    attribution: { utm_source: utmSource, utm_campaign: utmCampaign },
+    gate,
+  });
   let result = await insertRow(table, row);
   let storedSource = source;
 
@@ -150,6 +171,7 @@ module.exports = async (req, res) => {
   if (!result.ok) {
     logInsertFailure("investors", result);
   }
+  const filed = await crm;
 
   const sender = getEnv("INVESTOR_EMAIL_FROM");
   const notifyTo = getEnv("INVESTOR_NOTIFY_TO");
@@ -190,9 +212,9 @@ module.exports = async (req, res) => {
     }
   }
 
-  // The row and the notification are two copies of the lead. Fail only when
-  // neither landed, and then before the autoresponder sends materials.
-  if (!result.ok && !notified) {
+  // The row, the notification and the CRM contact are three copies of the
+  // lead. Fail only when none landed, and then before the autoresponder sends materials.
+  if (!result.ok && !notified && !filed) {
     sendLeadLost(req, res);
     return;
   }

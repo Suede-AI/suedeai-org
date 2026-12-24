@@ -12,6 +12,7 @@ const {
   sendLeadLost,
   wantsJson,
 } = require("./_shared");
+const { fileLead } = require("./_crm");
 const { assessSubmission, logDrop, reviewNote, reviewPrefix } = require("./_spam-gate");
 
 module.exports = async (req, res) => {
@@ -54,6 +55,15 @@ module.exports = async (req, res) => {
   }
 
   const table = process.env.SUPABASE_CONTACT_TABLE || "contact_inquiries";
+  const crm = fileLead({
+    property: "suedeai.org/contact",
+    service: "Contact form",
+    name,
+    email,
+    message,
+    facts: { Topic: topic },
+    gate,
+  });
   const result = await insertRow(table, {
     name,
     email,
@@ -66,6 +76,7 @@ module.exports = async (req, res) => {
   if (!result.ok) {
     logInsertFailure("contact", result);
   }
+  const filed = await crm;
 
   const notifyTo = getEnv("CONTACT_NOTIFY_TO");
   const sender = getEnv("CONTACT_EMAIL_FROM");
@@ -88,9 +99,9 @@ module.exports = async (req, res) => {
     }
   }
 
-  // The database row and the notification email are two copies of the same
-  // lead. Report success when either one landed; fail only when both did not.
-  if (!result.ok && !notified) {
+  // The database row, the notification email and the CRM contact are three
+  // copies of the same lead. Report success when any one landed.
+  if (!result.ok && !notified && !filed) {
     sendLeadLost(req, res);
     return;
   }
