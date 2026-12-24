@@ -357,6 +357,17 @@ samp {
 .sx-dropdown--plain {
   grid-template-columns: repeat(2, 1fr);
 }
+/* Ownership is one small tab (owner direction 2026-12-23): a narrow list, no feature card. */
+.sx-menu--small {
+  position: relative;
+}
+.sx-dropdown--small {
+  right: auto;
+  left: -20px;
+  width: 250px;
+  grid-template-columns: 1fr;
+  padding: 16px 20px;
+}
 .sx-menu:not([open]) > .sx-dropdown,
 .sx-mobile:not([open]) > nav {
   display: none;
@@ -786,6 +797,16 @@ label {
 .site-footer__explore a,
 .site-footer__topics a {
   color: #565164;
+}
+.site-footer__more {
+  color: #565164;
+}
+.site-footer__more summary {
+  cursor: pointer;
+}
+.site-footer__more a {
+  display: block;
+  padding: 4px 0;
 }
 .founder-signature {
   color: var(--sx-body);

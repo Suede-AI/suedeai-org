@@ -101,23 +101,23 @@ TechBullion covers the launch of Suede's on-chain IP registry, provenance layer,
 
 ## The Suede thesis
 
-Creation got faster. The creative economy needs new rails.
+Get businesses found. Then run the work.
 
-AI made creative output abundant. That shifts the scarce layer to proof, identity, distribution, payment, licensing, and repeatable artist income. The investor question is not whether another tool can generate media. The question is who owns the rails when creators, agents, platforms, and fans need to turn work into durable value.
+A business needs to be found, explain its offer clearly, and deliver the work after a customer arrives. Suede builds for all three, so the marketing connects to the software that handles what it brings in. Agencies run the same platform under their own brand, for their own clients.
 
 The four stages Suede addresses:
 
-1. CREATE — AI lowers the cost of making songs, images, video, campaigns, lessons, and synthetic media.
-2. PROVE — Creators need authorship, voice, likeness, consent, provenance, and rights to travel with the work.
-3. LAUNCH — Creative projects need routes to funding, audience activation, ownership participation, and demand.
-4. EARN — Payments, vaults, royalties, licensing, distribution, and agent commerce turn creative output into income.
+1. GET FOUND — SEO, GEO and AEO put a business in Google and in AI answers.
+2. ANSWER — AI agents take the call or message, book the appointment and follow up.
+3. RUN — Custom software and automation connect the website, the CRM and daily operations.
+4. RESELL — Agencies run the platform under their own brand for their own clients.
 
 
 ## Ecosystem — one company, multiple proof surfaces
 
-Suede is not a single app. It is an expanding set of products and rails that meet artists at different points in the journey: growth, ownership, launch, payments, distribution, and agentic commerce.
+Suede is not a single app. It is a set of products and services for AI agents, software, search visibility, payments, music and publishing.
 
-- Ownership layer — Suede (https://suedeai.ai/): proof-of-creation, programmable IP, rights, provenance
+- Company — Suede (https://suedeai.ai/): AI agents, custom software, business automation and AI search visibility
 - Agent commerce — Suede Agent Studio (https://suedeai.app/): build and publish AI agents; settled x402 calls route to the builder's wallet
 - AI search visibility — Suede GEO (https://suedeai.agency/): full-stack generative engine optimization, dated captures, repaired pages
 - Learning path — GuitarHub (https://guitarhub.org/): a structured route from first chord to real playing ability
@@ -148,11 +148,9 @@ Contract modules and the public registry are distinct surfaces. The Base contrac
 
 ## Proof of execution
 
-The breadth matters because the creative industry will not be rebuilt by one feature. Suede is connecting the surfaces that artists and rights holders need to create, grow, own, launch, and earn.
-
 | Surface         | URL                                  | What it does                                                                                |
 |-----------------|--------------------------------------|---------------------------------------------------------------------------------------------|
-| Suede        | https://suedeai.ai/                  | Ownership infrastructure for proof-of-creation, programmable IP, creator rights, provenance |
+| Suede        | https://suedeai.ai/                  | AI engineering and digital marketing: AI agents, software, automation, AI search visibility |
 | Agent Studio    | https://suedeai.app/           | Build and publish AI agents; settled x402 calls route to the builder's wallet               |
 | Suede GEO       | https://suedeai.agency/             | Full-stack generative engine optimization: captures, repaired pages, a record engines quote |
 | GuitarHub       | https://guitarhub.org/               | A structured path from first chord to real playing ability                                  |
@@ -416,15 +414,7 @@ On-page SEO covers what is on the page: one intent per page, a specific title ta
 
 ### What is Suede?
 
-Suede builds creative software and agent-native media tools for musicians, artists, producers, and creative teams. Its public IP Registry preserves provenance records; paid agent services generate music, video, and images.
-
-### What does "proof of creation" actually mean?
-
-A proof-of-creation record stores a file fingerprint, a wallet-signed creator claim, contributor metadata, and a timestamp. The record is public evidence to review; it does not independently establish authorship or legal ownership, issue or verify licenses, or route royalties.
-
-### Can Suede protect a voice or likeness from AI cloning?
-
-Suede protects a voice or likeness by putting the creator's ownership record in place before any use: it preserves source files and dated creator claims that a counterparty reviews before licensing a voice or face. Pair the record with documented consent and license terms to authorize each use and route payment.
+Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.
 
 ### How does agentic commerce work on Suede?
 
