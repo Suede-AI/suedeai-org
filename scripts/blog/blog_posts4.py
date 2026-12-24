@@ -219,6 +219,7 @@ P2_X = {
         "Crawling, indexing, clear pages, structured data and trusted sources still decide who gets cited.",
         "For a small business, the same local and service-page work feeds both search results and AI answers.",
     ],
+    "takeaway_links": {"For a small business": "/blog/seo-for-small-business/"},
     "cover": ["SEO        alive", "AI answers  built on the index", "crawl      ok   index   ok", "cited      answer-first pages", "measure    answers + rankings"],
     "top": bars("People are still learning SEO: US monthly searches", [
         ("seo", 74000, "74,000", "seo: 74,000 a month"),

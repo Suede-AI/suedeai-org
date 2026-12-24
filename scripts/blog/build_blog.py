@@ -264,7 +264,10 @@ def compose_body(p):
     return body
 
 def takeaways(p):
-    li = "".join(f"<li>{H.escape(t, quote=False)}</li>" for t in EXTRAS[p["slug"]]["takeaways"])
+    extra = EXTRAS[p["slug"]]
+    li = "".join(f"<li>{H.escape(t, quote=False)}</li>" for t in extra["takeaways"])
+    for phrase, href in extra.get("takeaway_links", {}).items():
+        li = li.replace(phrase, f'<a href="{href}">{phrase}</a>', 1)
     return f'''
         <aside class="takeaways" aria-label="Key takeaways">
           <p class="takeaways__label">Key takeaways</p>
