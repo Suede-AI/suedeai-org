@@ -2,7 +2,7 @@ import json, re, sys, html as H
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from blog_posts import POSTS
-from blog_extras import EXTRAS
+from blog_extras import EXTRAS, panel
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://suedeai.org"
@@ -11,10 +11,12 @@ MODIFIED = "2026-12-11"   # visuals and depth added
 CSSV = "20261211"
 DEFAULT_OG = "https://suedeai.org/assets/img/og-suede.png?v=20261223"
 DEFAULT_OG_ALT = "Suede, an AI engineering and digital marketing company. AI agents, custom software and AI search visibility."
-# Posts edited after MODIFIED (#195 changed their links on 2026-12-13). scripts/sync-lastmod.mjs
-# owns a page's metadata dates (its last commit); this keeps a rebuild writing the dates it wrote,
-# so rebuilding leaves those pages unchanged. Bylines and cards keep MODIFIED.
-POST_MODIFIED = {"what-is-suede-seo": "2026-12-13", "generative-engine-optimization-tools": "2026-12-13"}
+# Keep the dates scripts/sync-lastmod.mjs assigned to each post after link
+# changes. Bylines and cards keep the original editorial update date.
+POST_MODIFIED = dict(re.findall(
+    r"<loc>https://suedeai\.org/blog/([^/]+)/</loc>\s*<lastmod>([^<]+)</lastmod>",
+    (ROOT / "sitemap.xml").read_text(),
+))
 from blog_posts3 import NEW_POSTS, NEW_EXTRAS, RETUNE
 for _p in POSTS:
     _r = RETUNE.get(_p["slug"])
@@ -23,8 +25,13 @@ for _p in POSTS:
         q, ans = _r["faq"]
         if q not in [f[0] for f in _p["faq"]]:
             _p["faq"] = list(_p["faq"]) + [(q, ans)]
-            i = _p["body"].rfind("</section>")
-            _p["body"] = _p["body"][:i] + f"  <h3>{q}</h3>\n          <p>{ans}</p>\n        " + _p["body"][i:]
+            body = _p["body"]
+            start = body.find('<section class="panel faq-block"')
+            if start == -1:
+                _p["body"] += panel(q, f"<p>{ans}</p>")
+            else:
+                i = body.index("</section>", start)
+                _p["body"] = body[:i] + f"  <h3>{q}</h3>\n          <p>{ans}</p>\n        " + body[i:]
     _p["body"] = _p["body"].replace("CPU slowdown,.", "CPU slowdown.")
 from blog_posts4 import NEW_POSTS4, NEW_EXTRAS4
 from blog_posts5 import NEW_POSTS5, NEW_EXTRAS5

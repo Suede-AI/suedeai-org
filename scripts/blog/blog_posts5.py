@@ -1,5 +1,5 @@
 """Round 6: E-E-A-T, local SEO and zero-click search, chosen from Keywords Everywhere data (December 11, 2026)."""
-from blog_posts import a, AGENCY, BOOK
+from blog_posts import a, ASSESSMENT, BOOK
 from blog_extras import panel, mistakes
 from viz import *
 from blog_posts3 import faq_section, KE_NOTE, GSC_GENAI
@@ -75,7 +75,7 @@ P1 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO builds author profiles, entity records and markup that show E-E-A-T, earns the outside mentions that confirm it, and measures whether Google, ChatGPT and Perplexity cite you. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO builds author profiles, entity records and markup that show E-E-A-T, earns the outside mentions that confirm it, and measures whether Google, ChatGPT and Perplexity cite you. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("E-E-A-T questions", P1_FAQ)}""",
     "faq": P1_FAQ,
 }
@@ -202,7 +202,7 @@ P2 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO fixes Business Profiles, listings, location pages and markup, earns the local reviews and directory placements that build prominence, and measures your local answers in Google, ChatGPT and Perplexity. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO fixes Business Profiles, listings, location pages and markup, earns the local reviews and directory placements that build prominence, and measures your local answers in Google, ChatGPT and Perplexity. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("Local SEO questions", P2_FAQ)}""",
     "faq": P2_FAQ,
     "howto": [
@@ -327,7 +327,7 @@ P3 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO measures the answers your buyers see, gets your business named in them, and reports visibility alongside clicks, on the same questions every month. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO measures the answers your buyers see, gets your business named in them, and reports visibility alongside clicks, on the same questions every month. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("Zero-click search questions", P3_FAQ)}""",
     "faq": P3_FAQ,
 }

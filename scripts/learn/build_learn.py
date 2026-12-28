@@ -143,13 +143,13 @@ def stack_tables(body):
     return re.sub(r'<table class="cmp">.*?</table>', fix, body, flags=re.S)
 
 
-def head(title, desc, url, keywords, og_type, ld_blocks, article=False, published=PUBLISHED):
+def head(title, desc, url, keywords, og_type, ld_blocks, article=False, published=PUBLISHED, modified=MODIFIED):
     article_meta = ""
     if article:
         article_meta = f'''
   <meta property="article:author" content="Jason Colapietro">
   <meta property="article:published_time" content="{published}T00:00:00Z">
-  <meta property="article:modified_time" content="{MODIFIED}T00:00:00Z">
+  <meta property="article:modified_time" content="{modified}T00:00:00Z">
   <meta property="article:section" content="Learn">'''
     lds = "\n".join(f'  <script type="application/ld+json">\n  {json.dumps(b, ensure_ascii=False)}\n  </script>' for b in ld_blocks)
     return f'''<!DOCTYPE html>
@@ -323,13 +323,15 @@ def curly(text):
 def build_page(p):
     p = dict(p, faq=[(curly(q), curly(a)) for q, a in p["faq"]])
     url = f"{SITE}/learn/{p['slug']}/"
+    # Link repairs update the page metadata independently of editorial review dates.
+    modified = p.get("modified", MODIFIED)
     body = add_h2_ids(stack_tables(p["body"]))
     faq = faq_block(p)
     wc = words(p["lede"] + body + faq)
     minutes = max(1, round(wc / 230))
     article = {"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["description"],
                "mainEntityOfPage": url, "url": url, "image": OG_IMAGE, "author": AUTHOR, "publisher": PUBLISHER,
-               "datePublished": p.get("published", PUBLISHED), "dateModified": MODIFIED, "inLanguage": "en-US", "wordCount": wc,
+               "datePublished": p.get("published", PUBLISHED), "dateModified": modified, "inLanguage": "en-US", "wordCount": wc,
                "timeRequired": f"PT{minutes}M", "keywords": p["keywords"],
                "citation": [u for _, u in p["sources"]],
                "isPartOf": {"@type": "CollectionPage", "@id": HUB_URL + "#webpage", "name": "Suede Learn", "url": HUB_URL}}
@@ -340,7 +342,7 @@ def build_page(p):
         blocks.append({"@context": "https://schema.org", "@type": "HowTo", "name": p["h1"], "image": OG_IMAGE, "step": [
             {"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate(p["howto"])]})
     out = head(p["title"], p["description"], url, p["keywords"], "article", blocks, article=True,
-               published=p.get("published", PUBLISHED))
+               published=p.get("published", PUBLISHED), modified=modified)
     out += hero(p, short(p), minutes)
     full_body = body + faq + sources_block(p) + related_block(p)
     out += f'''    <div class="page-layout">
@@ -514,14 +516,16 @@ def llms_blocks():
 
 
 def sitemap_entries():
-    urls = [("learn/", "0.8")] + [(f"learn/{s}/", "0.7") for s in ORDER] + [("learn/glossary/", "0.7")]
+    urls = [("learn/", "0.8", MODIFIED)]
+    urls += [(f"learn/{s}/", "0.7", BYSLUG[s].get("modified", MODIFIED)) for s in ORDER]
+    urls.append(("learn/glossary/", "0.7", MODIFIED))
     return "".join(f'''  <url>
     <loc>{SITE}/{u}</loc>
-    <lastmod>{MODIFIED}</lastmod>
+    <lastmod>{modified}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>{pr}</priority>
   </url>
-''' for u, pr in urls)
+''' for u, pr, modified in urls)
 
 
 if __name__ == "__main__":

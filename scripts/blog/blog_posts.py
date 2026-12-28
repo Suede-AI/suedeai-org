@@ -1,6 +1,7 @@
 """Blog post content for suedeai.org/blog/. Each body is HTML that sits inside .content-stack."""
 
 AGENCY = "https://suedeai.agency/"
+ASSESSMENT = "https://suedeai.agency/assessment#request"
 FULLSTACK = "https://suedeai.agency/full-stack-geo"
 MONITOR = "https://suedeai.agency/compare/monitoring-tools"
 INDEX = "https://suedeai.ai/blog/ai-crawler-access-index"
@@ -44,7 +45,7 @@ POSTS = [
         </article>
         <article class="panel">
           <h2>How an engagement starts</h2>
-          <p>It starts with a free assessment. Send the site and the service you want to grow, and within three business days Suede SEO returns a dated baseline of the answers buyers see, the competitors those answers name and a prioritized fix list. From there a client chooses a thirty-day implementation sprint for a defined set of repairs or a monthly retainer for ongoing measurement and delivery. {a(AGENCY, "Request the assessment on suedeai.agency")}.</p>
+          <p>It starts with a free assessment. Send the site and the service you want to grow, and within three business days Suede SEO returns a dated baseline of the answers buyers see, the competitors those answers name and a prioritized fix list. From there a client chooses a thirty-day implementation sprint for a defined set of repairs or a monthly retainer for ongoing measurement and delivery. {a(ASSESSMENT, "Request the assessment on suedeai.agency")}.</p>
         </article>
         <article class="panel">
           <h2>A managed service, beside the tools</h2>
@@ -579,7 +580,7 @@ POSTS += [
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Entity and schema alignment is the second layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: an entity record of every public source and validated JSON-LD on live pages. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Entity and schema alignment is the second layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: an entity record of every public source and validated JSON-LD on live pages. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>
         <section class="panel faq-block" aria-labelledby="faq-title">
           <h2 id="faq-title">Entity SEO questions</h2>
@@ -719,7 +720,7 @@ POSTS += [
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Technical SEO is the fifth layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: indexing, canonical conflicts, redirects, rendering and internal links, each fix shipped with a before-and-after readback of the live page. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Technical SEO is the fifth layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: indexing, canonical conflicts, redirects, rendering and internal links, each fix shipped with a before-and-after readback of the live page. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>
         <section class="panel faq-block" aria-labelledby="faq-title">
           <h2 id="faq-title">Technical SEO questions</h2>
@@ -776,7 +777,7 @@ POSTS += [
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Digital PR and off-site evidence is the fourth layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: pitch material, a sourced outlet list and the earned or corrected records. {a(AGENCY, "Request the free assessment on suedeai.agency")} to see which sources the engines cite in your category today.</p>
+          <p>Digital PR and off-site evidence is the fourth layer of {a(FULLSTACK, "Suede SEO’s full-stack GEO")}: pitch material, a sourced outlet list and the earned or corrected records. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")} to see which sources the engines cite in your category today.</p>
         </article>
         <section class="panel faq-block" aria-labelledby="faq-title">
           <h2 id="faq-title">Digital PR questions</h2>

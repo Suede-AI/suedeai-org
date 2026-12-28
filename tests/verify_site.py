@@ -1,5 +1,6 @@
 from pathlib import Path
 from html import unescape as html_unescape
+from html.parser import HTMLParser
 import hashlib
 import re
 import sys
@@ -400,7 +401,34 @@ def faq_question_names(node: dict) -> list[str]:
     return names
 
 
-def assert_schema_is_rendered(file_name: str, html_text: str, failures: list[str]) -> None:
+class PageMarkup(HTMLParser):
+    """Parse real tags. A literal <h3> inside a broken end tag is not a heading."""
+
+    def __init__(self):
+        super().__init__()
+        self.headings = []
+        self.links = []
+        self.open_tags = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {"h2", "h3", "h4", "a"}:
+            self.open_tags.append((tag, dict(attrs).get("href"), []))
+
+    def handle_data(self, data):
+        for _, _, text in self.open_tags:
+            text.append(data)
+
+    def handle_endtag(self, tag):
+        if self.open_tags and self.open_tags[-1][0] == tag:
+            _, href, parts = self.open_tags.pop()
+            text = " ".join("".join(parts).split())
+            if tag == "a":
+                self.links.append((text, href))
+            else:
+                self.headings.append(text)
+
+
+def assert_schema_is_rendered(file_name: str, html_text: str, markup: PageMarkup, failures: list[str]) -> None:
     """Structured data has to be backed by the visible page.
 
     A BreadcrumbList with no rendered trail, or a FAQPage whose questions are
@@ -433,14 +461,8 @@ def assert_schema_is_rendered(file_name: str, html_text: str, failures: list[str
 
         if node_has_type(node, "FAQPage"):
             declared = faq_question_names(node)
-            headings = [
-                strip_markup(match)
-                for match in re.findall(
-                    r"<h[2-4]\b[^>]*>(.*?)</h[2-4]>", html_text, re.IGNORECASE | re.DOTALL
-                )
-            ]
             for name in declared:
-                if name not in headings:
+                if name not in markup.headings:
                     failures.append(
                         f"{file_name}: FAQPage question '{name}' is not rendered as a heading"
                     )
@@ -627,7 +649,14 @@ def main() -> int:
         assert_regex(file_name, html, h1_pattern, failures, flags=h1_flags)
         assert_contains(file_name, html, 'type="application/ld+json"', failures)
         assert_contains(file_name, html, MAIN_SITE_URL, failures)
-        assert_schema_is_rendered(file_name, html, failures)
+        markup = PageMarkup()
+        markup.feed(html)
+        markup.close()
+        assert_schema_is_rendered(file_name, html, markup, failures)
+        for text, href in markup.links:
+            if re.match(r"^(Request|Get) (the )?(free )?assessment\b", text, re.I):
+                if href != "https://suedeai.agency/assessment#request":
+                    failures.append(f"{file_name}: '{text}' should open the assessment form, got {href}")
 
     founder_path = ROOT / "jason-colapietro" / "index.html"
     if founder_path.exists():
