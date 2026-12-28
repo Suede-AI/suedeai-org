@@ -610,8 +610,17 @@ Admitted to Stripe Startups
 Suede was admitted to Stripe Startups in July 2026, alongside the ongoing Google Cloud relationship and the company’s work on creative software and agent commerce.
 Program admission record: https://suedeai.ai/seo/evidence#credentials
 
-32 course credentials and 17 Microsoft Learn training achievements
-Jason Colapietro holds 12 Claude Academy / Anthropic completion badges, including Claude Platform 101, Claude with Amazon Bedrock and Claude on Google Cloud; five Semrush Academy certificates; HubSpot Academy AEO Fundamentals certification; two Google Skills completion badges; Databricks Academy Generative AI Fundamentals accreditation; five IBM SkillsBuild digital credentials, including Craft Precise Prompts for AI Models and Build an AI Agent; three Cisco Networking Academy course badges; IBM’s Designing Enterprise Solutions and Integration Patterns course certificate on Coursera; and Hugging Face’s Fundamentals of Agents certificate (90%). His Microsoft Learn record includes 15 module badges and two learning-path trophies: Develop AI agents on Azure and Develop generative AI apps in Azure. AWS Skill Builder records his Amazon Bedrock Getting Started course completion certificate, issued October 21, 2026. Google GEAR program membership is recorded separately.
+39 course credentials and 17 Microsoft Learn training achievements
+Jason Colapietro holds 12 Claude Academy / Anthropic completion badges, including Claude Platform 101, Claude with Amazon Bedrock and Claude on Google Cloud; five Semrush Academy certificates; HubSpot Academy AEO Fundamentals certification; two Google Skills completion badges; Databricks Academy Generative AI Fundamentals accreditation; five IBM SkillsBuild digital credentials, including Craft Precise Prompts for AI Models and Build an AI Agent; three Cisco Networking Academy course badges; and Hugging Face’s Fundamentals of Agents certificate (90%). Eight Coursera course certificates from IBM, Johns Hopkins University and Microsoft, issued December 19–26, 2026, cover enterprise AI discovery and integration, healthcare IT, patient safety and systems automation. His Microsoft Learn record includes 15 module badges and two learning-path trophies: Develop AI agents on Azure and Develop generative AI apps in Azure. AWS Skill Builder records his Amazon Bedrock Getting Started course completion certificate, issued October 21, 2026. Google GEAR program membership is recorded separately.
+All course certificates and issuer links: https://suedeai.ai/founder#training-credentials
+Health Information Technology Fundamentals (Johns Hopkins University via Coursera): https://coursera.org/verify/2LPD0QXUWO4C
+The Critical Role of IT Support Staff in Healthcare (Johns Hopkins University via Coursera): https://coursera.org/verify/JA8FD4RCH6DU
+Operations and Patient Safety for Healthcare IT Staff (Johns Hopkins University via Coursera): https://coursera.org/verify/WPCZKNY4R5WY
+Technical Discovery and Requirements for Enterprise AI (IBM via Coursera): https://coursera.org/verify/VBNWOUJRQKZ1
+Designing Enterprise Solutions and Integration Patterns (IBM via Coursera): https://coursera.org/verify/5XNMFHH0CM6G
+Launch Your Healthcare Technology Career (Microsoft via Coursera): https://coursera.org/verify/FRPDL5HGTHST
+Healthcare Systems Integration & Automation (Microsoft via Coursera): https://coursera.org/verify/R2PUWOM2SRH7
+Build Healthcare Capstone Project (Microsoft via Coursera): https://coursera.org/verify/SJDBHEW9SZP2
 All issued credentials and module records: https://suedeai.ai/seo/evidence#training-credentials
 Claude with Amazon Bedrock badge: https://academy.claude.com/verify/c0c651d603539277db22af92ad025031
 Claude on Google Cloud badge: https://academy.claude.com/verify/2de1c5e87909f732f034bf766a1072e1
