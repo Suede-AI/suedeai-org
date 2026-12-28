@@ -14,6 +14,7 @@ test("committed learn/ pages match what scripts/learn/build_learn.py builds", ()
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "learn-build-"));
   try {
     fs.cpSync(path.join(root, "scripts/learn"), path.join(tmp, "scripts/learn"), { recursive: true });
+    fs.copyFileSync(path.join(root, "scripts/reading_links.py"), path.join(tmp, "scripts/reading_links.py"));
     fs.cpSync(path.join(root, "proof-of-creation"), path.join(tmp, "proof-of-creation"), { recursive: true });
     execFileSync("python3", ["-B", path.join(tmp, "scripts/learn/build_learn.py")], { stdio: "pipe" });
     const pages = fs.readdirSync(path.join(tmp, "learn"), { recursive: true }).filter((file) => file.endsWith(".html"));
