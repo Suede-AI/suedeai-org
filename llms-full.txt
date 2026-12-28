@@ -630,7 +630,7 @@ Hugging Face Fundamentals of Agents certificate: https://huggingface.co/datasets
 Develop AI agents on Azure trophy: https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/fe8w79dx
 Develop generative AI apps in Azure trophy: https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/y4nfmner
 AWS public Skills Profile: https://skillsprofile.skillbuilder.aws/user/jasoncolapietro/certification-badges
-AWS Bedrock course completion record: https://suedeai.ai/seo/assets/credentials/aws-bedrock-completion.png
+AWS Bedrock course completion record: https://suedeai.ai/seo/assets/credentials/aws-bedrock-completion.jpg
 
 Accepted into Anthropic’s Claude Startups program
 Suede was accepted into Anthropic’s Claude Startups program (October 2026).

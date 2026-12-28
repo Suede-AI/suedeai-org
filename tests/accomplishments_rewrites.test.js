@@ -85,3 +85,11 @@ test('the rewrites reach the founder page only', () => {
   }
   assert.ok(homeHtml.includes(esc(byId['open-source'].body)), 'homepage keeps the record text');
 });
+
+test('the Bedrock completion record links directly to its JPEG across reading surfaces', () => {
+  for (const file of ['content/accomplishments.json', 'index.html', 'jason-colapietro/index.html', 'llms-full.txt']) {
+    const source = read(file);
+    assert.ok(source.includes('https://suedeai.ai/seo/assets/credentials/aws-bedrock-completion.jpg'), file);
+    assert.ok(!source.includes('aws-bedrock-completion.png'), file);
+  }
+});
