@@ -1,5 +1,5 @@
 """Round 4: three posts built on Keywords Everywhere data (low-competition terms), plus keyword retuning for the first eleven."""
-from blog_posts import a, AGENCY, FULLSTACK, MONITOR, INDEX, BOOK
+from blog_posts import a, AGENCY, ASSESSMENT, FULLSTACK, MONITOR, INDEX, BOOK
 from blog_extras import panel, mistakes
 from viz import *
 
@@ -12,7 +12,6 @@ RICH = "https://search.google.com/test/rich-results"
 SCHEMA_VAL = "https://validator.schema.org/"
 FREE_AUDIT = "https://suedeai.agency/audit"
 EXT = "https://chromewebstore.google.com/detail/suede-ai-visibility-%E2%80%94-seo/hekigfiohpacglhcaiidnbphejpihaki"
-ASSESS = "https://suedeai.agency/"
 KE_NOTE = "Average monthly US searches from Google Keyword Planner data, pulled through Keywords Everywhere on December 11, 2026."
 
 
@@ -87,7 +86,7 @@ P1 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO measures the Google AI Overviews, AI Mode, ChatGPT and Perplexity answers your buyers see, then ships the fixes into your site and measures again on the same questions. {a(AGENCY, "Request the free assessment on suedeai.agency")}: a dated baseline and a prioritized fix list within three business days.</p>
+          <p>Suede SEO measures the Google AI Overviews, AI Mode, ChatGPT and Perplexity answers your buyers see, then ships the fixes into your site and measures again on the same questions. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}: a dated baseline and a prioritized fix list within three business days.</p>
         </article>{faq_section("Google AI Overviews questions", P1_FAQ)}""",
     "faq": P1_FAQ,
     "howto": [
@@ -231,7 +230,7 @@ P2 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO runs the measurement, makes the changes in your repository or CMS, handles the third-party record and measures again on the same prompts. It works alongside a tracker if you already use one. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO runs the measurement, makes the changes in your repository or CMS, handles the third-party record and measures again on the same prompts. It works alongside a tracker if you already use one. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("GEO tool questions", P2_FAQ)}""",
     "faq": P2_FAQ,
 }

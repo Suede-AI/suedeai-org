@@ -343,6 +343,7 @@ app.listen(4021);</code></pre>
     # ------------------------------------------------------------------
     {
         "slug": "prepare-store-for-ai-shopping-agents",
+        "modified": "2026-12-28",
         "published": "2026-12-22",
         "checked": "2026-12-22",
         "sources_note": SOURCES_NOTE,
@@ -487,7 +488,7 @@ app.listen(4021);</code></pre>
           </ol>
           <p>Suede SEO measures the product answers your buyers see in ChatGPT, Perplexity and Google’s AI features, ships the crawler, markup and page fixes into your store, and measures again on the same questions.</p>
           <div class="button-row">
-            <a class="button button--primary" href="https://suedeai.agency/">Get the free assessment</a>
+            <a class="button button--primary" href="https://suedeai.agency/assessment#request">Get the free assessment</a>
             <a class="button button--secondary" href="/contact/">Talk to Suede</a>
           </div>
         </article>""",

@@ -1,5 +1,5 @@
 """Round 7: small business SEO, Google Search Console and on-page SEO, chosen from Keywords Everywhere data (December 11, 2026)."""
-from blog_posts import a, AGENCY, BOOK
+from blog_posts import a, ASSESSMENT, BOOK
 from blog_extras import panel, mistakes
 from viz import *
 from blog_posts3 import faq_section, KE_NOTE, GSC_GENAI, BING_AI
@@ -100,7 +100,7 @@ P1 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO runs SEO, GEO and AEO for small businesses as one engagement: Business Profile, website fixes, pages, listings, reviews and the outside mentions that get you named in AI answers. Suede is ranked #1 among Palm Beach County companies in {a(MANIFEST, "The Manifest’s")} AI Deployment directory (October 31, 2026). {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO runs SEO, GEO and AEO for small businesses as one engagement: Business Profile, website fixes, pages, listings, reviews and the outside mentions that get you named in AI answers. Suede is ranked #1 among Palm Beach County companies in {a(MANIFEST, "The Manifest’s")} AI Deployment directory (October 31, 2026). {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("Small business SEO questions", P1_FAQ)}""",
     "faq": P1_FAQ,
     "howto": [
@@ -243,7 +243,7 @@ P2 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO sets up Search Console and Bing Webmaster Tools, fixes what the indexing reports flag, and reports monthly on clicks, impressions and AI answers for the same buyer questions. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO sets up Search Console and Bing Webmaster Tools, fixes what the indexing reports flag, and reports monthly on clicks, impressions and AI answers for the same buyer questions. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("Google Search Console questions", P2_FAQ)}""",
     "faq": P2_FAQ,
     "howto": [
@@ -399,7 +399,7 @@ P3 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO audits every page against this checklist, rewrites titles, descriptions and answers, adds the markup, and ships the fixes into your site, then tracks the results in Google and in AI answers. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO audits every page against this checklist, rewrites titles, descriptions and answers, adds the markup, and ships the fixes into your site, then tracks the results in Google and in AI answers. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("On-page SEO questions", P3_FAQ)}""",
     "faq": P3_FAQ,
     "howto": [

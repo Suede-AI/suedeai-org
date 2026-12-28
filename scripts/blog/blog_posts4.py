@@ -1,5 +1,5 @@
 """Round 5: three posts on low-competition opportunities found with Keywords Everywhere (December 11, 2026)."""
-from blog_posts import a, AGENCY, FULLSTACK, INDEX
+from blog_posts import a, ASSESSMENT, FULLSTACK, INDEX
 from blog_extras import panel, mistakes
 from viz import *
 from blog_posts3 import faq_section, GOOGLE_AI, KE_NOTE
@@ -78,7 +78,7 @@ P1 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO measures the product answers your buyers see in ChatGPT, Perplexity and Google’s AI features, ships the crawler, markup and page fixes into your store, and measures again on the same questions. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO measures the product answers your buyers see in ChatGPT, Perplexity and Google’s AI features, ships the crawler, markup and page fixes into your store, and measures again on the same questions. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("ChatGPT shopping questions", P1_FAQ)}""",
     "faq": P1_FAQ,
     "howto": [
@@ -207,7 +207,7 @@ P2 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO runs SEO, AEO and GEO as one engagement: it measures the answers your buyers see, ships the fixes into your site and the sources engines cite, and measures again on the same questions. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO runs SEO, AEO and GEO as one engagement: it measures the answers your buyers see, ships the fixes into your site and the sources engines cite, and measures again on the same questions. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("Is SEO dead? Questions", P2_FAQ)}""",
     "faq": P2_FAQ,
 }
@@ -322,7 +322,7 @@ P3 = {
         </article>
         <article class="panel">
           <h2>Have it done for you</h2>
-          <p>Suede SEO builds citable pages from your own data and expertise, ships them with matching markup, and measures whether Google, ChatGPT and Perplexity quote them. {a(AGENCY, "Request the free assessment on suedeai.agency")}.</p>
+          <p>Suede SEO builds citable pages from your own data and expertise, ships them with matching markup, and measures whether Google, ChatGPT and Perplexity quote them. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
         </article>{faq_section("AI-generated content questions", P3_FAQ)}""",
     "faq": P3_FAQ,
     "howto": [
