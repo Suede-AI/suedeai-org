@@ -1,6 +1,7 @@
 import json, re, sys, html as H
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path[:0] = [str(Path(__file__).parent), str(Path(__file__).resolve().parents[1])]
+from reading_links import tag_assessment
 from blog_posts import POSTS
 from blog_extras import EXTRAS, panel
 
@@ -258,7 +259,7 @@ def related(p):
 
 def compose_body(p):
     x = EXTRAS[p["slug"]]
-    body = p["body"]
+    body = tag_assessment(p["body"], "blog", p["slug"])
     for h2text, html in x.get("after", {}).items():
         body = insert_after_h2(body, h2text, html)
     if x.get("deep"):

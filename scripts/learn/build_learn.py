@@ -18,7 +18,8 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path[:0] = [str(Path(__file__).parent), str(Path(__file__).resolve().parents[1])]
+from reading_links import tag_assessment
 from learn_pages_a import PAGES_A
 from learn_pages_b import PAGES_B
 from learn_pages_c import PAGES_C
@@ -325,7 +326,8 @@ def build_page(p):
     url = f"{SITE}/learn/{p['slug']}/"
     # Link repairs update the page metadata independently of editorial review dates.
     modified = p.get("modified", MODIFIED)
-    body = add_h2_ids(stack_tables(p["body"]))
+    body = tag_assessment(p["body"], "learn", p["slug"])
+    body = add_h2_ids(stack_tables(body))
     faq = faq_block(p)
     wc = words(p["lede"] + body + faq)
     minutes = max(1, round(wc / 230))

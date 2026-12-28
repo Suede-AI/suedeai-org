@@ -265,6 +265,27 @@ PAGES = {
     "learn/glossary/index.html": "/learn/glossary/",
 }
 
+# These are the articles with an explicit request action. Keep this list
+# independent of the generators so a missing link cannot pass unnoticed.
+ASSESSMENT_ROUTES = {
+    "/blog/ai-generated-content-seo/",
+    "/blog/chatgpt-shopping/",
+    "/blog/digital-pr-for-geo/",
+    "/blog/entity-seo-for-small-businesses/",
+    "/blog/generative-engine-optimization-tools/",
+    "/blog/google-search-console-guide/",
+    "/blog/how-to-appear-in-google-ai-overviews/",
+    "/blog/is-seo-dead/",
+    "/blog/local-seo-google-business-profile/",
+    "/blog/on-page-seo-checklist/",
+    "/blog/seo-for-small-business/",
+    "/blog/technical-seo-for-ai-search/",
+    "/blog/what-is-e-e-a-t/",
+    "/blog/what-is-suede-seo/",
+    "/blog/zero-click-search/",
+    "/learn/prepare-store-for-ai-shopping-agents/",
+}
+
 PREVIEW_PDF_PATH = "/assets/files/stake-your-claim-condensed-preview.pdf"
 
 
@@ -592,6 +613,9 @@ def main() -> int:
     h1_pattern = r"<h1\b[^>]*>.*?</h1>"
     h1_flags = re.IGNORECASE | re.DOTALL
 
+    for missing in sorted(ASSESSMENT_ROUTES - set(PAGES.values())):
+        failures.append(f"{missing}: assessment source missing from page checks")
+
     for file_name, route in PAGES.items():
         path = ROOT / file_name
         if not path.exists():
@@ -653,10 +677,25 @@ def main() -> int:
         markup.feed(html)
         markup.close()
         assert_schema_is_rendered(file_name, html, markup, failures)
-        for text, href in markup.links:
-            if re.match(r"^(Request|Get) (the )?(free )?assessment\b", text, re.I):
-                if href != "https://suedeai.agency/assessment#request":
-                    failures.append(f"{file_name}: '{text}' should open the assessment form, got {href}")
+        requests = [
+            href for text, href in markup.links
+            if re.match(r"^(Request|Get) (the )?(free )?assessment\b", text, re.I)
+        ]
+        assessment = "https://suedeai.agency/assessment"
+        destinations = [href for _, href in markup.links if href and href.startswith(assessment)]
+        expected = []
+        if route in ASSESSMENT_ROUTES:
+            article = route.strip("/").replace("/", "-")
+            expected = [
+                f"{assessment}?utm_source=suedeai.org&utm_medium=referral"
+                f"&utm_campaign=reading-assessment&utm_content={article}#request"
+            ]
+            encoded = expected[0].replace("&", "&amp;")
+            assert_contains(file_name, html, f'href="{encoded}"', failures)
+        if requests != expected or destinations != expected:
+            failures.append(
+                f"{file_name}: expected assessment requests {expected}, got {requests} with destinations {destinations}"
+            )
 
     founder_path = ROOT / "jason-colapietro" / "index.html"
     if founder_path.exists():
