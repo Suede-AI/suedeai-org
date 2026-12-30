@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-06",
+  "updated": "2026-12-30",
   "source": "https://suedeai.ai/seo/evidence",
   "title": "Accomplishments, with the record behind them.",
   "intro": "The work and recognition of Jason Colapietro and Suede: businesses built, software shipped, books published, and contributions accepted. Each entry links to the underlying record.",
@@ -311,7 +311,7 @@
       "category": "Products",
       "date": "Portfolio record · September 2026",
       "title": "More than 30 sites, and a published app family",
-      "body": "Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Twelve apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
+      "body": "Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Fourteen apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
       "links": [
         {
           "label": "Explore the product estate",
@@ -338,17 +338,37 @@
     {
       "id": "android-chrome",
       "category": "Products",
-      "date": "Listings verified November 6, 2026",
-      "title": "100+ apps built; 22 live store listings (12 App Store, 8 Google Play, 2 Chrome extensions)",
-      "body": "Jason Colapietro has built more than 100 apps. 22 are live in public stores: 12 on the Apple App Store, 8 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix and Suede Studio Muse. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.",
+      "date": "Listings verified December 30, 2026",
+      "title": "100+ apps built; 27 live store listings (14 App Store, 11 Google Play, 2 Chrome extensions)",
+      "body": "Jason Colapietro has built more than 100 apps. 27 are live in public stores: 14 on the Apple App Store, 11 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix, Suede Studio Muse, Suede Strength, Voice Teleprompter for Videos, Jupiter Social Magazine, Mochi Tape and Suede Soundcheck. Google Play also carries RigSheet. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.",
       "links": [
         {
           "label": "All apps: complete iOS, Android and Chrome catalog",
           "url": "https://jasoncolapietro.com/apps/"
         },
         {
-          "label": "Jason Colapietro on the App Store (9 apps)",
+          "label": "Jason Colapietro on the App Store (14 apps)",
           "url": "https://apps.apple.com/us/developer/jason-colapietro/id1895958699"
+        },
+        {
+          "label": "Mochi Tape – Music Sampler",
+          "url": "https://play.google.com/store/apps/details?id=ai.suede.factory.mochitape"
+        },
+        {
+          "label": "Suede Soundcheck: Guitar Riffs",
+          "url": "https://play.google.com/store/apps/details?id=ai.suede.soundcheck"
+        },
+        {
+          "label": "RigSheet: Guitar Tone Settings",
+          "url": "https://play.google.com/store/apps/details?id=ai.suede.rigsheet"
+        },
+        {
+          "label": "Voice Teleprompter for Video",
+          "url": "https://play.google.com/store/apps/details?id=ai.suede.eyeline"
+        },
+        {
+          "label": "Jupiter Social Magazine",
+          "url": "https://play.google.com/store/apps/details?id=com.jupitersocialfl.magazine"
         },
         {
           "label": "Suede: AI Music Generator",
@@ -359,7 +379,7 @@
           "url": "https://play.google.com/store/apps/details?id=ai.suede.social"
         },
         {
-          "label": "Suede Voice: Vocal Range Test",
+          "label": "Suede Voice: Singing Coach",
           "url": "https://play.google.com/store/apps/details?id=ai.suedeai.suedevoice"
         },
         {
@@ -367,7 +387,7 @@
           "url": "https://play.google.com/store/apps/details?id=ai.suede.fretpulse"
         },
         {
-          "label": "Suede AI Agents: Directory",
+          "label": "Suede Agent Studio: Follow-ups",
           "url": "https://play.google.com/store/apps/details?id=ai.suede.agents"
         },
         {
@@ -710,9 +730,9 @@
     {
       "id": "identity-records",
       "category": "Records",
-      "date": "Confirmed August 6, 2026",
+      "date": "Confirmed August 6, 2026; Apple developer page December 30, 2026",
       "title": "Wikidata and Crunchbase entries, plus an Apple-hosted developer page",
-      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing twelve shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
+      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing fourteen shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
       "links": [
         {
           "label": "Wikidata Q140235755",

@@ -26,7 +26,7 @@ What Suede does, in order:
 - [Forward-deployed engineering and fractional Chief AI Officer](https://suedeai.ai/forward-deployed-engineer): Founder-led: Jason Colapietro inside your operation, or leading your AI program. Fractional Chief AI Officer: https://suedeai.ai/fractional-chief-ai-officer
 - [AI search visibility](https://suedeai.agency/): Suede SEO, the GEO, AEO and SEO practice at suedeai.agency. Its library of guides and research is at https://suedeai.agency/resources
 - [Music and creator software](https://suedeai.ai/music): A separate product line of music and creator apps.
-- Engineering projects (https://suedeai.org/#engineering): websites, web apps, APIs, payment integrations, iOS apps and AI agents, built in the client's own repository and stack, with tests and code review before release. Jason Colapietro builds and runs more than 20 live software surfaces; he has built more than 100 apps, 22 of them live in public stores (12 on the Apple App Store, 8 on Google Play and 2 Chrome Web Store extensions), and has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, including Jest, Adobe React Spectrum, Backstage and Hardhat. Start at https://suedeai.org/contact/ or https://suedeai.org/book-a-call/
+- Engineering projects (https://suedeai.org/#engineering): websites, web apps, APIs, payment integrations, iOS apps and AI agents, built in the client's own repository and stack, with tests and code review before release. Jason Colapietro builds and runs more than 20 live software surfaces; he has built more than 100 apps, 27 of them live in public stores (14 on the Apple App Store, 11 on Google Play and 2 Chrome Web Store extensions), and has 63 pull requests merged across 54 external repositories (41 substantive contributions), plus 1 public Linux kernel contribution, including Jest, Adobe React Spectrum, Backstage and Hardhat. Start at https://suedeai.org/contact/ or https://suedeai.org/book-a-call/
 - Company home: https://suedeai.ai/ ; Suede SEO practice home: https://suedeai.agency/
 
 ## Suede services
@@ -576,22 +576,27 @@ The Signal Chain at guitar.solutions: https://guitar.solutions
 The Screenshot, source edition: https://github.com/JasonColapietro/suede-geo-book
 
 More than 30 sites, and a published app family
-Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Twelve apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.
+Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Fourteen apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.
 Explore the product estate: https://hub.suedeai.ai/
 Apple developer catalog: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
 Company portfolio: https://jcinvestmentgroup.ventures/portfolio
 The estate, entity by entity: https://map.suedeai.ai
 jasoncolapietro.com: https://jasoncolapietro.com
 
-100+ apps built; 22 live store listings (12 App Store, 8 Google Play, 2 Chrome extensions)
-Jason Colapietro has built more than 100 apps. 22 are live in public stores: 12 on the Apple App Store, 8 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix and Suede Studio Muse. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.
+100+ apps built; 27 live store listings (14 App Store, 11 Google Play, 2 Chrome extensions)
+Jason Colapietro has built more than 100 apps. 27 are live in public stores: 14 on the Apple App Store, 11 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix, Suede Studio Muse, Suede Strength, Voice Teleprompter for Videos, Jupiter Social Magazine, Mochi Tape and Suede Soundcheck. Google Play also carries RigSheet. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.
 All apps: complete iOS, Android and Chrome catalog: https://jasoncolapietro.com/apps/
-Jason Colapietro on the App Store (9 apps): https://apps.apple.com/us/developer/jason-colapietro/id1895958699
+Jason Colapietro on the App Store (14 apps): https://apps.apple.com/us/developer/jason-colapietro/id1895958699
+Mochi Tape – Music Sampler: https://play.google.com/store/apps/details?id=ai.suede.factory.mochitape
+Suede Soundcheck: Guitar Riffs: https://play.google.com/store/apps/details?id=ai.suede.soundcheck
+RigSheet: Guitar Tone Settings: https://play.google.com/store/apps/details?id=ai.suede.rigsheet
+Voice Teleprompter for Video: https://play.google.com/store/apps/details?id=ai.suede.eyeline
+Jupiter Social Magazine: https://play.google.com/store/apps/details?id=com.jupitersocialfl.magazine
 Suede: AI Music Generator: https://play.google.com/store/apps/details?id=xyz.suedeai.app
 Suede: Guitar Forum & Gear: https://play.google.com/store/apps/details?id=ai.suede.social
-Suede Voice: Vocal Range Test: https://play.google.com/store/apps/details?id=ai.suedeai.suedevoice
+Suede Voice: Singing Coach: https://play.google.com/store/apps/details?id=ai.suedeai.suedevoice
 Suede Guitar Tuner & Studio: https://play.google.com/store/apps/details?id=ai.suede.fretpulse
-Suede AI Agents: Directory: https://play.google.com/store/apps/details?id=ai.suede.agents
+Suede Agent Studio: Follow-ups: https://play.google.com/store/apps/details?id=ai.suede.agents
 StoryBeam Kids: Bedtime Books: https://play.google.com/store/apps/details?id=com.storybeamkids.app
 Suede AI Visibility — SEO & AEO Audit: https://chromewebstore.google.com/detail/suede-ai-visibility-%E2%80%94-seo/hekigfiohpacglhcaiidnbphejpihaki
 Suede Sing for Chrome (extension): https://chromewebstore.google.com/detail/suede-sing-vocal-coach-pi/dbimnmcokgmibdenmonoafhmdbjhpicd
@@ -686,7 +691,7 @@ Archived directory record: https://suedeai.ai/seo/evidence#directory
 Live music category: https://aiagentsdirectory.com/category/music
 
 Wikidata and Crunchbase entries, plus an Apple-hosted developer page
-Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing twelve shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.
+Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing fourteen shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.
 Wikidata Q140235755: https://www.wikidata.org/wiki/Q140235755
 Crunchbase profile: https://www.crunchbase.com/person/jason-colapietro-d83e
 Apple developer page: https://apps.apple.com/us/developer/jason-colapietro/id1895958699
