@@ -343,7 +343,7 @@ app.listen(4021);</code></pre>
     # ------------------------------------------------------------------
     {
         "slug": "prepare-store-for-ai-shopping-agents",
-        "modified": "2026-12-28",
+        "modified": "2026-12-30",
         "published": "2026-12-22",
         "checked": "2026-12-22",
         "sources_note": SOURCES_NOTE,
