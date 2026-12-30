@@ -205,6 +205,8 @@ def tail():
     return f'''  {footer}
   <script src="https://suedeai.ai/agent-view.js" defer></script>
   {masthead_js}
+
+<script defer src="/email-signup.js" data-name="Suede" data-title="Get updates from Suede" data-privacy="https://suedeai.org/privacy/"></script>
 </body>
 </html>
 '''
