@@ -752,7 +752,7 @@ POSTS += [
     "body": f"""
         <article class="panel">
           <h2>1. Find the sources the engines already cite</h2>
-          <p>Ask ChatGPT, Perplexity and Google’s AI results the buyer questions in your category and write down every cited URL; {a("/blog/how-to-measure-ai-visibility/", "the fixed-question method", False)} sets out the sheet. Group the domains into directories and rankings, review sites, comparison and “best of” articles, news outlets, and forums or video. The groups that appear most often are your outreach list, in that order.</p>
+          <p>Ask ChatGPT, Perplexity and Google’s AI results the buyer questions in your category and write down every cited URL; {a("/blog/how-to-measure-ai-visibility/", "the fixed-question method", False)} sets out the sheet. Group the domains into directories and rankings, review sites, comparison and “best of” articles, news outlets, and forums or video. Start your digital marketing outreach with the sources that appear most often. If three answers cite the same outdated directory listing, one correction there may help all three.</p>
         </article>
         <article class="panel">
           <h2>2. Complete the directories and earn the rankings</h2>

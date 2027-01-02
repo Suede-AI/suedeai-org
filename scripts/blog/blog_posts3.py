@@ -177,7 +177,7 @@ P2 = {
     "body": f"""
         <article class="panel">
           <h2>The five kinds of GEO tool</h2>
-          <p>“GEO tool” covers very different software. Sort tools by the question they answer, and the market gets much simpler:</p>
+          <p>Start with a question from your digital marketing team. If an AI answer cites a competitor, a tracker can show you the source. If your own page is missing, check whether the crawler can reach it.</p>
           <ul>
             <li><strong>AI visibility trackers</strong> run a fixed set of prompts through ChatGPT, Perplexity, Gemini and Google’s AI features, and record whether you are named and which sources are cited.</li>
             <li><strong>Crawler-access checks</strong> read robots.txt and test whether AI crawlers can fetch your pages.</li>
@@ -313,7 +313,7 @@ P3 = {
     "body": f"""
         <article class="panel">
           <h2>What GEO services include</h2>
-          <p>Generative engine optimization services cover everything between a buyer’s question and an AI answer that names you accurately:</p>
+          <p>Before you add GEO to a digital marketing contract, ask who will fix a wrong answer. For example, if an assistant quotes an expired price, who checks the source, updates the page and repeats the search? Look for these services in the proposal.</p>
           <ul>
             <li><strong>Measurement.</strong> A fixed set of buyer questions run through the engines your buyers use, with dated answers and cited sources.</li>
             <li><strong>Crawler access.</strong> robots.txt, CDN and firewall rules that let the right crawlers in. See {a("/blog/should-you-block-ai-crawlers/", "should you block AI crawlers?", False)}</li>
