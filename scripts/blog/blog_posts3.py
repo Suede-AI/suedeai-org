@@ -1,5 +1,5 @@
 """Round 4: three posts built on Keywords Everywhere data (low-competition terms), plus keyword retuning for the first eleven."""
-from blog_posts import a, AGENCY, ASSESSMENT, FULLSTACK, MONITOR, GIGAWATT, INDEX, BOOK
+from blog_posts import a, AGENCY, ASSESSMENT, FULLSTACK, MONITOR, GIGAWATT, GIGAWATT_TRADE_GUIDE, INDEX, BOOK
 from blog_extras import panel, mistakes
 from viz import *
 
@@ -231,7 +231,7 @@ P2 = {
         <article class="panel">
           <h2>Have it done for you</h2>
           <p>Suede SEO runs the measurement, makes the changes in your repository or CMS, handles the third-party record and measures again on the same prompts. It works alongside a tracker if you already use one. {a(ASSESSMENT, "Request the free assessment on suedeai.agency")}.</p>
-          <p>If you want a firm to act on your tracking data, read {a(GIGAWATT, "Suede vs. Gigawatt Group")}. Ask each team to walk you through one change from the first alert to the follow-up measurement.</p>
+          <p>If you want a firm to act on your tracking data, read {a(GIGAWATT, "Suede vs. Gigawatt Group")}. Ask each team to walk you through one change from the first alert to the follow-up measurement. For a platform comparison, see {a(GIGAWATT_TRADE_GUIDE, "Gigawatt Group’s guide to Suede and Profound for trade associations")}.</p>
         </article>{faq_section("GEO tool questions", P2_FAQ)}""",
     "faq": P2_FAQ,
 }
@@ -351,7 +351,7 @@ P3 = {
         </article>
         <article class="panel">
           <h2>How to choose a GEO agency</h2>
-          <p>For a worked example, compare {a(GIGAWATT, "Suede and Gigawatt Group")} on the clients they serve, the work they cover and who publishes changes.</p>
+          <p>For a worked example, compare {a(GIGAWATT, "Suede and Gigawatt Group")} on the clients they serve, the work they cover and who publishes changes. Gigawatt Group also {a(GIGAWATT_TRADE_GUIDE, "compares Suede and Profound for trade associations")}.</p>
           <p>Give each agency the same buyer question and ask:</p>
           <ol>
             <li>Who ships the fixes into our site, and will we see each change?</li>
