@@ -6,7 +6,7 @@ from viz import *
 GOOGLE_AI = "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 GOOGLE_SNIPPET = "https://developers.google.com/search/docs/appearance/snippet"
 GSC_GENAI = "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
-BING_AI = "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+BING_AI = "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/"
 GOOGLE_CONTROL = "https://blog.google/products-and-platforms/products/search/new-opportunities-control-and-insights-for-website-owners/"
 RICH = "https://search.google.com/test/rich-results"
 SCHEMA_VAL = "https://validator.schema.org/"
