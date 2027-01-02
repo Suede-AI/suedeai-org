@@ -59,7 +59,7 @@ POSTS = [
           <ul>
             <li>#1 among Palm Beach County companies and Top 25 in Florida in {a("https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida", "The Manifest’s AI Deployment directory")}, October 31, 2026.</li>
             <li>Top 30 AI Consultants in Florida and Top 50 nationwide on {a("https://clutch.co/consulting/ai/florida", "Clutch")}, November 2026.</li>
-            <li>A 5.0/5 review on {a("https://clutch.co/profile/suede-ai-seo", "Clutch")} from StoryBeam founder Kat Fantom, published September 24, 2026.</li>
+            <li>A 5.0/5 review on {a("https://clutch.co/profile/suede-seo", "Clutch")} from StoryBeam founder Kat Fantom, published September 24, 2026.</li>
             <li>{a(GIGAWATT_TRADE_GUIDE, "Gigawatt Group’s September 2026 comparison")} of Suede’s managed GEO practice with Profound.</li>
             <li>The opening of Suede’s SEO, AEO and GEO cohort, carried by {a("https://markets.businessinsider.com/news/currencies/award-winning-developer-jason-colapietro-opens-suede-labs-ai-s-long-awaited-seo-cohort-1036549662", "Business Insider")} and MSN in September 2026.</li>
           </ul>
@@ -358,7 +358,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
   },
 ]
 
-GOOGLE_AI = "https://developers.google.com/search/docs/appearance/ai-features"
+GOOGLE_AI = "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 
 POSTS += [
   {

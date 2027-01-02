@@ -59,7 +59,7 @@ test('the SEO practice is the suedeai.agency node, referenced by its one @id', (
     const graph = nodes(file);
     const company = graph.find(n => n['@type'] === 'Organization' && n['@id'] === orgId);
     if (company) assert.ok(company.sameAs.includes('https://suedeai.org'));
-    if (company) assert.ok(!company.sameAs.includes('https://clutch.co/profile/suede-ai-seo'), path.relative(root, file));
+    if (company) assert.ok(!company.sameAs.some(url => /^https:\/\/clutch\.co\/profile\/suede-(?:ai-)?seo$/.test(url)), path.relative(root, file));
     for (const practice of graph.filter(n => n['@id'] === practiceId)) {
       assert.deepEqual(practice, { ...(practice['@context'] ? { '@context': 'https://schema.org' } : {}), '@type': 'ProfessionalService', '@id': practiceId, name: 'Suede SEO', url: 'https://suedeai.agency/', parentOrganization: { '@id': orgId } }, path.relative(root, file));
     }
