@@ -3,6 +3,7 @@
 AGENCY = "https://suedeai.agency/"
 ASSESSMENT = "https://suedeai.agency/assessment#request"
 FULLSTACK = "https://suedeai.agency/full-stack-geo"
+GIGAWATT_TRADE_GUIDE = "https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/"
 GIGAWATT = "https://suedeai.agency/suede-vs-gigawatt-group"
 MONITOR = "https://suedeai.agency/compare/monitoring-tools"
 INDEX = "https://suedeai.ai/blog/ai-crawler-access-index"
@@ -59,7 +60,7 @@ POSTS = [
             <li>#1 among Palm Beach County companies and Top 25 in Florida in {a("https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida", "The Manifest’s AI Deployment directory")}, October 31, 2026.</li>
             <li>Top 30 AI Consultants in Florida and Top 50 nationwide on {a("https://clutch.co/consulting/ai/florida", "Clutch")}, November 2026.</li>
             <li>A 5.0/5 review on {a("https://clutch.co/profile/suede-ai-seo", "Clutch")} from StoryBeam founder Kat Fantom, published September 24, 2026.</li>
-            <li>{a("https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/", "Gigawatt Group’s September 2026 comparison")} of Suede’s managed GEO practice with Profound.</li>
+            <li>{a(GIGAWATT_TRADE_GUIDE, "Gigawatt Group’s September 2026 comparison")} of Suede’s managed GEO practice with Profound.</li>
             <li>The opening of Suede’s SEO, AEO and GEO cohort, carried by {a("https://markets.businessinsider.com/news/currencies/award-winning-developer-jason-colapietro-opens-suede-labs-ai-s-long-awaited-seo-cohort-1036549662", "Business Insider")} and MSN in September 2026.</li>
           </ul>
         </article>
@@ -759,7 +760,7 @@ POSTS += [
         </article>
         <article class="panel">
           <h2>3. Get into the comparison articles</h2>
-          <p>“X vs Y” and “best tools for” articles are among the pages assistants quote for commercial questions. Find the ones in your category, check whether you are listed and described correctly, and give the authors what they need to compare you: pricing, scope and a contact who answers. {a("https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/", "Gigawatt Group’s September 2026 comparison")} of Suede’s managed GEO practice with Profound is that kind of page.</p>
+          <p>“X vs Y” and “best tools for” articles are among the pages assistants quote for commercial questions. Find the ones in your category, check whether you are listed and described correctly, and give the authors what they need to compare you: pricing, scope and a contact who answers. {a(GIGAWATT_TRADE_GUIDE, "Gigawatt Group’s September 2026 comparison")} of Suede’s managed GEO practice with Profound is that kind of page.</p>
         </article>
         <article class="panel">
           <h2>4. Publish something worth citing</h2>
