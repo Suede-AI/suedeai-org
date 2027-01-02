@@ -94,3 +94,11 @@ test('the live project list distinguishes the IP Registry from its public record
   assert.ok(home.includes('href="https://suede.social/"'));
   assert.doesNotMatch(home, /href="https:\/\/social\.suedeai\.ai\/?"/);
 });
+
+test('Jupiter Social readers can choose the magazine website or the App Store', () => {
+  for (const file of ['index.html', 'investors/index.html']) {
+    const html = read(file);
+    assert.match(html, /<a [^>]*href="https:\/\/jupitersocialfl\.com\/"[^>]*>Jupiter Social Magazine<\/a>/, file);
+    assert.ok(html.includes('href="https://apps.apple.com/us/app/jupiter-social-magazine/id6836628571"'), file);
+  }
+});
