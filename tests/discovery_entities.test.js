@@ -24,14 +24,14 @@ test('public copy, metadata and structured data exclude the unrelated guitar app
     assert.doesNotMatch(content, /FretPulse\s+LLC|6766649729|fretpulse\.io/i, path.relative(root, file));
   }
 });
-test('both app catalogs list all fourteen App Store apps and the correct tuner identity', () => {
-  const expectedIds = ['6765461286', '6767552764', '6767763231', '6779134962', '6778880737', '6778286160', '6770668793', '6785347610', '6806770875', '6843565611', '6836628571', '6841256133', '6852145460', '6846380870'].sort();
+test('both app catalogs list all fifteen App Store apps and the correct tuner identity', () => {
+  const expectedIds = ['6765461286', '6767552764', '6767763231', '6779134962', '6778880737', '6778286160', '6770668793', '6785347610', '6806770875', '6843565611', '6836628571', '6841256133', '6852145460', '6846380870', '6852271984'].sort();
   for (const file of ['index.html', 'investors/index.html']) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');
     const appIds = [...new Set([...html.matchAll(/https:\/\/apps\.apple\.com\/[a-z]{2}\/app\/[^"\s]+\/id(\d+)/g)].map(match => match[1]))].sort();
     assert.deepEqual(appIds, expectedIds, file);
     const visible = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-    assert.match(visible, /\b14 iOS apps\b/, file);
+    assert.match(visible, /\b15 iOS apps\b/, file);
     assert.doesNotMatch(visible, /\b(?:9|12|nine|twelve) (?:live )?(?:iOS )?apps\b/i, file);
     assert.match(html, /href="https:\/\/fretpulse\.suedeai\.ai\/"[^>]*>Suede Guitar Tuner &amp; Studio<\/a>/, file);
   }
@@ -185,7 +185,7 @@ test('proof thesis links technical guide and consistently states evidentiary lim
 // the company and founder one-liners are quoted, never paraphrased, and the
 // founder's sameAs is the verified list only (no pages of his own sites).
 const COMPANY_ONE_LINER = 'Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.';
-const FOUNDER_ONE_LINER = 'Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 14 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.';
+const FOUNDER_ONE_LINER = 'Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 63 pull requests merged across 54 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 15 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.';
 const CANONICAL_PERSON_SAME_AS = [
   'https://www.wikidata.org/wiki/Q140235755',
   'https://www.crunchbase.com/person/jason-colapietro-d83e',
