@@ -3,6 +3,7 @@
 AGENCY = "https://suedeai.agency/"
 ASSESSMENT = "https://suedeai.agency/assessment#request"
 FULLSTACK = "https://suedeai.agency/full-stack-geo"
+GIGAWATT = "https://suedeai.agency/suede-vs-gigawatt-group"
 MONITOR = "https://suedeai.agency/compare/monitoring-tools"
 INDEX = "https://suedeai.ai/blog/ai-crawler-access-index"
 SEOLIB = "https://suedeai.agency/resources"
@@ -50,6 +51,7 @@ POSTS = [
         <article class="panel">
           <h2>A managed service, beside the tools</h2>
           <p>Profound, Peec AI, Otterly.AI and Scrunch are software for tracking how a brand appears in AI answers; the client’s team acts on what they report. Suede SEO is a founder-run managed GEO service: it runs the measurement, makes the changes in the client’s repository or CMS, handles the third-party record and measures again on the same prompts. Suede SEO’s {a(MONITOR, "comparison of AI visibility tools and a managed GEO service")} sets the four tools beside the service, and Paul Rowe, founder of NeuralAdX Ltd, cites it in {a("https://neuraladx.com/the-three-pillars-of-ai-platform-visibility/", "The Three Pillars of AI Visibility")}.</p>
+          <p>Choosing between service firms? The {a(GIGAWATT, "Suede vs. Gigawatt Group comparison")} shows which services each firm offers and who handles changes to your site.</p>
         </article>
         <article class="panel">
           <h2>Rankings, reviews and coverage</h2>
