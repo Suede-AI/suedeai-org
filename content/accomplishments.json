@@ -311,7 +311,7 @@
       "category": "Products",
       "date": "Portfolio record · September 2026",
       "title": "More than 30 sites, and a published app family",
-      "body": "Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Fourteen apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
+      "body": "Jason builds and operates the Suede estate across creative software, music practice, AI agent tools, and developer infrastructure: Suede Social, Strumly, Suede Muse, Suede Agent Studio, the Suede IP Registry, Suede Studio, Suede Distro, Suede Scan, Agentix, and Suede DNA, among more than 30 live sites. Fifteen apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
       "links": [
         {
           "label": "Explore the product estate",
@@ -338,16 +338,16 @@
     {
       "id": "android-chrome",
       "category": "Products",
-      "date": "Listings verified December 30, 2026",
-      "title": "100+ apps built; 27 live store listings (14 App Store, 11 Google Play, 2 Chrome extensions)",
-      "body": "Jason Colapietro has built more than 100 apps. 27 are live in public stores: 14 on the Apple App Store, 11 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix, Suede Studio Muse, Suede Strength, Voice Teleprompter for Videos, Jupiter Social Magazine, Mochi Tape and Suede Soundcheck. Google Play also carries RigSheet. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.",
+      "date": "Listings verified January 2, 2027",
+      "title": "100+ apps built; 28 live store listings (15 App Store, 11 Google Play, 2 Chrome extensions)",
+      "body": "Jason Colapietro has built more than 100 apps. 28 store listings are live: 15 on the Apple App Store, 11 on Google Play and 2 Chrome Web Store extensions. The App Store line under his developer account includes Suede Voice, Suede AI Generator, Suede Agent Studio, StoryBeam Kids, Suede Guitar Tuner & Studio, GuitarHub, Suede Social, Agentix, Suede Studio Muse, Suede Strength, Voice Teleprompter for Videos, Jupiter Social Magazine, Mochi Tape, Suede Soundcheck and RigSheet. RigSheet is also available on Google Play. The Chrome extensions are Suede AI Visibility and Suede Sing for Chrome.",
       "links": [
         {
           "label": "All apps: complete iOS, Android and Chrome catalog",
           "url": "https://jasoncolapietro.com/apps/"
         },
         {
-          "label": "Jason Colapietro on the App Store (14 apps)",
+          "label": "Jason Colapietro on the App Store (15 apps)",
           "url": "https://apps.apple.com/us/developer/jason-colapietro/id1895958699"
         },
         {
@@ -359,8 +359,12 @@
           "url": "https://play.google.com/store/apps/details?id=ai.suede.soundcheck"
         },
         {
-          "label": "RigSheet: Guitar Tone Settings",
+          "label": "RigSheet: Guitar Tone Settings (Android)",
           "url": "https://play.google.com/store/apps/details?id=ai.suede.rigsheet"
+        },
+        {
+          "label": "RigSheet: Guitar Tone Settings (iOS)",
+          "url": "https://apps.apple.com/us/app/rigsheet-guitar-tone-settings/id6852271984"
         },
         {
           "label": "Voice Teleprompter for Video",
@@ -732,7 +736,7 @@
       "category": "Records",
       "date": "Confirmed August 6, 2026; Apple developer page December 30, 2026",
       "title": "Wikidata and Crunchbase entries, plus an Apple-hosted developer page",
-      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing fourteen shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
+      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing fifteen shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
       "links": [
         {
           "label": "Wikidata Q140235755",

@@ -28,7 +28,7 @@ from learn_glossary import GLOSSARY, GLOSSARY_META
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://suedeai.org"
 PUBLISHED = "2026-12-21"
-MODIFIED = "2026-12-30"
+MODIFIED = "2027-01-02"
 CHECKED = "2026-12-21"
 AGENT_CHECKED = "2026-12-22"
 SOURCES_NOTE = (
